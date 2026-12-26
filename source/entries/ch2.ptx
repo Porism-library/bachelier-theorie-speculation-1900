@@ -1,7 +1,670 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 6 (PDF 14) -->
+    <!-- Heading printed "LES OPÉRATIONS DE BOURSE." in capitals, below a short rule that ends ch1; -->
+    <!-- final period left to PreTeXt. The chapter is divided only by bold run-in heads ("... —"), -->
+    <!-- each a titled paragraphs element here.                                                     -->
     <title>Les opérations de bourse</title>
-    <p>
-        Not yet transcribed (printed pages 6-15).
-    </p>
+
+    <paragraphs xml:id="ch2-operations-de-bourse">
+        <title>Opérations de bourse</title>
+        <p>
+            Il y a deux sortes d'opérations à terme&#xa0;:
+        </p>
+
+        <p>
+            Les opérations fermes;
+        </p>
+
+        <p>
+            Les opérations à prime.
+        </p>
+
+        <p>
+            Ces opérations peuvent se combiner à l'infini, d'autant que l'on traite
+            souvent plusieurs sortes de primes.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-operations-fermes">
+        <title>Opérations fermes</title>
+        <p>
+            Les opérations à terme fermes sont absolument
+            analogues à celles du comptant, mais on règle seulement des différences
+            à une époque fixée d'avance et appelée <em>liquidation</em>. Elle a lieu
+            le dernier jour de chaque mois.
+        </p>
+
+        <p>
+            Le cours établi le jour de la liquidation et auquel on rapporte toutes
+            les opérations du mois est le <em>cours de compensation</em>.
+        </p>
+
+        <p>
+            L'acheteur ferme ne limite ni son gain ni sa perte, il gagne la différence
+            entre le prix d'achat et le prix de vente, si la vente est faite au-dessus
+            du prix d'achat, il perd la différence si la vente est faite au-dessous.
+        </p>
+
+        <p>
+            Il y a perte pour le vendeur ferme qui rachète plus haut qu'il n'a
+            primitivement vendu, il y a gain dans le cas contraire.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-reports">
+        <title>Reports</title>
+        <p>
+            L'acheteur au comptant touche ses coupons et peut conserver
+            indéfiniment ses titres. Une opération à terme expirant à la
+            liquidation, l'acheteur à terme doit, pour conserver sa position jusqu'à
+            la liquidation suivante, payer au vendeur une indemnité dite
+            <em>report</em><fn>Pour la définition complète des reports, je renvoie aux Ouvrages spéciaux.</fn>.
+        </p>
+
+        <!-- page 7 (PDF 15) -->
+        <p>
+            Le report varie à chaque liquidation; sur la rente il est en moyenne
+            de <m>0^{\mathrm{fr}}{,}18</m> par <m>3^{\mathrm{fr}}</m>, mais il peut être plus élevé ou nul; il peut même
+            être négatif, on l'appelle alors <em>déport</em>; dans ce cas, le vendeur indemnise
+            l'acheteur.
+        </p>
+
+        <!-- A wider space precedes this paragraph on the page, but it carries no run-in head. -->
+        <p>
+            Le jour du détachement du coupon, l'acheteur à terme reçoit du
+            vendeur le montant de ce coupon. En même temps, le cours baisse
+            d'une somme égale; acheteur et vendeur se trouvent donc immédiatement
+            après le détachement du coupon dans la même position relative
+            qu'avant cette opération.
+        </p>
+
+        <p>
+            On voit que si l'acheteur a l'avantage de toucher les coupons, par
+            contre, il doit en général payer des reports. Le vendeur, au contraire,
+            touche les reports, mais il paye les coupons.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-rentes-reportables">
+        <title>Rentes reportables</title>
+        <p>
+            Sur la rente, le coupon de <m>0^{\mathrm{fr}}{,}75</m> par trimestre
+            représente <m>0^{\mathrm{fr}}{,}25</m> par mois, alors que le report est presque toujours
+            inférieur à <m>0^{\mathrm{fr}}{,}20</m>. La différence est donc à l'avantage de l'acheteur; de
+            là est venue l'idée d'acheter des rentes pour les faire reporter indéfiniment.
+        </p>
+
+        <p>
+            Cette opération est dite de la <em>rente reportable</em>; nous étudierons plus
+            loin ses probabilités de réussite.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-cours-equivalents">
+        <title>Cours équivalents</title>
+        <p>
+            Pour bien nous rendre compte du mécanisme
+            des coupons et des reports, faisons abstraction de toutes les autres
+            causes de variation des cours.
+        </p>
+
+        <p>
+            Puisque tous les trois mois sur la rente au comptant est détaché
+            un coupon de <m>0^{\mathrm{fr}}{,}75</m> représentant l'intérêt de l'argent de l'acheteur,
+            la rente au comptant doit logiquement monter chaque mois de <m>0^{\mathrm{fr}}{,}25</m>.
+            Au cours actuellement coté correspond un cours qui, dans trente
+            jours, serait plus élevé de <m>0^{\mathrm{fr}}{,}25</m>, dans quinze jours de <m>0^{\mathrm{fr}}{,}125</m>, etc.
+        </p>
+
+        <p>
+            Tous ces cours peuvent être considérés comme <em>équivalents</em>.
+        </p>
+
+        <p>
+            La considération des cours équivalents est beaucoup plus compliquée
+            lorsqu'il s'agit d'opérations à terme. Il est d'abord évident que
+            si le report est nul, le terme doit se comporter comme le comptant et
+            que le cours doit logiquement monter de <m>0^{\mathrm{fr}}{,}25</m> par mois.
+        </p>
+
+        <p>
+            Considérons maintenant le cas où le report serait de <m>0^{\mathrm{fr}}{,}25</m>. Prenons
+            <!-- page 8 (PDF 16) -->
+            l'axe des <m>x</m> pour représenter les temps (<xref ref="ch2-figure-1"/>), la longueur OA représente
+            un mois compris entre deux liquidations dont l'une correspond
+            au point O et l'autre au point A.
+        </p>
+
+        <!-- Original: Fig. 1 (label above the drawing, no caption) -->
+        <figure xml:id="ch2-figure-1">
+            <caption/>
+            <image source="ch2-figure-1" width="60%">
+                <description>
+                    <p>
+                        Axes y (vertical) and t (horizontal) meeting at O. A point A on the t axis, with a vertical segment from A up to D.
+                        A solid straight line from O through B (on the vertical at A) to E, level with D, continued dashed beyond E and below O.
+                        Points C and F on the y axis, F below C: a solid horizontal segment from C to B, a dashed line from F to B,
+                        a solid horizontal segment from D to E, and a dashed line from G (on AD, below D) to E.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Les ordonnées représentent les cours.
+        </p>
+
+        <p>
+            Si AB équivaut à <m>0^{\mathrm{fr}}{,}25</m>, la marche logique de la rente au comptant
+            sera représentée par la ligne droite OBE<fn>On suppose qu'il n'y a pas de détachement de coupon dans l'intervalle considéré,
+            ce qui d'ailleurs ne changerait rien à la démonstration.</fn>.
+        </p>
+
+        <p>
+            Considérons maintenant le cas où le report serait de <m>0^{\mathrm{fr}}{,}25</m>. Un peu
+            avant la liquidation, le comptant et le terme seront au même cours O;
+            puis, l'acheteur à terme devant payer <m>0^{\mathrm{fr}}{,}25</m> de report, le cours du
+            terme sautera brusquement de O en C et suivra pendant tout le mois
+            la ligne horizontale CB. En B, il se confondra de nouveau avec le cours
+            du comptant pour augmenter tout à coup de <m>0^{\mathrm{fr}}{,}25</m> en D, etc.
+        </p>
+
+        <p>
+            Dans le cas où le report est une quantité donnée correspondant à la
+            longueur OF, le cours devrait suivre la ligne FB, puis GE, et ainsi de
+            suite. La rente à terme doit donc logiquement dans ce cas, d'une
+            liquidation à l'autre, monter d'une quantité représentée par FC qu'on
+            pourrait appeler le <em>complément du report</em>.
+        </p>
+
+        <p>
+            Tous les cours de F à B de la ligne FB sont <em>équivalents</em> pour les différentes
+            époques auxquelles ils correspondent.
+        </p>
+
+        <p>
+            En réalité, l'écart entre le terme et le comptant ne se détend pas
+            d'une façon absolument régulière et FB n'est pas une droite, mais la
+            construction qui vient d'être faite au début du mois peut se répéter à
+            une époque quelconque représentée par le point N.
+        </p>
+
+        <!-- page 9 (PDF 17) -->
+        <p>
+            Soit NA le temps qui s'écoulera entre l'époque N considérée et la
+            liquidation représentée par le point A.
+        </p>
+
+        <!-- Original: Fig. 2 (label above the drawing, no caption) -->
+        <figure xml:id="ch2-figure-2">
+            <caption/>
+            <image source="ch2-figure-2" width="40%">
+                <description>
+                    <p>
+                        Axes y (vertical) and t (horizontal) meeting at N. A point A on the t axis, with a vertical segment from A up to B.
+                        A straight line from below N through N and B, continued beyond B.
+                        A point F on the y axis, joined to B by a straight segment rising gently from F to B.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Pendant le temps NA, la rente au comptant doit logiquement monter
+            de AB, proportionnel à NA. Soit NF l'écart entre le comptant et le
+            terme, tous les cours correspondant à la ligne FB sont <em>équivalents</em>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-cours-vrais">
+        <title>Cours vrais</title>
+        <p>
+            Nous appellerons <em>cours vrai</em> correspondant à une
+            époque le cours équivalent correspondant à cette époque.
+        </p>
+
+        <p>
+            La connaissance du cours vrai a une très grande importance, je
+            vais étudier comment on le détermine.
+        </p>
+
+        <p>
+            Désignons par <m>b</m> la quantité dont doit logiquement monter la rente
+            dans l'intervalle d'une journée. Le coefficient <m>b</m> varie généralement
+            peu, sa valeur chaque jour peut être exactement déterminée.
+        </p>
+
+        <p>
+            Supposons que <m>n</m> jours nous séparent de la liquidation, et soit C
+            l'écart du terme au comptant.
+        </p>
+
+        <p>
+            En <m>n</m> jours, le comptant doit monter de <m>\frac{25n}{30}</m> centimes, le terme
+            étant plus élevé de la quantité C ne doit monter pendant ces <m>n</m> jours
+            que de la quantité <m>\frac{25n}{30} - C</m>, c'est-à-dire pendant un jour de
+            <md>
+                \frac{1}{n}\left(\frac{25n}{30} - C\right) = \frac{1}{6n}(5n - 6C).
+            </md>
+            On a donc
+            <md>
+                b = \frac{1}{6n}(5n - 6C).
+            </md>
+        </p>
+
+        <p>
+            La moyenne des cinq dernières années donne
+            <md>
+                b = 0^{\mathrm{c}}{,}264.
+            </md>
+        </p>
+
+        <!-- page 10 (PDF 18) -->
+        <p>
+            Le cours vrai correspondant à <m>m</m> jours sera égal au cours coté
+            actuellement, augmenté de la quantité <m>mb</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-representation-operations-fermes">
+        <title>Représentation géométrique des opérations fermes</title>
+        <p>
+            Une opération peut se représenter géométriquement d'une façon très simple, l'axe
+            des <m>x</m> représentant les différents cours et l'axe des <m>y</m> les bénéfices
+            correspondants.
+        </p>
+
+        <p>
+            Je suppose que j'aie fait un achat ferme au cours représenté par O,
+            que je prends pour origine. Au cours <m>x = \mathrm{OA}</m>, l'opération donne pour
+            bénéfice <m>x</m>; et comme, l'ordonnée correspondante doit être égale au
+            bénéfice, <m>\mathrm{AB} = \mathrm{OA}</m>; l'achat ferme est donc représenté par la ligne OB
+            inclinée à 45<degree/> sur la ligne des cours.
+        </p>
+
+        <!-- Original: Fig. 3 (label above the drawing, no caption); printed in the middle of the
+             preceding paragraph, between "donne pour" and "bénéfice x". -->
+        <figure xml:id="ch2-figure-3">
+            <caption/>
+            <image source="ch2-figure-3" width="35%">
+                <description>
+                    <p>
+                        A horizontal axis labelled x at its right end, with the origin O and a point A to its right;
+                        the segment OA is marked x. A straight line through O rising at 45 degrees, and a dashed vertical
+                        from A up to the point B on that line.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Une vente ferme se représenterait d'une façon inverse.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-primes">
+        <title>Primes</title>
+        <p>
+            Dans l'achat ou la vente ferme, acheteurs et vendeurs
+            s'exposent à une perte théoriquement illimitée. Dans le marché à
+            prime, l'acheteur paye le titre plus cher que dans le cas du marché
+            ferme, mais sa perte en baisse est limitée d'avance à une certaine
+            somme qui est le montant de la prime.
+        </p>
+
+        <p>
+            Le vendeur de prime a l'avantage de vendre plus cher, mais il ne
+            peut avoir pour bénéfice que le montant de la prime.
+        </p>
+
+        <p>
+            On fait aussi des primes à la baisse qui limitent la perte du vendeur;
+            dans ce cas, l'opération se fait à un cours inférieur à celui du
+            <!-- "ferme": the e is broken in the print (PDF 18). -->
+            ferme.
+        </p>
+
+        <p>
+            On ne traite ces primes à la baisse que dans la spéculation sur les
+            marchandises; dans la spéculation sur les valeurs, on obtient une
+            prime à la baisse en vendant ferme et en achetant simultanément à
+            <!-- page 11 (PDF 19) -->
+            prime. Pour fixer les idées, je ne m'occuperai que des primes à la
+            hausse.
+        </p>
+
+        <p>
+            <!-- Printed "3 °/₀", the old form of the percent sign, set here as %. -->
+            Supposons, par exemple, que le 3&#xa0;% cote <m>104^{\mathrm{fr}}</m> au début du mois;
+            si nous en achetons 3000 ferme, nous nous exposons à une perte qui
+            peut devenir considérable s'il se produit une forte baisse.
+        </p>
+
+        <p>
+            Pour éviter ce risque, nous pouvons acheter une prime dont <m>50^{\mathrm{c}}</m><fn>On dit
+            <!-- "une": the e is broken in the print and looks like c ("unc", PDF 19). -->
+            <em>une prime dont</em> pour <em>une prime de</em> et l'on emploie la notation 104,15/50
+            pour désigner une opération faite au cours de <m>104^{\mathrm{fr}}{,}15</m> dont <m>50^{\mathrm{c}}</m>.</fn>
+            en payant, non plus <m>104^{\mathrm{fr}}</m>, mais <m>104^{\mathrm{fr}}{,}15</m>, par exemple; notre cours
+            d'achat est plus élevé, il est vrai, mais notre perte reste limitée quelle
+            que soit la baisse à <m>50^{\mathrm{c}}</m> par <m>3^{\mathrm{fr}}</m>, c'est-à-dire à <m>500^{\mathrm{fr}}</m>.
+        </p>
+
+        <p>
+            L'opération est la même que si nous avions acheté du ferme
+            à <m>104^{\mathrm{fr}}{,}15</m>, ce ferme ne pouvant baisser de plus de <m>50^{\mathrm{c}}</m>, c'est-à-dire
+            descendre au-dessous de <m>103^{\mathrm{fr}}{,}65</m>.
+        </p>
+
+        <p>
+            Le cours de <m>103^{\mathrm{fr}}{,}65</m>, dans le cas actuel, est le <em>pied de la prime</em>.
+        </p>
+
+        <p>
+            On voit que le cours du pied de la prime est égal au cours auquel
+            elle est négociée, diminué du montant de la prime.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-reponse-des-primes">
+        <title>Réponse des primes</title>
+        <p>
+            La veille de la liquidation, c'est-à-dire l'avant-dernier
+            jour du mois, a lieu la <em>réponse des primes</em>. Reprenons l'exemple
+            précédent et supposons qu'à cet instant de la réponse le cours de la
+            rente soit inférieur à <m>103^{\mathrm{fr}}{,}65</m>, nous <em>abandonnerons</em> notre prime, qui
+            sera le bénéfice de notre vendeur.
+        </p>
+
+        <p>
+            Si, au contraire, le cours de la réponse est supérieur à <m>103^{\mathrm{fr}}{,}65</m>,
+            notre opération sera transformée en opération ferme; on dit dans ce
+            cas que la prime est <em>levée</em>.
+        </p>
+
+        <p>
+            En résumé, une prime est levée ou abandonnée suivant que le cours
+            de la réponse est inférieur ou supérieur au pied de la prime.
+        </p>
+
+        <p>
+            On voit que les opérations à prime ne courent pas jusqu'à la liquidation;
+            si la prime est levée à la réponse, elle devient du ferme et se
+            liquide le lendemain.
+        </p>
+
+        <p>
+            Dans tout ce qui suivra, nous supposerons que le cours de compensation
+            se confond avec le cours de la réponse des primes; cette hypothèse
+            est justifiable, car rien n'empêche de liquider ses opérations à
+            la réponse des primes.
+        </p>
+    </paragraphs>
+
+    <!-- page 12 (PDF 20) -->
+    <paragraphs xml:id="ch2-ecart-des-primes">
+        <title>Écart des primes</title>
+        <p>
+            L'écart entre le cours du ferme et celui d'une
+            prime dépend d'un grand nombre de facteurs et varie sans cesse.
+        </p>
+
+        <p>
+            Au même instant, l'écart est d'autant plus grand que la prime est
+            plus faible; par exemple, la prime dont <m>50^{\mathrm{c}}</m> est évidemment meilleur
+            marché que la prime dont <m>25^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            L'écart d'une prime décroît plus ou moins régulièrement depuis le
+            commencement du mois jusqu'à la veille de la réponse, moment où cet
+            écart devient très faible.
+        </p>
+
+        <p>
+            Mais, suivant les circonstances, il peut se détendre très irrégulièrement
+            et se trouver plus grand quelques jours avant la réponse qu'au
+            commencement du mois.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-primes-fin-prochain">
+        <title>Primes pour fin prochain</title>
+        <p>
+            On traite des primes non seulement
+            pour fin courant, mais aussi pour fin prochain. L'écart de celles-ci est
+            nécessairement plus grand que celui des primes fin courant, mais il
+            <!-- "faible": the a is broken in the print (PDF 20). -->
+            est plus faible qu'on ne le croirait en faisant la différence entre le
+            cours de la prime et celui du ferme; il faut en effet déduire de cet
+            écart apparent l'importance du report fin courant.
+        </p>
+
+        <p>
+            Par exemple, l'écart moyen de la prime <m>/25^{\mathrm{c}}</m> à 45 jours de la réponse
+            est en moyenne de <m>72^{\mathrm{c}}</m>; mais, comme le report moyen est de <m>17^{\mathrm{c}}</m>,
+            l'écart n'est en réalité que de <m>55^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            Le détachement d'un coupon fait baisser le cours de la prime d'une
+            valeur égale à l'importance du coupon. Si, par exemple, j'achète, le
+            2 septembre, une prime <m>/25^{\mathrm{c}}</m> à <m>104^{\mathrm{fr}}{,}50</m> fin courant, le cours de ma
+            prime sera devenu <m>103^{\mathrm{fr}}{,}75</m> le 16 septembre après le détachement du
+            coupon.
+        </p>
+
+        <p>
+            Le cours du pied de la prime sera <m>103^{\mathrm{fr}}{,}50</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-primes-lendemain">
+        <title>Primes pour le lendemain</title>
+        <p>
+            On traite, surtout en coulisse, des
+            primes dont <m>5^{\mathrm{c}}</m> et quelquefois dont <m>10^{\mathrm{c}}</m> pour le lendemain.
+        </p>
+
+        <p>
+            La réponse pour ces petites primes a lieu tous les jours à <m>2^{\mathrm{h}}</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-primes-en-general">
+        <title>Les primes en général</title>
+        <p>
+            Dans un marché à prime pour une échéance
+            donnée, il y a deux facteurs à considérer&#xa0;: l'importance de la prime et
+            son écart du ferme.
+        </p>
+
+        <!-- page 13 (PDF 21) -->
+        <p>
+            Il est bien évident que plus une prime est forte, plus son écart est
+            petit.
+        </p>
+
+        <p>
+            Pour simplifier la négociation des primes, on les a ramenées à trois
+            types en faisant sur l'importance de la prime et sur son écart les trois
+            hypothèses les plus simples&#xa0;:
+        </p>
+
+        <p>
+            <!-- The ordinals 1°, 2°, 3° (a raised small o) are written with degree, the element for that glyph. -->
+            1<degree/> L'importance de la prime est constante et son écart est variable;
+            c'est cette sorte de prime qui se négocie sur les valeurs; par exemple,
+            sur le 3&#xa0;% on traite des primes <m>/50^{\mathrm{c}}</m>, <m>/25^{\mathrm{c}}</m> et <m>/10^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            2<degree/> L'écart de la prime est constant et son importance est variable;
+            c'est ce qui a lieu pour les primes à la baisse sur les valeurs (c'est-à-dire
+            la vente ferme contre achat à prime).
+        </p>
+
+        <p>
+            3<degree/> L'écart de la prime est variable ainsi que son importance, mais
+            ces deux quantités sont toujours égales. C'est ainsi que l'on traite les
+            primes sur les marchandises. Il est évident qu'en employant ce dernier
+            système on ne peut traiter à un moment donné qu'une seule prime
+            pour la même échéance.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-remarque-sur-les-primes">
+        <title>Remarque sur les primes</title>
+        <p>
+            Nous examinerons quelle est la loi qui
+            régit les écarts des primes; cependant nous pouvons, dès maintenant,
+            faire une remarque assez curieuse&#xa0;:
+        </p>
+
+        <p>
+            Une prime doit être d'autant plus forte que son écart est plus faible.
+            Ce fait évident ne suffit pas pour montrer que l'usage des primes soit
+            rationnel.
+        </p>
+
+        <p>
+            J'ai en effet reconnu, il y a plusieurs années, qu'il était possible en
+            l'admettant d'imaginer des opérations où l'un des contractants gagnerait
+            à tous les cours.
+        </p>
+
+        <p>
+            Sans reproduire les calculs, élémentaires mais assez pénibles, je me
+            contente de présenter un exemple.
+        </p>
+
+        <p>
+            L'opération suivante&#xa0;:
+        </p>
+
+        <!-- Set off and centred on the page as three lines, the amounts aligned in a column. -->
+        <tabular halign="left">
+            <row>
+                <cell>Achat d'une unité</cell>
+                <cell><m>/1^{\mathrm{fr}}</m>,</cell>
+            </row>
+            <row>
+                <cell>Vente de quatre unités</cell>
+                <cell><m>/50^{\mathrm{c}}</m>,</cell>
+            </row>
+            <row>
+                <cell>Achat de trois unités</cell>
+                <cell><m>/25^{\mathrm{c}}</m>,</cell>
+            </row>
+        </tabular>
+
+        <p>
+            donnerait un bénéfice à tous les cours pourvu que l'écart du <m>/25^{\mathrm{c}}</m> au <m>/50^{\mathrm{c}}</m>
+            soit au plus le tiers de l'écart du <m>/50^{\mathrm{c}}</m> au <m>/1^{\mathrm{fr}}</m>.
+        </p>
+
+        <!-- page 14 (PDF 22) -->
+        <p>
+            Nous verrons que des écarts semblables ne se rencontrent jamais
+            dans la pratique.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-representation-operations-a-prime">
+        <title>Représentation géométrique des opérations à prime</title>
+        <p>
+            Proposons-nous de représenter géométriquement un achat à primes.
+        </p>
+
+        <p>
+            Prenons, par exemple, pour origine le cours du ferme au moment
+            où la prime dont <m>h</m> a été traitée; soit <m>E_1</m> le cours relatif de cette prime
+            ou son écart.
+        </p>
+
+        <p>
+            Au-dessus du pied de la prime, c'est-à-dire au cours <m>(E_1 - h)</m> représenté
+            par le point A, l'opération est assimilable à une opération ferme
+            traitée au cours <m>E_1</m>; elle est donc représentée par la ligne CBF. Au-dessous
+            du cours <m>E_1 - h</m>, la perte est constante et, par suite, l'opération
+            est représentée par la ligne brisée DCF.
+        </p>
+
+        <!-- Original: Fig. 4 (label above the drawing, no caption) -->
+        <figure xml:id="ch2-figure-4">
+            <caption/>
+            <image source="ch2-figure-4" width="45%">
+                <description>
+                    <p>
+                        A horizontal axis labelled x at its right end, with the origin O, a point A to its right and a point B
+                        further right. A dashed vertical of length h from A down to C. A horizontal segment from D, at the left
+                        below O, to C, and a straight line from C rising through B to F: the broken line DCF.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            La vente à prime se représenterait d'une façon inverse.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch2-ecarts-vrais">
+        <title>Écarts vrais</title>
+        <p>
+            Jusqu'à présent nous n'avons parlé que des écarts
+            cotés, les seuls dont on s'occupe ordinairement; ce ne sont cependant
+            pas eux qui s'introduiront dans notre théorie, mais bien les <em>écarts
+            vrais</em>, c'est-à-dire les écarts entre les cours des primes et les cours
+            vrais correspondant à la réponse des primes. Le cours dont il s'agit
+            étant supérieur au cours coté (à moins que le report soit supérieur
+            à <m>25^{\mathrm{c}}</m>, ce qui est rare), il en résulte que l'écart vrai d'une prime est
+            inférieur à son écart coté.
+        </p>
+
+        <p>
+            L'écart vrai d'une prime traitée <m>n</m> jours avant la réponse sera égal à
+            son écart diminué de la quantité <m>nb</m>.
+        </p>
+
+        <p>
+            L'écart vrai d'une prime pour fin prochain sera égal à son écart coté
+            diminué de la quantité <m>[25 + (n - 30)b]</m>.
+        </p>
+    </paragraphs>
+
+    <!-- page 15 (PDF 23) -->
+    <paragraphs xml:id="ch2-options">
+        <title>Options</title>
+        <p>
+            On traite sur certains marchés des opérations en quelque
+            sorte intermédiaires entre les opérations fermes et les opérations à
+            prime, ce sont les options.
+        </p>
+
+        <p>
+            Supposons que <m>30^{\mathrm{fr}}</m> soient le cours d'une marchandise. Au lieu d'acheter
+            une unité au cours de <m>30^{\mathrm{fr}}</m> pour une échéance donnée, nous
+            pouvons acheter une option du double pour la même échéance à <m>32^{\mathrm{fr}}</m>,
+            par exemple. Il faut entendre par là que pour toute différence au-dessous
+            du cours de <m>32^{\mathrm{fr}}</m>, nous ne perdons que sur une unité, alors que
+            pour toute différence au-dessus, nous gagnons sur deux unités.
+        </p>
+
+        <p>
+            Nous aurions pu acheter une option du triple à <m>33^{\mathrm{fr}}</m>, par exemple,
+            c'est-à-dire que, pour toute différence au-dessous du cours de <m>33^{\mathrm{fr}}</m>
+            nous perdons sur une unité, alors que pour toute différence au-dessus
+            de ce cours nous gagnons sur trois unités. On peut imaginer des options
+            d'un ordre multiple, la représentation géométrique de ces opérations
+            ne présente aucune difficulté.
+        </p>
+
+        <p>
+            On traite aussi des options à la baisse, nécessairement au même
+            écart que les options à la hausse du même ordre de multiplicité.
+        </p>
+    </paragraphs>
+    <!-- The next entry (ch3, "LES PROBABILITÉS DANS LES OPÉRATIONS DE BOURSE.") begins below on p. 15. -->
 </chapter>
