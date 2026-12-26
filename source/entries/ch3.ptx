@@ -1,7 +1,1741 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 15 (PDF 23) -->
+    <!-- Heading printed "LES PROBABILITÉS DANS LES OPÉRATIONS DE BOURSE." in capitals, half-way down -->
+    <!-- p. 15 below the end of ch2; final period left to PreTeXt. The chapter is divided only by bold -->
+    <!-- run-in heads ("... —"), each a titled paragraphs element here.                              -->
     <title>Les probabilités dans les opérations de bourse</title>
-    <p>
-        Not yet transcribed (printed pages 15-41).
-    </p>
+
+    <paragraphs xml:id="ch3-probabilites-operations-bourse">
+        <title>Probabilités dans les opérations de bourse</title>
+        <p>
+            On peut considérer deux sortes de probabilités&#xa0;:
+        </p>
+
+        <p>
+            <!-- The ordinals 1°, 2° (a raised small o) are written with degree, as in ch2. -->
+            1<degree/> La probabilité que l'on pourrait appeler <em>mathématique</em>, c'est
+            celle que l'on peut déterminer <em>a priori</em>; celle que l'on étudie dans les
+            jeux de hasard.
+        </p>
+
+        <p>
+            2<degree/> La probabilité dépendant de faits à venir et, par conséquent,
+            impossible à prévoir d'une façon mathématique.
+        </p>
+
+        <p>
+            C'est cette dernière probabilité que cherche a prévoir le spéculateur,
+            il analyse les raisons qui peuvent influer sur la hausse ou sur la
+            baisse et sur l'amplitude des mouvements. Ses inductions sont absolument
+            personnelles, puisque sa contre-partie a nécessairement l'opinion
+            inverse.
+        </p>
+
+        <p>
+            Il semble que le marché, c'est-à-dire l'ensemble des spéculateurs,
+            ne doit croire <em>à un instant donné</em> ni à la hausse, ni à la baisse,
+            <!-- page 16 (PDF 24) -->
+            puisque, pour chaque cours coté, il y a autant d'acheteurs que de
+            vendeurs.
+        </p>
+
+        <p>
+            En réalité, le marché croit à la hausse provenant de la différence
+            entre les coupons et les reports; les vendeurs font un léger sacrifice
+            qu'ils considèrent comme compensé.
+        </p>
+
+        <p>
+            On peut ne pas tenir compte de cette différence, à la condition de
+            considérer les cours vrais correspondant à la liquidation, mais les
+            opérations se réglant sur les cours cotés, le vendeur paye la
+            différence.
+        </p>
+
+        <p>
+            Par la considération des cours vrais on peut dire&#xa0;:
+        </p>
+
+        <p>
+            <!-- "donné": the accent is not visible in the print ("donne"); "ni" (second): the dot of the -->
+            <!-- i is lost ("nı"). Kept at their sensible reading (PDF 24).                              -->
+            <em>Le marché ne croit, à un instant donné, ni à la hausse, ni à la baisse
+            du cours vrai.</em>
+        </p>
+
+        <p>
+            Mais, si le marché ne croit ni à la hausse, ni à la baisse du cours
+            vrai, il peut supposer plus ou moins probables des mouvements d'une
+            certaine amplitude.
+        </p>
+
+        <p>
+            La détermination de la loi de probabilité qu'admet le marché à un
+            instant donné sera l'objet de cette étude.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-esperance-mathematique">
+        <title>L'espérance mathématique</title>
+        <p>
+            On appelle <em>espérance mathématique</em>
+            d'un bénéfice éventuel le produit de ce bénéfice par la probabilité
+            correspondante.
+        </p>
+
+        <p>
+            L'<em>espérance mathématique totale</em> d'un joueur sera la somme des
+            produits des bénéfices éventuels par les probabilités correspondantes.
+        </p>
+
+        <p>
+            Il est évident qu'un joueur ne sera ni avantagé, ni lésé si son espérance
+            mathématique totale est nulle.
+        </p>
+
+        <p>
+            On dit alors que le jeu est <em>équitable</em>.
+        </p>
+
+        <p>
+            On sait que les jeux de courses et tous ceux qui sont pratiqués dans
+            les maisons de jeu ne sont pas équitables&#xa0;: la maison de jeu ou le
+            donneur s'il s'agit de paris aux courses, jouent avec une espérance
+            positive, et les pontes avec une espérance négative.
+        </p>
+
+        <p>
+            Dans ces sortes de jeux les pontes n'ont pas le choix entre l'opération
+            qu'ils font et sa contre-partie; comme il n'en est pas de même à
+            la Bourse, il peut sembler curieux que ces jeux ne soient pas équitables,
+            le vendeur acceptant <em>a priori</em> un désavantage si les reports sont
+            inférieurs aux coupons.
+        </p>
+
+        <!-- page 17 (PDF 25) -->
+        <p>
+            L'existence d'une seconde sorte de probabilités explique ce fait qui
+            peut sembler paradoxal.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-avantage-mathematique">
+        <title>L'avantage mathématique</title>
+        <p>
+            L'espérance mathématique nous indique
+            si un jeu est avantageux ou non&#xa0;: elle nous apprend de plus ce
+            que le jeu doit logiquement faire gagner ou faire perdre; mais elle ne
+            donne pas un coefficient représentant, en quelque sorte, la valeur
+            intrinsèque du jeu.
+        </p>
+
+        <p>
+            Ceci va nous amener à introduire une nouvelle notion&#xa0;: celle de
+            l'avantage mathématique.
+        </p>
+
+        <p>
+            Nous appellerons <em>avantage mathématique</em> d'un joueur le rapport de
+            son espérance positive à la somme arithmétique de ses espérances
+            positive et négative.
+        </p>
+
+        <p>
+            L'avantage mathématique varie comme la probabilité de zéro à un, il
+            est égal à <m>\frac{1}{2}</m> quand le jeu est équitable.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-principe-esperance">
+        <title>Principe de l'espérance mathématique</title>
+        <p>
+            On peut assimiler l'acheteur
+            au comptant à un joueur; en effet, si le titre peut monter après
+            l'achat, la baisse est également possible. Les causes de cette hausse
+            ou de cette baisse rentrent dans la seconde catégorie de probabilités.
+        </p>
+
+        <p>
+            D'après la première le titre<fn>Je considère le cas le plus simple d'un titre à revenu fixe, sinon l'augmentation du
+            revenu serait une probabilité de la seconde classe.</fn> doit monter d'une valeur égale à
+            l'importance de ses coupons; il en résulte qu'au point de vue de cette
+            première classe de probabilités&#xa0;:
+        </p>
+
+        <p>
+            <!-- This statement and the like ones below on PDF 25-26 are set in upright type. -->
+            L'espérance mathématique de l'acheteur au comptant est positive.
+        </p>
+
+        <p>
+            Il est évident qu'il en sera de même de l'espérance mathématique
+            de l'acheteur à terme si le report est nul, car son opération sera
+            assimilable à celle de l'acheteur au comptant.
+        </p>
+
+        <p>
+            Si le report sur la rente était de <m>25^{\mathrm{c}}</m>, l'acheteur ne serait pas plus
+            avantagé que le vendeur.
+        </p>
+
+        <p>
+            On peut donc dire&#xa0;:
+        </p>
+
+        <p>
+            Les espérances mathématiques de l'acheteur et du vendeur sont
+            nulles quand le report est de <m>25^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            Quand le report est inférieur à <m>25^{\mathrm{c}}</m>, ce qui est le cas ordinaire&#xa0;:
+        </p>
+
+        <!-- page 18 (PDF 26) -->
+        <p>
+            L'espérance mathématique de l'acheteur est positive, celle du
+            vendeur est négative.
+        </p>
+
+        <p>
+            Il faut toujours remarquer qu'il s'agit uniquement de la première
+            sorte de probabilités.
+        </p>
+
+        <p>
+            D'après ce qui a été vu précédemment, on peut toujours considérer
+            le report comme étant de <m>25^{\mathrm{c}}</m> à la condition de remplacer le cours
+            coté par le cours <em>vrai</em> correspondant à la liquidation; si donc, on
+            considère ces cours vrais on peut dire que&#xa0;:
+        </p>
+
+        <p>
+            Les espérances mathématiques de l'acheteur et du vendeur sont
+            nulles.
+        </p>
+
+        <p>
+            Au point de vue des reports on peut considérer la réponse des
+            primes comme se confondant avec la liquidation; donc&#xa0;:
+        </p>
+
+        <p>
+            <!-- "primes": a speck above the e looks like a grave accent ("primès", PDF 26). -->
+            Les espérances mathématiques de l'acheteur et du vendeur de
+            primes sont nulles.
+        </p>
+
+        <p>
+            En résumé, la considération des cours vrais permet d'énoncer ce
+            principe fondamental&#xa0;:
+        </p>
+
+        <p>
+            <em>L'espérance mathématique du spéculateur est nulle.</em>
+        </p>
+
+        <p>
+            Il faut bien se rendre compte de la généralité de ce principe&#xa0;: il
+            signifie que le marché, à un instant donné, considère comme ayant une
+            espérance nulle non seulement les opérations traitables actuellement,
+            mais encore celles qui seraient basées sur un mouvement ultérieur des
+            cours.
+        </p>
+
+        <p>
+            Par exemple, j'achète de la rente avec l'intention de la revendre
+            lorsqu'elle aura monté de <m>50^{\mathrm{c}}</m>, l'espérance de cette opération
+            complexe est nulle absolument comme si j'avais l'intention de revendre
+            ma rente en liquidation ou à un moment quelconque.
+        </p>
+
+        <p>
+            L'espérance d'une opération ne peut être positive ou négative que
+            s'il se produit un mouvement des cours, <em>a priori</em> elle est nulle.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-forme-generale-courbe">
+        <title>Forme générale de la courbe de probabilité</title>
+        <p>
+            <!-- The first y is printed upright, the second italic (PDF 26); both written as math. -->
+            La probabilité pour
+            que le cours <m>y</m> soit coté à une époque donnée est une fonction de <m>y</m>.
+        </p>
+
+        <p>
+            On pourra représenter cette probabilité par l'ordonnée d'une courbe
+            dont les abscisses correspondront aux différents cours.
+        </p>
+
+        <p>
+            Il est évident que le cours considéré par le marché comme le plus
+            probable est le cours vrai actuel&#xa0;: si le marché en jugeait autrement,
+            il coterait non pas ce cours, mais un autre plus ou moins élevé.
+        </p>
+
+        <!-- page 19 (PDF 27) -->
+        <p>
+            Dans la suite de cette étude, nous prendrons pour origine des
+            coordonnées le cours vrai correspondant à l'époque donnée. Le cours
+            pourra varier entre <m>-x_0</m> et <m>+\infty</m>; <m>x_0</m> étant le cours absolu actuel.
+        </p>
+
+        <p>
+            Nous supposerons qu'il puisse varier entre <m>-\infty</m> et <m>+\infty</m>; la
+            probabilité d'un écart plus grand que <m>x_0</m> étant considérée <em>a priori</em> comme tout
+            à fait négligeable.
+        </p>
+
+        <p>
+            Dans ces conditions, on peut admettre que la probabilité d'un écart
+            à partir du cours vrai est indépendante de la valeur absolue de ce
+            cours, et que la courbe des probabilités est symétrique par rapport au
+            cours vrai.
+        </p>
+
+        <p>
+            Dans ce qui suivra, il ne sera question que du cours relatif, l'origine
+            des coordonnées correspondra toujours au cours vrai actuel.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-loi-de-probabilite">
+        <title>La loi de probabilité</title>
+        <p>
+            La loi de probabilité peut se déterminer par
+            le principe de la probabilité composée.
+        </p>
+
+        <p>
+            Désignons par <m>p_{x,t}\,dx</m>, la probabilité pour que, à l'époque <m>t</m>, le cours
+            se trouve compris dans l'intervalle élémentaire <m>x, x + dx</m>.
+        </p>
+
+        <p>
+            Cherchons la probabilité pour que le cours <m>z</m> soit coté à l'époque
+            <m>t_1 + t_2</m>, le cours <m>x</m> ayant été coté à l'époque <m>t_1</m>.
+        </p>
+
+        <p>
+            En vertu du principe de la probabilité composée, la probabilité
+            cherchée sera égale au produit de la probabilité pour que le cours <m>x</m>
+            soit coté à l'époque <m>t_1</m>, c'est-à-dire <m>p_{x,t_1}\,dx</m>, multipliée par la
+            probabilité pour que, le cours <m>x</m> étant coté à l'époque <m>t_1</m>, le cours <m>z</m> soit coté
+            à l'époque <m>t_1 + t_2</m>, c'est-à-dire, multipliée par<fn xml:id="ch3-reading-1">In the scan, the second time subscript of <m>p_{z-x,t_2}\,dz</m> in this sentence looks like <m>t_1</m>, while in the displays below it is blurred and may read <m>t_2</m>. We read <m>t_2</m>, which the argument needs: the move from <m>x</m> to <m>z</m> takes the time <m>t_2</m>. <url href="https://github.com/Porism-library/bachelier-theorie-speculation-1900/issues/5" visual="the question on GitHub">See the question on GitHub</url></fn> <m>p_{z-x,t_2}\,dz</m>.
+        </p>
+
+        <p>
+            La probabilité cherchée est donc
+            <md>
+                <mrow>p_{x,t_1}\, p_{z-x,t_2}\, dx\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le cours pouvant se trouver à l'époque <m>t_1</m> dans tous les
+            intervalles <m>dx</m> compris entre <m>-\infty</m> et <m>+\infty</m>, la probabilité pour que le
+            cours <m>z</m> soit coté à l'époque <m>t_1 + t_2</m> sera
+            <md>
+                <mrow>\int_{-\infty}^{+\infty} p_{x,t_1}\, p_{z-x,t_2}\, dx\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité de ce cours <m>z</m>, à l'époque <m>t_1 + t_2</m>, a aussi pour
+            expression <m>p_{z,t_1+t_2}</m>; on a donc
+            <md>
+                <mrow>p_{z,t_1+t_2}\, dz = \int_{-\infty}^{+\infty} p_{x,t_1}\, p_{z-x,t_2}\, dx\, dz</mrow>
+            </md>
+            <!-- page 20 (PDF 28) -->
+            ou
+            <md>
+                <mrow>p_{z,t_1+t_2} = \int_{-\infty}^{+\infty} p_{x,t_1}\, p_{z-x,t_2}\, dx,</mrow>
+            </md>
+            telle est l'équation de condition à laquelle doit satisfaire la fonction <m>p</m>.
+        </p>
+
+        <p>
+            Cette équation est vérifiée, comme nous allons le voir, par la fonction
+            <md>
+                <mrow>p = A e^{-B^2 x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Remarquons dès maintenant que l'on doit avoir
+            <md>
+                <mrow>\int_{-\infty}^{+\infty} p\, dx = A \int_{-\infty}^{+\infty} e^{-B^2 x^2}\, dx = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'intégrale classique qui figure dans le premier terme a pour valeur
+            <m>\frac{\sqrt{\pi}}{B}</m>, on a donc <m>B = A\sqrt{\pi}</m> et, par suite
+            <md>
+                <mrow>p = A e^{-\pi A^2 x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            En posant <m>x = 0</m>, on obtient <m>A = p_0</m>, c'est-à-dire&#xa0;: A égale la
+            probabilité du cours coté actuellement.
+        </p>
+
+        <p>
+            Il faut donc établir que la fonction
+            <md>
+                <mrow>p = p_0 e^{-\pi p_0^2 x^2},</mrow>
+            </md>
+            où <m>p_0</m> dépend du temps, satisfait bien à l'équation de condition
+            ci-dessus.
+        </p>
+
+        <p>
+            Soient <m>p_1</m> et <m>p_2</m> les quantités correspondant à <m>p_0</m> et relatives aux
+            temps <m>t_1</m> et <m>t_2</m>, il faut prouver que l'expression
+            <md>
+                <mrow>\int_{-\infty}^{+\infty} p_1 e^{-\pi p_1^2 x^2} \times p_2 e^{-\pi p_2^2 (z-x)^2}\, dx</mrow>
+            </md>
+            peut se mettre sous la forme <m>A e^{-B^2 z^2}</m>; A et B ne dépendant que du
+            temps.
+        </p>
+
+        <p>
+            Cette intégrale devient, en remarquant que <m>z</m> est une constante,
+            <md>
+                <mrow>p_1 p_2 e^{-\pi p_2^2 z^2} \int_{-\infty}^{+\infty} e^{-\pi (p_1^2 + p_2^2) x^2 + 2\pi p_2^2 z x}\, dx</mrow>
+            </md>
+            ou
+            <!-- The bracket in the inner exponent carries no square in the print (PDF 28); kept as printed. -->
+            <md>
+                <mrow>p_1 p_2 e^{-\pi p_2^2 z^2 + \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi\left(x\sqrt{p_1^2 + p_2^2} - \frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}}\right)}\, dx;</mrow>
+            </md>
+            <!-- page 21 (PDF 29) -->
+            posons
+            <md>
+                <mrow>x\sqrt{p_1^2 + p_2^2} - \frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}} = u;</mrow>
+            </md>
+            nous aurons alors
+            <!-- No sign is printed between the two terms of the exponent (PDF 29); kept as printed. -->
+            <md>
+                <mrow>\frac{p_1 p_2 e^{-\pi p_2^2 z^2 \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}}}{\sqrt{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi u^2}\, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'intégrale ayant pour valeur 1, nous obtenons finalement
+            <md>
+                <mrow>\frac{p_1 p_2}{\sqrt{p_1^2 + p_2^2}}\, e^{-\pi \frac{p_1^2 p_2^2}{p_1^2 + p_2^2} z^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette expression ayant la forme désirée, on doit en conclure que la
+            probabilité s'exprime bien par la formule
+            <md>
+                <mrow>p = p_0 e^{-\pi p_0^2 x^2},</mrow>
+            </md>
+            dans laquelle <m>p_0</m> dépend du temps.
+        </p>
+
+        <p>
+            On voit que la probabilité est régie par la loi de Gauss déjà célèbre
+            dans le Calcul des probabilités.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-probabilite-fonction-temps">
+        <title>Probabilité en fonction du temps</title>
+        <p>
+            La formule antéprécédente nous
+            montre que les paramètres <m>p_0 = f(t)</m> satisfont à la relation
+            fonctionnelle
+            <md>
+                <mrow>f^2(t_1 + t_2) = \frac{f^2(t_1) f^2(t_2)}{f^2(t_1) + f^2(t_2)};</mrow>
+            </md>
+            différentions par rapport à <m>t_1</m>, puis par rapport à <m>t_2</m>. Le premier membre
+            ayant la même forme dans les deux cas, nous obtenons
+            <md>
+                <mrow>\frac{f'(t_1)}{f^3(t_1)} = \frac{f'(t_2)}{f^3(t_2)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette relation ayant lieu, quels que soient <m>t_1</m> et <m>t_2</m>, la valeur
+            commune des deux rapports est constante, et l'on a
+            <md>
+                <mrow>f'(t) = C f^3(t),</mrow>
+            </md>
+            d'où
+            <md>
+                <mrow>f(t) = p_0 = \frac{H}{\sqrt{t}},</mrow>
+            </md>
+            H désignant une constante.
+        </p>
+
+        <!-- page 22 (PDF 30) -->
+        <p>
+            Nous avons donc pour expression de la probabilité
+            <md>
+                <mrow>p = \frac{H}{\sqrt{t}}\, e^{-\frac{\pi H^2 x^2}{t}}.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-esperance-mathematique-2">
+        <title>Espérance mathématique</title>
+        <p>
+            L'espérance correspondant au cours <m>x</m>
+            a pour valeur
+            <md>
+                <mrow>\frac{Hx}{\sqrt{t}}\, e^{-\frac{\pi H^2 x^2}{t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'espérance positive totale est donc
+            <md>
+                <mrow>\int_0^{\infty} \frac{Hx}{\sqrt{t}}\, e^{-\frac{\pi H^2 x^2}{t}}\, dx = \frac{\sqrt{t}}{2\pi H}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous prendrons pour constante, dans notre étude, l'espérance
+            mathématique <m>k</m> correspondant à <m>t = 1</m>; nous aurons donc
+            <md>
+                <mrow>k = \frac{1}{2\pi H} \qquad \text{ou} \qquad H = \frac{1}{2\pi k}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>L'expression définitive de la probabilité est donc</em>
+            <md>
+                <mrow>p = \frac{1}{2\pi k\sqrt{t}}\, e^{-\frac{x^2}{4\pi k^2 t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>L'espérance mathématique</em>
+            <md>
+                <mrow>\int_0^{\infty} p x\, dx = k\sqrt{t}</mrow>
+            </md>
+            <em>est proportionnelle à la racine carrée du temps.</em>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-nouvelle-determination">
+        <title>Nouvelle détermination de la loi de probabilité</title>
+        <p>
+            L'expression de la
+            fonction <m>p</m> peut s'obtenir en suivant une voie différente de celle que
+            nous avons employée.
+        </p>
+
+        <p>
+            Je suppose que deux événements contraires A et B aient pour
+            probabilités respectives <m>p</m> et <m>q = 1 - p</m>. La probabilité pour que, sur
+            <m>m</m> événements, il s'en produise <m>\alpha</m> égaux à A et <m>m - \alpha</m> égaux à B a pour
+            expression
+            <md>
+                <mrow>\frac{m!}{\alpha!\,(m - \alpha)!}\, p^{\alpha} q^{m - \alpha}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 23 (PDF 31) -->
+        <p>
+            C'est un des termes du développement de <m>(p + q)^m</m>.
+        </p>
+
+        <p>
+            La plus grande de ces probabilités a lieu pour
+            <md>
+                <mrow>\alpha = mp \qquad \text{et} \qquad (m - \alpha) = mq.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Considérons le terme dont l'exposant de <m>p</m> est <m>mp + h</m>, la probabilité
+            correspondante est
+            <md>
+                <mrow>\frac{m!}{(mp + h)!\,(mq - h)!}\, p^{mp + h} q^{mq - h}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La quantité <m>h</m> est appelée l'<em>écart</em>.
+        </p>
+
+        <p>
+            Cherchons quelle serait l'espérance mathématique d'un joueur qui
+            toucherait une somme égale à l'écart quand cet écart serait positif.
+        </p>
+
+        <p>
+            <!-- "multiplier": the m is a turned sort and prints like a w ("wultiplier", PDF 31); kept at -->
+            <!-- its sensible reading.                                                                   -->
+            Nous venons de voir que la probabilité d'un écart <m>h</m> est le terme du
+            développement de <m>(p + q)^m</m> dans lequel l'exposant de <m>p</m> est <m>mp + h</m> et
+            celui de <m>q</m>, <m>mq - h</m>. Pour obtenir l'espérance mathématique
+            correspondant à ce terme, il faudra multiplier cette probabilité par <m>h</m>; or
+            <md>
+                <mrow>h = q(mp + h) - p(mq - h),</mrow>
+            </md>
+            <m>mp + h</m> et <m>mq - h</m> sont les exposants de <m>p</m> et de <m>q</m> dans le terme de
+            <m>(p + q)^m</m>. Multiplier un terme
+            <md>
+                <mrow>q^{\mu} p^{\nu}</mrow>
+            </md>
+            par
+            <md>
+                <mrow>\nu q - \mu p = pq\left(\frac{\nu}{p} - \frac{\mu}{q}\right),</mrow>
+            </md>
+            c'est prendre la dérivée par rapport à <m>p</m>, en retrancher la dérivée par
+            rapport à <m>q</m>, et multiplier la différence par <m>pq</m>.
+        </p>
+
+        <p>
+            Pour obtenir l'espérance mathématique totale, nous devons donc
+            prendre les termes du développement de <m>(p + q)^m</m> pour lesquels <m>h</m> est
+            positif, c'est-à-dire
+            <md>
+                <mrow>p^m + m p^{m-1} q + \frac{m(m - 1)}{1\cdot 2}\, p^{m-2} q^2 + \dots + \frac{m!}{mp!\, mq!}\, p^{mp} q^{mq},</mrow>
+            </md>
+            et retrancher la dérivée par rapport à <m>q</m> de la dérivée par rapport à <m>p</m>,
+            pour multiplier ensuite le résultat par <m>pq</m>.
+        </p>
+
+        <p>
+            La dérivée du second terme par rapport à <m>q</m> est égale à la dérivée du
+            premier par rapport à <m>p</m>, la dérivée du troisième par rapport à <m>q</m> est la
+            dérivée du second par rapport à <m>p</m>, et ainsi de suite. Les termes se
+            <!-- page 24 (PDF 32) -->
+            détruisent donc deux à deux et il ne reste que la dérivée du dernier par
+            rapport à <m>p</m>
+            <md>
+                <mrow>\frac{m!}{mp!\, mq!}\, p^{mp} q^{mq}\, mpq.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La valeur moyenne de l'écart <m>h</m> serait égale au double de cette
+            quantité.
+        </p>
+
+        <p>
+            Lorsque le nombre <m>m</m> est suffisamment grand, on peut simplifier les
+            expressions précédentes en faisant usage de la formule asymptotique
+            de Stirling
+            <md>
+                <mrow>n! = e^{-n} n^n \sqrt{2\pi n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On obtient ainsi pour l'espérance mathématique la valeur
+            <md>
+                <mrow>\frac{\sqrt{mpq}}{\sqrt{2\pi}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité pour que l'écart <m>h</m> soit compris entre <m>h</m> et <m>h + dh</m> aura
+            pour expression
+            <md>
+                <mrow>\frac{dh}{\sqrt{2\pi mpq}}\, e^{-\frac{h^2}{2mpq}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous pouvons appliquer la théorie qui précède à notre étude. On
+            peut supposer le temps divisé en intervalles très petits <m>\Delta t</m>; de sorte que
+            <m>t = m\,\Delta t</m>; pendant le temps <m>\Delta t</m> le cours variera probablement très peu.
+        </p>
+
+        <p>
+            Formons la somme des produits des écarts qui peuvent exister à
+            l'époque <m>\Delta t</m> par les probabilités correspondantes; c'est-à-dire <m>\int_0^{\infty} px\, dx</m>,
+            <m>p</m> étant la probabilité de l'écart <m>x</m>.
+        </p>
+
+        <p>
+            Cette intégrale doit être finie, car, par suite de la petitesse supposée
+            de <m>\Delta t</m>, les écarts considérables ont une probabilité évanouissante. Cette
+            intégrale exprime du reste une espérance mathématique, qui ne peut
+            être finie si elle correspond à un intervalle de temps très petit.
+        </p>
+
+        <p>
+            Désignons par <m>\Delta x</m> le double de la valeur de l'intégrale ci-dessus;
+            <m>\Delta x</m> sera la moyenne des écarts ou l'écart moyen pendant le temps <m>\Delta t</m>.
+        </p>
+
+        <p>
+            Si le nombre <m>m</m> des épreuves est très grand et si la probabilité reste
+            la même à chaque épreuve, nous pourrons supposer que le cours varie
+            <!-- page 25 (PDF 33) -->
+            pendant chacune des épreuves <m>\Delta t</m> de l'écart moyen <m>\Delta x</m>; la hausse <m>\Delta x</m>
+            aura pour probabilité <m>\frac{1}{2}</m>, comme aussi la baisse <m>-\Delta x</m>.
+        </p>
+
+        <p>
+            La formule qui précède donnera donc, en y faisant <m>p = q = \frac{1}{2}</m>, la
+            probabilité pour que, à l'époque <m>t</m>, le cours soit compris entre <m>x</m> et
+            <m>x + dx</m>, ce sera
+            <md>
+                <mrow>\frac{2\, dx\sqrt{\Delta t}}{\sqrt{2\pi}\sqrt{t}}\, e^{-\frac{2x^2 \Delta t}{t}},</mrow>
+            </md>
+            <!-- The numerator 2 of the next fraction is damaged in the print (PDF 33). -->
+            ou, en posant <m>H = \frac{2}{\sqrt{2\pi}}\sqrt{\Delta t}</m>,
+            <md>
+                <mrow>\frac{H\, dx}{\sqrt{t}}\, e^{-\frac{\pi H^2 x^2}{t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'espérance mathématique aura pour expression
+            <md>
+                <mrow>\frac{\sqrt{t}}{2\sqrt{2\pi}\sqrt{\Delta t}} = \frac{\sqrt{t}}{2\pi H}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- "t = 1": the 1 is printed full height, like a capital I (PDF 33). -->
+            Si nous prenons pour constante l'espérance mathématique <m>k</m>
+            correspondant à <m>t = 1</m>, nous trouvons, comme précédemment,
+            <md>
+                <mrow>p = \frac{1}{2\pi k\sqrt{t}}\, e^{-\frac{x^2}{4\pi k^2 t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Les formules précédentes donnent <m>\Delta t = \frac{1}{8\pi k^2}</m>; la variation moyenne
+            pendant cet intervalle de temps est
+            <md>
+                <mrow>\Delta x = \frac{\sqrt{2}}{2\sqrt{\pi}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous posons <m>x = n\,\Delta x</m>, la probabilité aura pour expression
+            <!-- The digit under the radical has the shape of this book's 3 (compare 1 + 3α on PDF 35), -->
+            <!-- not of its 2; the computation from the preceding formulas gives √2. Kept as printed.    -->
+            <md>
+                <mrow>p = \frac{\sqrt{3}}{\sqrt{\pi}\sqrt{m}}\, e^{-\frac{n^2}{\pi m}}.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-courbe-des-probabilites">
+        <title>Courbe des probabilités</title>
+        <p>
+            La fonction
+            <md>
+                <mrow>p = p_0 e^{-\pi p_0^2 x^2}</mrow>
+            </md>
+            peut se représenter par une courbe dont l'ordonnée est maxima à
+            <!-- page 26 (PDF 34) -->
+            l'origine et qui présente deux points d'inflexion pour
+            <md>
+                <mrow>x = \pm\frac{1}{p_0\sqrt{2\pi}} = \pm\sqrt{2\pi}\, k\sqrt{t}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Ces mêmes valeurs de <m>x</m> sont aussi les abscisses des maxima et
+            minima des courbes d'espérance mathématique, dont l'équation est
+            <md>
+                <mrow>y = \pm px.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité du cours <m>x</m> est une fonction de <m>t</m>; elle croît jusqu'à
+            une certaine époque et décroît ensuite. La dérivée <m>\frac{dp}{dt} = 0</m> lorsque
+            <m>t = \frac{x^2}{2\pi k^2}</m>. La probabilité du cours <m>x</m> est donc maxima quand ce cours
+            correspond au point d'inflexion de la courbe des probabilités.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-probabilite-intervalle">
+        <title>Probabilité dans un intervalle donné</title>
+        <p>
+            L'intégrale
+            <md>
+                <mrow>\frac{1}{2\pi k\sqrt{t}} \int_0^x e^{-\frac{x^2}{4\pi k^2 t}}\, dx = \frac{c}{\sqrt{\pi}} \int_0^x e^{-c^2 x^2}\, dx</mrow>
+            </md>
+            n'est pas exprimable en termes finis, mais on peut donner son
+            développement en série
+            <md>
+                <mrow>\frac{1}{\sqrt{\pi}} \left[ cx - \frac{\frac{1}{3}(cx)^3}{1} + \frac{\frac{1}{5}(cx)^5}{1\cdot 2} - \frac{\frac{1}{7}(cx)^7}{1\cdot 2\cdot 3} + \dots \right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette série converge assez lentement pour les valeurs très fortes
+            de <m>cx</m>. Laplace a donné pour ce cas l'intégrale définie sous la forme
+            d'une fraction continue fort aisée à calculer
+            <md>
+                <mrow>\frac{1}{2} - \frac{e^{-c^2 x^2}}{2cx\sqrt{\pi}}\, \cfrac{1}{1 + \cfrac{\alpha}{1 + \cfrac{2\alpha}{1 + \cfrac{3\alpha}{1 + \dotsb}}}},</mrow>
+            </md>
+            dans laquelle <m>\alpha = \frac{1}{2c^2 x^2}</m>.
+        </p>
+
+        <!-- page 27 (PDF 35) -->
+        <p>
+            Les réduites successives sont
+            <md>
+                <mrow>\frac{1}{1 + \alpha}, \quad \frac{1 + 2\alpha}{1 + 3\alpha}, \quad \frac{1 + 5\alpha}{1 + 6\alpha + 3\alpha^2}, \quad \frac{1 + 9\alpha + 8\alpha^2}{1 + 10\alpha + 15\alpha^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il existe un autre procédé permettant de calculer l'intégrale ci-dessus
+            quand <m>x</m> est un grand nombre.
+        </p>
+
+        <p>
+            On a
+            <md>
+                <mrow>\int_x^{\infty} e^{-x^2}\, dx = \int_x^{\infty} \frac{1}{2x}\, e^{-x^2}\, 2x\, dx;</mrow>
+            </md>
+            en intégrant par parties, on obtient alors
+            <md>
+                <mrow>\int_x^{\infty} e^{-x^2}\, dx &amp;= \frac{e^{-x^2}}{2x} - \int_x^{\infty} e^{-x^2} \frac{dx}{2x^2}</mrow>
+                <mrow>&amp;= \frac{e^{-x^2}}{2x} - \frac{e^{-x^2}}{4x^3} + \int_x^{\infty} e^{-x^2} \frac{1\cdot 3}{4x^4}\, dx</mrow>
+                <mrow>&amp;=\frac{e^{-x^2}}{2x} - \frac{e^{-x^2}}{4x^3} + \frac{e^{-x^2}\, 1\cdot 3}{8x^5} - \int_x^{\infty} e^{-x^2} \frac{1\cdot 3\cdot 5}{8x^6}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le terme général de la série a pour expression
+            <md>
+                <mrow>\frac{1\cdot 3\cdot 5 \dots (2n - 1)}{2^{2n-1} x^{2n+1}}\, e^{-x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le rapport d'un terme au précédent dépasse l'unité lorsque
+            <m>2n + 1 \gt 4x^2</m>. La série diverge donc à partir d'un certain terme. On
+            peut obtenir une limite supérieure de l'intégrale qui sert de reste.
+        </p>
+
+        <p>
+            On a, en effet,
+            <md>
+                <mrow>\frac{1\cdot 3\cdot 5 \dots (2n + 1)}{2^{2n-1}} \int_x^{\infty} \frac{e^{-x^2}}{x^{2n+2}}\, dx &amp;\lt\frac{1\cdot 3\cdot 5 \dots (2n + 1)}{2^{2n-1}}\, e^{-x^2} \int_x^{\infty} \frac{dx}{x^{2n+2}}</mrow>
+                <mrow>&amp;= \frac{1\cdot 3\cdot 5 \dots (2n - 1)}{2^{2n-1} x^{2n+1}}\, e^{-x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Or cette dernière quantité est le terme qui précédait l'intégrale.
+            Le terme complémentaire est donc toujours plus petit que celui qui le
+            précède.
+        </p>
+
+        <p>
+            On a édité des tables donnant les valeurs de l'intégrale
+            <md>
+                <mrow>\Theta(y) = \frac{2}{\sqrt{\pi}} \int_0^y e^{-y^2}\, dy.</mrow>
+            </md>
+        </p>
+
+        <!-- page 28 (PDF 36) -->
+        <p>
+            On aura évidemment
+            <md>
+                <mrow>\int_0^x p\, dx = \frac{1}{2}\, \Theta\left(\frac{x}{2k\sqrt{\pi}\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité
+            <md>
+                <mrow>\mathcal{P} = \int_x^{\infty} p\, dx = \frac{1}{2} - \frac{1}{2}\, \frac{2}{\sqrt{\pi}} \int_0^{\frac{x}{2\sqrt{\pi}\, k\sqrt{t}}} e^{-\lambda^2}\, d\lambda,</mrow>
+            </md>
+            pour que le cours <m>x</m> soit atteint ou dépassé à l'époque <m>t</m>, croît
+            constamment avec le temps. Si <m>t</m> était infini, elle serait égale à <m>\frac{1}{2}</m>, résultat
+            évident.
+        </p>
+
+        <p>
+            La probabilité
+            <md>
+                <mrow>\int_{x_1}^{x_2} p\, dx = \frac{1}{\sqrt{\pi}} \int_{\frac{x_1}{2\sqrt{\pi}\, k\sqrt{t}}}^{\frac{x_2}{2\sqrt{\pi}\, k\sqrt{t}}} e^{-\lambda^2}\, d\lambda</mrow>
+            </md>
+            pour que le cours se trouve compris à l'époque <m>t</m>, dans l'intervalle
+            fini <m>x_2</m>, <m>x_1</m>, est nulle pour <m>t = 0</m> et pour <m>t = \infty</m>. Elle est maxima
+            lorsque
+            <md>
+                <mrow>t = \frac{1}{4\pi k^2}\, \frac{x_2^2 - x_1^2}{\log\frac{x_2}{x_1}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous supposons l'intervalle <m>x_2</m>, <m>x_1</m> très petit, nous retrouvons
+            pour époque de la probabilité maxima
+            <md>
+                <mrow>t = \frac{x^2}{2\pi k^2}.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-ecart-probable">
+        <title>Écart probable</title>
+        <p>
+            Nous appellerons ainsi l'intervalle <m>\pm\alpha</m> tel que,
+            au bout du temps <m>t</m>, le cours ait autant de chances de rester compris
+            dans cet intervalle que de chances de le dépasser.
+        </p>
+
+        <p>
+            La quantité <m>\alpha</m> se détermine par l'équation
+            <md>
+                <mrow>\int_0^{\alpha} p\, dx = \frac{1}{4}</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\Theta\left(\frac{\alpha}{2k\sqrt{\pi}\sqrt{t}}\right) = \frac{1}{2},</mrow>
+            </md>
+            <!-- page 29 (PDF 37) -->
+            c'est-à-dire
+            <md>
+                <mrow>\alpha = 2 \times 0{,}4769\, k\sqrt{\pi}\sqrt{t} = 1{,}688\, k\sqrt{t};</mrow>
+            </md>
+            cet intervalle est proportionnel à la racine carrée du temps.
+        </p>
+
+        <p>
+            Plus généralement, considérons l'intervalle <m>\pm\beta</m> tel que la
+            probabilité pour que, à l'époque <m>t</m>, le cours soit compris dans cet intervalle
+            soit égale à <m>u</m>, nous aurons
+            <md>
+                <mrow>\int_0^{\beta} p\, dx = \frac{u}{2}</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\Theta\left(\frac{\beta}{2k\sqrt{\pi}\sqrt{t}}\right) = u.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous voyons que cet intervalle est proportionnel à la racine carrée
+            du temps.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-rayonnement">
+        <title>Rayonnement de la probabilité</title>
+        <p>
+            Je vais chercher directement
+            l'expression de la probabilité <m>\mathcal{P}</m> pour que le cours <m>x</m> soit atteint ou
+            dépassé à l'époque <m>t</m>. Nous avons vu précédemment qu'en divisant le
+            temps en intervalles très petits <m>\Delta t</m>, on pouvait considérer, pendant
+            un intervalle <m>\Delta t</m>, le cours comme variant de la quantité fixe et très
+            petite <m>\Delta x</m>.
+        </p>
+
+        <p>
+            Je suppose que, à l'époque <m>t</m>, les cours <m>x_{n-2}, x_{n-1}, x_n, x_{n+1}, x_{n+2}, \dots</m>
+            différant entre eux de la quantité <m>\Delta x</m>, aient pour probabilités
+            respectives&#xa0;: <m>p_{n-2}, p_{n-1}, p_n, p_{n+1}, p_{n+2}, \dots</m>. De la connaissance de la
+            distribution des probabilités à l'époque <m>t</m>, on déduit aisément la
+            distribution des probabilités à l'époque <m>t + \Delta t</m>. Supposons, par exemple,
+            que le cours <m>x_n</m> soit coté à l'époque <m>t</m>; à l'époque <m>t + \Delta t</m> seront cotés
+            les cours <m>x_{n+1}</m> ou <m>x_{n-1}</m>. La probabilité <m>p_n</m>, pour que le cours <m>x_n</m> soit
+            coté à l'époque <m>t</m>, se décomposera en deux probabilités à l'époque
+            <m>t + \Delta t</m>; le cours <m>x_{n-1}</m> aura de ce fait pour probabilité <m>\frac{p_n}{2}</m>, et le cours
+            <m>x_{n+1}</m> aura du même fait pour probabilité <m>\frac{p_n}{2}</m>.
+        </p>
+
+        <p>
+            Si le cours <m>x_{n-1}</m> est coté à l'époque <m>t + \Delta t</m>, c'est que, à l'époque <m>t</m>,
+            les cours <m>x_{n-2}</m> ou <m>x_n</m> ont été cotés; la probabilité du cours <m>x_{n-1}</m> à
+            <!-- page 30 (PDF 38) -->
+            l'époque <m>t + \Delta t</m> est donc <m>\frac{p_{n-2} + p_n}{2}</m>; celle du cours <m>x_n</m> est, à la même
+            époque, <m>\frac{p_{n-1} + p_{n+1}}{2}</m>, celle du cours <m>x_{n+1}</m> est <m>\frac{p_n + p_{n+2}}{2}</m>, etc.
+        </p>
+
+        <p>
+            Pendant le temps <m>\Delta t</m>, le cours <m>x_n</m> a, en quelque sorte, émis vers le
+            cours <m>x_{n+1}</m> la probabilité <m>\frac{p_n}{2}</m>; le cours <m>x_{n+1}</m> a, émis vers le cours <m>x_n</m>, la
+            probabilité <m>\frac{p_{n+1}}{2}</m>. Si <m>p_n</m> est plus grand que <m>p_{n+1}</m>, l'échange de
+            probabilité est <m>\frac{p_n - p_{n+1}}{2}</m> de <m>x_n</m> vers <m>x_{n+1}</m>.
+        </p>
+
+        <p>
+            On peut donc dire&#xa0;:
+        </p>
+
+        <p>
+            <em>Chaque cours</em> <m>x</m> <em>rayonne pendant l'élément de temps vers le cours voisin
+            une quantité de probabilité proportionnelle à la différence de leurs
+            probabilités.</em>
+        </p>
+
+        <p>
+            Je dis proportionnelle, car on doit tenir compte du rapport de <m>\Delta x</m> à <m>\Delta t</m>.
+        </p>
+
+        <p>
+            La loi qui précède peut, par analogie avec certaines théories
+            physiques, être appelée la <em>loi du rayonnement</em> ou de diffusion de la
+            probabilité.
+        </p>
+
+        <p>
+            Je considère la probabilité <m>\mathcal{P}</m> pour que le cours <m>x</m> se trouve à
+            l'époque <m>t</m> dans l'intervalle <m>x, \infty</m> et j'évalue l'accroissement de cette
+            probabilité pendant le temps <m>\Delta t</m>.
+        </p>
+
+        <p>
+            Soit <m>p</m> la probabilité du cours <m>x</m> à l'époque <m>t</m>, <m>p = -\frac{d\mathcal{P}}{dx}</m>. Évaluons la
+            probabilité qui, pendant le temps <m>\Delta t</m>, passe, en quelque sorte, à travers
+            le cours <m>x</m>; c'est, d'après ce qui vient d'être dit,
+            <md>
+                <mrow>\frac{1}{c^2}\left(p - \frac{dp}{dx} - p\right) \Delta t = -\frac{1}{c^2}\, \frac{dp}{dx}\, \Delta t = \frac{1}{c^2}\, \frac{d^2\mathcal{P}}{dx^2}\, \Delta t,</mrow>
+            </md>
+            <m>c</m> désignant une constante.
+        </p>
+
+        <p>
+            Cet accroissement de probabilité a aussi pour expression <m>\frac{d\mathcal{P}}{dt}\Delta t</m>. On
+            a donc
+            <md>
+                <mrow>c^2 \frac{\partial\mathcal{P}}{\partial t} - \frac{\partial^2\mathcal{P}}{\partial x^2} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            C'est une équation de Fourier.
+        </p>
+
+        <p>
+            La théorie qui précède suppose les variations de cours discontinues;
+            on peut arriver à l'équation de Fourier sans faire cette hypothèse, en
+            <!-- page 31 (PDF 39) -->
+            remarquant que dans un intervalle de temps très petit <m>\Delta t</m>, le cours
+            varie d'une façon continue, mais d'une quantité très petite inférieure
+            à <m>\varepsilon</m>, par exemple.
+        </p>
+
+        <p>
+            Nous désignerons par <m>\varpi</m> la probabilité correspondant à <m>p</m> et relative
+            à <m>\Delta t</m>.
+        </p>
+
+        <p>
+            D'après notre hypothèse, le cours ne pourra varier qu'à l'intérieur
+            des limites <m>\pm\varepsilon</m> dans le temps <m>\Delta t</m> et l'on aura par suite
+            <md>
+                <mrow>\int_{-\varepsilon}^{+\varepsilon} \varpi\, dx = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le cours peut être <m>x - m</m> à l'époque <m>t</m>; <m>m</m> étant positif et plus petit
+            que <m>\varepsilon</m>; la probabilité de cette éventualité est <m>p_{x-m}</m>.
+        </p>
+
+        <p>
+            La probabilité pour que le cours <m>x</m> soit dépassé à l'époque <m>t + \Delta t</m>,
+            ayant été égal à <m>x - m</m> à l'époque <m>t</m>, aura pour valeur, en vertu du
+            principe de la probabilité composée,
+            <md>
+                <mrow>p_{x-m} \int_{\varepsilon - m}^{\varepsilon} \varpi\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le cours peut être <m>x + m</m>, à l'époque <m>t</m>; la probabilité de cette
+            éventualité est <m>p_{x+m}</m>.
+        </p>
+
+        <p>
+            La probabilité pour que le cours soit inférieur à <m>x</m> à l'époque <m>t + \Delta t</m>,
+            ayant été égal à <m>x + m</m> à l'époque <m>t</m>, aura pour valeur, en vertu du
+            principe précédemment invoqué,
+            <md>
+                <mrow>p_{x+m} \int_{\varepsilon - m}^{\varepsilon} \varpi\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'accroissement de la probabilité <m>\mathcal{P}</m>, dans l'intervalle de temps <m>\Delta t</m>,
+            sera égal à la somme des expressions telles que
+            <md>
+                <mrow>(p_{x-m} - p_{x+m}) \int_{\varepsilon - m}^{\varepsilon} \varpi\, dx</mrow>
+            </md>
+            pour toutes les valeurs de <m>m</m> depuis zéro jusqu'à <m>\varepsilon</m>.
+        </p>
+
+        <p>
+            Développons les expressions de <m>p_{x-m}</m> et <m>p_{x+m}</m> en négligeant les termes
+            qui contiennent <m>m^2</m>, nous aurons
+            <!-- The second line is printed with "+" where the first has "=" (PDF 39); kept as printed. -->
+            <md>
+                <mrow>p_{x-m} = p_x - m\frac{dp_x}{dx},</mrow>
+                <mrow>p_{x+m} + p_x + m\frac{dp_x}{dx}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 32 (PDF 40) -->
+        <p>
+            L'expression ci-dessus devient alors
+            <md>
+                <mrow>-\frac{dp}{dx} \int_{\varepsilon - m}^{\varepsilon} 2m\varpi\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'accroissement cherché a donc pour valeur
+            <md>
+                <mrow>-\frac{dp}{dx} \int_0^{\varepsilon} \int_{\varepsilon - m}^{\varepsilon} 2m\varpi\, dx\, dm.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'intégrale ne dépend pas de <m>x</m>, de <m>t</m> ou de <m>p</m>, c'est une constante.
+            L'accroissement de la probabilité <m>\mathcal{P}</m> a donc bien pour expression
+            <md>
+                <mrow>\frac{1}{c^2}\, \frac{dp}{dx}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'équation de Fourier a pour intégrale
+            <md>
+                <mrow>\mathcal{P} = \int_0^{\infty} f\left(t - \frac{c^2 x^2}{2\alpha^2}\right) e^{-\frac{\alpha^2}{2}}\, d\alpha.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La fonction arbitraire <m>f</m> se détermine par les considérations
+            suivantes&#xa0;:
+        </p>
+
+        <p>
+            On doit avoir <m>\mathcal{P} = \frac{1}{2}</m> si <m>x = 0</m>, <m>t</m> ayant une valeur positive
+            quelconque; et <m>\mathcal{P} = 0</m> lorsque <m>t</m> est négatif.
+        </p>
+
+        <p>
+            En posant <m>x = 0</m> dans l'intégrale ci-dessus, on a
+            <md>
+                <mrow>\mathcal{P} = f(t) \int_0^{\infty} e^{-\frac{\alpha^2}{2}}\, d\alpha = \frac{\sqrt{\pi}}{\sqrt{2}}\, f(t),</mrow>
+            </md>
+            c'est-à-dire
+            <md>
+                <mrow>f(t) &amp;= \frac{1}{\sqrt{2}\sqrt{\pi}} &amp;&amp; \text{pour } t \gt 0,</mrow>
+                <mrow>f(t) &amp;= 0 &amp;&amp; \text{pour } t \lt 0.</mrow>
+            </md>
+            Cette dernière égalité nous montre que l'intégrale <m>\mathcal{P}</m> aura ses éléments
+            nuls tant que <m>t - \frac{c^2 x^2}{2\alpha^2}</m> sera plus petit que zéro, c'est-à-dire tant que
+            <m>\alpha</m> sera plus petit que <m>\frac{cx}{\sqrt{2}\sqrt{t}}</m>; on doit donc prendre pour limite inférieure
+            <!-- page 33 (PDF 41) -->
+            dans l'intégrale <m>\mathcal{P}</m>, la quantité <m>\frac{cx}{\sqrt{2}\sqrt{t}}</m> et l'on a
+            <md>
+                <mrow>\mathcal{P} = \frac{1}{\sqrt{2}\sqrt{\pi}} \int_{\frac{cx}{\sqrt{2}\sqrt{t}}}^{\infty} e^{-\frac{\alpha^2}{2}}\, d\alpha = \frac{1}{\sqrt{\pi}} \int_{\frac{cx}{2\sqrt{t}}}^{\infty} e^{-\lambda^2}\, d\lambda,</mrow>
+            </md>
+            ou, en remplaçant <m>\int_{\frac{cx}{2\sqrt{t}}}^{\infty}</m> par <m>\int_0^{\infty} - \int_0^{\frac{cx}{2\sqrt{t}}}</m>,
+            <md>
+                <mrow>\mathcal{P} = \frac{1}{2} - \frac{1}{2}\, \frac{2}{\sqrt{\pi}} \int_0^{\frac{cx}{2\sqrt{t}}} e^{-\lambda^2}\, d\lambda,</mrow>
+            </md>
+            formule précédemment trouvée.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-loi-ecarts-primes">
+        <title>Loi des écarts de primes</title>
+        <p>
+            Pour connaître la loi qui régit le rapport
+            de l'importance des primes et leurs écarts, nous appliquerons à
+            l'acheteur de prime le principe de l'espérance mathématique&#xa0;:
+        </p>
+
+        <p>
+            <em>L'espérance mathématique de l'acheteur de prime est nulle.</em>
+        </p>
+
+        <p>
+            Prenons pour origine le cours vrai du ferme (<xref ref="ch3-figure-5"/>).
+        </p>
+
+        <p>
+            Soit <m>p</m> la probabilité au cours <m>\pm x</m>, c'est-à-dire dans le cas actuel la
+            probabilité pour que la réponse des primes ait lieu au cours <m>\pm x</m>.
+        </p>
+
+        <p>
+            Soit <m>m + h</m> l'écart vrai de la prime dont <m>h</m>.
+        </p>
+
+        <p>
+            Exprimons que l'espérance mathématique totale est nulle.
+        </p>
+
+        <!-- Original: Fig. 5 (label above the drawing, no caption). -->
+        <figure xml:id="ch3-figure-5">
+            <caption/>
+            <image source="ch3-figure-5" width="45%">
+                <description>
+                    <p>
+                        A horizontal axis labelled x at its right end and a vertical axis labelled y at its top,
+                        crossing at O. On the horizontal axis, a short distance to the right of O, the letter m.
+                        A horizontal line below the x axis, running from the left to a point under the end of m,
+                        joined to the x axis by a dotted vertical segment marked h. From that point a straight line
+                        rises at 45 degrees to the right, crossing the x axis and going on upward.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Nous évaluerons cette espérance&#xa0;:
+        </p>
+
+        <!-- Set as three lines, the second and third with ditto marks (») under the words of the first. -->
+        <tabular halign="left">
+            <row>
+                <cell>1<degree/></cell>
+                <cell>Pour les cours</cell>
+                <cell>compris entre</cell>
+                <cell><m>-\infty</m> et <m>m</m>,</cell>
+            </row>
+            <row>
+                <cell>2<degree/></cell>
+                <cell halign="center">»</cell>
+                <cell halign="center">»</cell>
+                <cell><m>m</m> et <m>m + h</m>,</cell>
+            </row>
+            <row>
+                <cell>3<degree/></cell>
+                <cell halign="center">»</cell>
+                <cell halign="center">»</cell>
+                <cell><m>m + h</m> et <m>+\infty</m>.</cell>
+            </row>
+        </tabular>
+
+        <!-- page 34 (PDF 42) -->
+        <p>
+            <!-- "+ ∞" as printed here (PDF 42); the list on PDF 41 has "−∞". -->
+            1<degree/> Pour tous les cours compris entre <m>+\infty</m> et <m>m</m>, la prime est
+            abandonnée, c'est-à-dire que l'acheteur subit une perte <m>h</m>. Son espérance
+            mathématique pour un cours compris dans l'intervalle donné est donc
+            <m>-ph</m> et pour tout l'intervalle
+            <md>
+                <mrow>-h \int_{-\infty}^{m} p\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            2<degree/> Pour un cours <m>x</m> compris entre <m>m</m> et <m>m + h</m>, la perte de
+            l'acheteur sera <m>m + h - x</m>; l'espérance mathématique correspondante sera
+            <m>-p(m + h - x)</m> et pour l'intervalle entier
+            <md>
+                <mrow>-\int_{m}^{m+h} p(m + h - x)\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            3<degree/> Pour un cours <m>x</m> compris entre <m>m + h</m> et <m>\infty</m>, le bénéfice de
+            l'acheteur sera <m>x - m - h</m>; l'espérance mathématique correspondante
+            sera <m>p(x - m - h)</m> et pour tout l'intervalle
+            <md>
+                <mrow>\int_{m+h}^{\infty} p(x - m - h)\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le principe de l'espérance totale donnera donc
+            <md>
+                <mrow>\int_{m+h}^{\infty} p(x - m - h)\, dx - \int_{m}^{m+h} p(m + h - x)\, dx - h \int_{-\infty}^{m} p\, dx = 0</mrow>
+            </md>
+            ou, en faisant les réductions,
+            <md>
+                <mrow>h + m \int_{m}^{\infty} p\, dx = \int_{m}^{\infty} px\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Telle est l'équation aux intégrales définies qui établit une relation
+            entre les probabilités, les écarts de prime et leur importance.
+        </p>
+
+        <p>
+            Dans le cas où le pied de la prime tomberait du côté des <m>x</m> négatifs,
+            comme le montre la <xref ref="ch3-figure-6"/>, <m>m</m> serait négatif et l'on arriverait à la
+            relation
+            <md>
+                <mrow>\frac{2h + m}{2} + m \int_0^{-m} p\, dx = \int_{-m}^{\infty} px\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Par suite de la symétrie des probabilités, la fonction <m>p</m> devant être
+            <!-- page 35 (PDF 43) -->
+            paire, il en résulte que les deux équations ci-dessus n'en forment
+            qu'une.
+        </p>
+
+        <!-- Original: Fig. 6 (label above the drawing, no caption). -->
+        <figure xml:id="ch3-figure-6">
+            <caption/>
+            <image source="ch3-figure-6" width="45%">
+                <description>
+                    <p>
+                        A horizontal axis and a vertical axis crossing near the middle. Just left of the vertical axis,
+                        above the horizontal axis, a double arrow marked m spans the distance from a point on the left
+                        to the vertical axis. A horizontal line below the horizontal axis runs from the left to a point
+                        under the left end of m, joined to the horizontal axis by a dotted vertical segment marked h.
+                        From that point a straight line rises at 45 degrees to the right, crossing the vertical axis
+                        below the horizontal one, then the horizontal axis, and going on upward.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            En différentiant, on obtient l'équation différentielle des écarts de
+            prime
+            <md>
+                <mrow>\frac{d^2 h}{dm^2} = p_m,</mrow>
+            </md>
+            <m>p_m</m> étant l'expression de la probabilité dans laquelle on a remplacé <m>x</m>
+            par <m>m</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-prime-simple">
+        <title>Prime simple</title>
+        <p>
+            Le cas le plus simple des équations ci-dessus est
+            celui où <m>m = 0</m>, c'est-à-dire celui où l'importance de la prime est égale
+            à son écart. On appelle <em>prime simple</em> cette sorte de prime, la seule
+            que l'on traite dans la spéculation sur les marchandises.
+        </p>
+
+        <p>
+            Les équations ci-dessus deviennent, en posant <m>m = 0</m> et en
+            désignant par <m>a</m> la valeur de la prime simple,
+            <md>
+                <mrow>a = \int_0^{\infty} px\, dx = \int_0^{\infty} \frac{x}{2\pi k\sqrt{t}}\, e^{-\frac{x^2}{4\pi k^2 t}}\, dx = k\sqrt{t}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'égalité <m>a = \int_0^{\infty} px\, dx</m> montre que la prime simple est égale à
+            l'espérance positive de l'acheteur ferme; ce fait est évident, puisque le
+            preneur de prime verse la somme <m>a</m> au donneur pour jouir des
+            avantages de l'acheteur ferme, c'est-à-dire pour avoir son espérance
+            positive sans encourir ses risques.
+        </p>
+
+        <p>
+            De la formule
+            <!-- The integral is printed without a lower limit (PDF 43); kept as printed. -->
+            <md>
+                <mrow>a = \int^{\infty} px\, dx = k\sqrt{t},</mrow>
+            </md>
+            <!-- page 36 (PDF 44) -->
+            nous déduisons le principe suivant, un des plus importants de notre
+            étude&#xa0;:
+        </p>
+
+        <p>
+            <!-- "carrée": printed "carree", the accent not visible (PDF 44); kept at its sensible reading. -->
+            <em>La valeur de la prime simple doit être proportionnelle à la racine carrée
+            du temps.</em>
+        </p>
+
+        <p>
+            Nous avons vu précédemment que l'écart probable était donné par
+            la formule
+            <md>
+                <mrow>\alpha = 1{,}688\, k\sqrt{t} = 1{,}688\, a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'écart probable s'obtient donc en multipliant la prime moyenne
+            par le nombre constant 1,688; il est donc très facile à calculer quand
+            il s'agit de spéculations sur les marchandises puisque, dans ce cas, la
+            quantité <m>a</m> est connue.
+        </p>
+
+        <p>
+            La formule suivante donne l'expression de la probabilité en fonction
+            de <m>a</m>
+            <md>
+                <mrow>p = \frac{1}{2\pi a}\, e^{-\frac{x^2}{4\pi a^2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité dans un intervalle donné aura pour expression
+            l'intégrale
+            <md>
+                <mrow>\frac{1}{2\pi a} \int_0^u e^{-\frac{x^2}{4\pi a^2}}\, dx</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\frac{1}{2\pi a}\left(u - \frac{u^3}{12\pi a^2} + \frac{u^5}{160\pi^2 a^4} - \frac{u^7}{2678\pi^3 a^6} + \dots\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette probabilité est indépendante de <m>a</m> et, par suite, du temps, si <m>u</m>,
+            au lieu d'être un nombre donné, est un paramètre de la forme <m>u = ba</m>;
+            par exemple, si <m>u = a</m>,
+            <md>
+                <mrow>\int_0^{a} p\, dx = \frac{1}{2\pi} - \frac{1}{24\pi^2} + \frac{1}{320\pi^3} - \dots = 0{,}155.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- The integral is printed without an upper limit (PDF 44). -->
+            L'intégrale <m>\int_a p\, dx</m> représente la probabilité de réussite du preneur
+            de prime simple. Or
+            <md>
+                <mrow>\int_a^{\infty} p\, dx = \frac{1}{2} - \int_0^{a} p\, dx = 0{,}345.</mrow>
+            </md>
+        </p>
+
+        <!-- page 37 (PDF 45) -->
+        <p>
+            Donc&#xa0;:
+        </p>
+
+        <p>
+            <em>La probabilité de réussite du preneur de prime simple est indépendante
+            de l'époque de l'échéance; elle a pour valeur</em>
+            <md>
+                <mrow>0{,}345.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'espérance positive de la prime simple a pour expression
+            <md>
+                <mrow>\int_a^{\infty} p(x - a)\, dx = 0{,}58\, a.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-double-prime">
+        <title>Double prime</title>
+        <p>
+            Le <em>stellage</em> ou <em>double prime</em> est formé de l'achat
+            simultané d'une prime à la hausse et à la baisse (primes simples). Il
+            est facile de voir que le donneur de stellage est en bénéfice dans
+            l'intervalle <m>-2a</m>, <m>+2a</m>; sa probabilité de réussite est donc
+            <md>
+                <mrow>2\int_0^{2a} p\, dx = \frac{2}{\pi} - \frac{2}{3\pi^2} + \frac{2}{10\pi^3} - \dots = 0{,}56.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>La probabilité du preneur de stellage est</em> 0,44.
+        </p>
+
+        <p>
+            Espérance positive du stellage
+            <md>
+                <mrow>2\int_{2a}^{\infty} p(x - 2a)\, dx = 0{,}55\, a.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-coefficient-instabilite">
+        <title>Coefficient d'instabilité</title>
+        <p>
+            Le coefficient <m>k</m>, précédemment introduit,
+            est le <em>coefficient d'instabilité</em> ou de nervosité de la valeur, c'est lui qui
+            mesure son état statique. Sa tension indique un état d'inquiétude; sa
+            faiblesse, au contraire, est l'indice d'un état de calme.
+        </p>
+
+        <p>
+            Ce coefficient est donné directement dans la spéculation sur les
+            marchandises par la formule
+            <md>
+                <mrow>a = k\sqrt{t},</mrow>
+            </md>
+            mais dans la spéculation sur les valeurs on ne peut le calculer que par
+            approximation, comme nous allons le voir.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-serie-ecarts-prime">
+        <title>Série des écarts de prime</title>
+        <p>
+            L'équation aux intégrales définies des
+            écarts de prime n'est pas exprimable en termes finis quand la
+            <!-- page 38 (PDF 46) -->
+            quantité <m>m</m>, différence entre l'écart de la prime et son importance <m>h</m>, n'est
+            pas nulle.
+        </p>
+
+        <p>
+            Cette équation conduit à la série
+            <md>
+                <mrow>h - a + \frac{m}{2} - \frac{m^2}{4\pi a} + \frac{m^4}{96\pi^2 a^3} - \frac{m^6}{1920\pi^3 a^5} + \dots = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette relation, dans laquelle la quantité <m>a</m> désigne l'importance de
+            la prime simple, permet de calculer la valeur de <m>a</m> quand on connaît
+            celle de <m>m</m>, ou inversement.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-loi-approximative">
+        <title>Loi approximative des écarts de prime</title>
+        <p>
+            La série qui précède peut
+            s'écrire
+            <md>
+                <mrow>h = a - f(m).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Considérons le produit de la prime <m>h</m> par son écart <m>(m + h)</m>&#xa0;:
+            <md>
+                <mrow>h(m + h) = [a - f(m)][m + a - f(m)];</mrow>
+            </md>
+            dérivons-en <m>m</m>, nous aurons
+            <md>
+                <mrow>\frac{d}{dm}[h(m + h)] = f'(m)[m + a - f(m)] + [a - f(m)][1 - f'(m)].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous posons <m>m = 0</m>, d'où <m>f(m) = 0</m>, <m>f'(m) = \frac{1}{2}</m>, cette dérivée
+            s'annule; nous devons en conclure que&#xa0;:
+        </p>
+
+        <p>
+            <em>Le produit d'une prime par son écart est maximum quand les deux
+            facteurs de ce produit sont égaux&#xa0;: c'est le cas de la prime simple.</em>
+        </p>
+
+        <p>
+            Dans les environs de son maximum, le produit en question doit peu
+            varier. C'est ce qui permet souvent de déterminer approximativement <m>a</m>
+            par la formule
+            <md>
+                <mrow>h(m + h) = a^2,</mrow>
+            </md>
+            elle donne pour <m>a</m> une valeur trop faible.
+        </p>
+
+        <p>
+            En ne considérant que les trois premiers termes de la série, on
+            obtient
+            <md>
+                <mrow>h(h + m) = a^2 - \frac{m^2}{4},</mrow>
+            </md>
+            qui donne pour <m>a</m> une valeur trop forte.
+        </p>
+
+        <!-- page 39 (PDF 47) -->
+        <p>
+            Dans la plupart des cas, en prenant les quatre premiers termes de
+            la série, on obtiendra une approximation très suffisante; on aura ainsi
+            <md>
+                <mrow>a = \frac{\pi(2h + m) \pm \sqrt{\pi^2 (2h + m)^2 - 4\pi m^2}}{4\pi}.</mrow>
+            </md>
+            Avec cette même approximation on aura pour valeur de <m>m</m> en fonction
+            de <m>a</m>
+            <md>
+                <mrow>m = \pi a \pm \sqrt{\pi^2 a^2 - 4\pi a(a - h)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Admettons pour un instant la formule simplifiée
+            <md>
+                <mrow>h(m + h) = a^2 = k^2 t.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Dans la spéculation sur les valeurs les primes à la hausse ont une
+            importance <m>h</m> constante, l'écart <m>m + h</m> est donc proportionnel au
+            temps.
+        </p>
+
+        <p>
+            <em>L'écart des primes à la hausse, dans la spéculation sur les valeurs, est
+            sensiblement proportionnel à la durée de leur échéance et au carré de
+            l'instabilité.</em>
+        </p>
+
+        <p>
+            Les primes à la baisse, sur les valeurs (c'est-à-dire, la vente ferme
+            contre achat à prime) ont un écart <m>h</m> constant et une importance <m>m + h</m>
+            variable. Donc&#xa0;:
+        </p>
+
+        <p>
+            <em>L'importance des primes à la baisse, dans la spéculation sur les valeurs,
+            est sensiblement proportionnelle à la durée de leur échéance et au carré de
+            l'instabilité.</em>
+        </p>
+
+        <p>
+            Les deux lois qui précèdent ne sont qu'approchées.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch3-options">
+        <title>Options</title>
+        <p>
+            Appliquons le principe de l'espérance mathématique
+            à l'achat d'une option d'ordre <m>n</m> traitée à l'écart <m>r</m>.
+        </p>
+
+        <p>
+            L'option d'ordre <m>n</m> peut être considérée comme se composant de
+            deux opérations&#xa0;:
+        </p>
+
+        <p>
+            1<degree/> Un achat ferme d'une unité au cours <m>r</m>;
+        </p>
+
+        <p>
+            2<degree/> Un achat ferme de <m>(n - 1)</m> unités au cours <m>r</m>, cet achat n'étant à
+            considérer que dans l'intervalle <m>r, \infty</m>.
+        </p>
+
+        <!-- page 40 (PDF 48) -->
+        <p>
+            <!-- The comma after "−r" has lost its tail and prints like a full stop (PDF 48). -->
+            La première opération a pour espérance mathématique <m>-r</m>, la
+            seconde a pour espérance
+            <md>
+                <mrow>(n - 1)\int_r^{\infty} p(x - r)\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On doit donc avoir
+            <md>
+                <mrow>r = (n - 1)\int_r^{\infty} p(x - r)\, dx</mrow>
+            </md>
+            ou, en remplaçant <m>p</m> par sa valeur,
+            <!-- The exponent's numerator is printed x, without a square (PDF 48); kept as printed. -->
+            <md>
+                <mrow>p = \frac{1}{2\pi a}\, e^{-\frac{x}{4\pi a^2}},</mrow>
+            </md>
+            et, en développant en série,
+            <md>
+                <mrow>2\pi a^2 - \pi a\frac{n + 1}{n - 1}\, r + \frac{r^2}{2} - \frac{r^4}{48\pi a^2} + \dots = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            En ne conservant que les trois premiers termes, on obtient
+            <md>
+                <mrow>r = a\left[\frac{n + 1}{n - 1}\pi - \sqrt{\left(\frac{n + 1}{n - 1}\pi\right)^2 - 4\pi}\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si <m>n = 2</m>,
+            <md>
+                <mrow>r = 0{,}68\, a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>L'écart de l'option du double doit être environ les deux tiers de la valeur
+            de la prime simple.</em>
+        </p>
+
+        <p>
+            Si <m>n = 3</m>,
+            <md>
+                <mrow>r = 1{,}096\, a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>L'écart de l'option du triple doit être supérieur de un dixième environ
+            à la valeur de la prime simple.</em>
+        </p>
+
+        <p>
+            Nous venons de voir que les écarts des options sont approximativement
+            proportionnels à la quantité <m>a</m>.
+        </p>
+
+        <p>
+            Il en résulte que la probabilité de réussite de ces opérations est
+            indépendante de la durée de l'échéance.
+        </p>
+
+        <p>
+            <em>La probabilité de réussite de l'option du double est</em> 0,394, <em>l'opération
+            réussit quatre fois sur dix.</em>
+        </p>
+
+        <!-- page 41 (PDF 49) -->
+        <p>
+            <em>La probabilité de l'option du triple est</em> 0,33, <em>l'opération réussit une fois
+            sur trois.</em>
+        </p>
+
+        <p>
+            L'espérance positive de l'option d'ordre <m>n</m> est
+            <md>
+                <mrow>n\int_r^{\infty} p(x - r)\, dx,</mrow>
+            </md>
+            et comme
+            <md>
+                <mrow>\frac{r}{n - 1} = \int_r^{\infty} p(x - r)\, dx,</mrow>
+            </md>
+            l'espérance cherchée a pour valeur <m>\frac{n}{n - 1}\, r</m>, c'est-à-dire <m>1{,}36\, a</m> pour
+            l'option du double et <m>1{,}64\, a</m> pour l'option du triple.
+        </p>
+
+        <p>
+            En vendant ferme et en achetant simultanément une option du
+            double, on obtient une prime dont l'importance est <m>r = 0{,}68\, a</m> et dont
+            l'écart est le double de <m>r</m>.
+        </p>
+
+        <p>
+            La probabilité de réussite de l'opération est 0,30.
+        </p>
+
+        <p>
+            <!-- "option stellage": hyphenated at the line end ("option-" / "stellage"); the entry prints -->
+            <!-- "option stellage" as two words mid-line in the next paragraph.                           -->
+            Par analogie avec les opérations à prime, nous appellerons <em>option
+            stellage</em> d'ordre <m>n</m>, l'opération résultant de deux options d'ordre <m>n</m>, à
+            la hausse et à la baisse.
+        </p>
+
+        <p>
+            L'option stellage du second ordre est une opération fort curieuse;
+            entre les cours <m>\pm r</m> la perte est constante et égale à <m>2r</m>. La perte diminue
+            ensuite progressivement jusqu'aux cours <m>\pm 3r</m>, où elle s'annule.
+        </p>
+
+        <p>
+            Il y a bénéfice en dehors de l'intervalle <m>\pm 3r</m>.
+        </p>
+
+        <p>
+            La probabilité est 0,42.
+        </p>
+    </paragraphs>
+    <!-- The next entry (ch4, "OPÉRATIONS FERMES.") begins below on p. 41. -->
 </chapter>
