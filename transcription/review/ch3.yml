@@ -1,0 +1,39 @@
+entry: ch3
+decisions:
+  - pdf_page: 27
+    where: "La loi de probabilité, paragraph \"En vertu du principe ...\", last inline formula, and the displays after it"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "At 300 dpi the last subscript of p_{z-x,t?} in the running text looks like a thin 1, the same shape as the t₁ earlier in the sentence. In the two displays below, the same place is a thicker blob that may be a 2. The sense needs t₂, so the text keeps t₂. A person with a better copy must decide whether the text line prints t₁, a misprint to keep with a comment."
+    reading: 1
+    reader_note: 'In the scan, the second time subscript of $p_{z-x,t_2}\,dz$ in this sentence looks like $t_1$, while in the displays below it is blurred and may read $t_2$. We read $t_2$, which the argument needs: the move from $x$ to $z$ takes the time $t_2$.'
+  - pdf_page: 40
+    where: "Rayonnement de la probabilité, after the display f(t) = ... pour t < 0"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "\"Cette dernière égalité ...\" starts flush left on the page, so it continues the paragraph that holds the display. Joined it to that paragraph."
+  - pdf_page: 41
+    where: "Loi des écarts de primes, first sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed in, the mark over the i of \"connaître\" is a pointed wedge, not the round dot of \"loi\", \"qui\" and \"régit\" in the same line. It matches the circumflex of \"croît\" on PDF 34. The transcription is right."
+  - pdf_page: 46
+    where: "Série des écarts de prime, \"quand on connaît\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The mark over the i of \"connaît\" has the same wedge shape as the circumflex in \"croît\" on PDF 34. The transcription is right."
+  - pdf_page: 47
+    where: "after the display for a, \"Avec cette même approximation ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The line starts flush left on the page, so it continues the paragraph that holds the display for a. Joined it to that paragraph."
+summary: "Fixed two paragraphs that were split after displays against the page (PDF 40, 47). Rejected the two missing-circumflex findings: the scan shows circumflexes. The t₁/t₂ subscript on PDF 27 is left as a question with a reader note; the text keeps t₂."
