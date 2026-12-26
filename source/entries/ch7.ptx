@@ -1,7 +1,1070 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 54 (PDF 62) -->
+    <!-- Heading printed "PROBABILITÉ POUR QU'UN COURS SOIT ATTEINT DANS UN INTERVALLE DE TEMPS DONNÉ." -->
+    <!-- in capitals, two-thirds down the page, after the end of ch6; final period left to PreTeXt.     -->
+    <!-- The chapter is divided only by bold run-in heads ("... —"), each a titled paragraphs here.     -->
     <title>Probabilité pour qu'un cours soit atteint dans un intervalle de temps donné</title>
+
     <p>
-        Not yet transcribed (printed pages 54-70).
+        Cherchons la probabilité <m>\mathrm{P}</m> pour qu'un cours donné <m>c</m> soit atteint ou
+        dépassé dans un intervalle de temps <m>t</m>.
     </p>
+
+    <p>
+        Supposons d'abord, pour simplifier, que le temps soit décomposé en
+        deux unités, que <m>t</m> égale deux jours par exemple.
+    </p>
+
+    <p>
+        Soit <m>x</m> le cours coté le premier jour et soit <m>y</m> le cours du second jour
+        relativement à celui du premier.
+    </p>
+
+    <p>
+        Pour que le cours <m>c</m> soit atteint ou dépassé, il faut que le premier
+        jour le cours soit compris entre <m>c</m> et <m>\infty</m> ou que, le second jour, il soit
+        compris entre <m>c - x</m> et <m>\infty</m>.
+    </p>
+
+    <!-- page 55 (PDF 63) -->
+    <p>
+        Dans la question actuelle, il faut distinguer quatre cas&#xa0;:
+    </p>
+
+    <!-- The table of the four cases. Headings printed "1er jour." and "2e jour." with raised -->
+    <!-- "er" and "e" (the "2" worn); PreTeXt has no superscript in text. The first column   -->
+    <!-- prints "∞" without a sign, the second "+∞", as here.                                -->
+    <tabular>
+        <row>
+            <cell colspan="3" halign="center">1er jour.</cell>
+            <cell colspan="3" halign="center">2e jour.</cell>
+        </row>
+        <row bottom="minor">
+            <cell colspan="3" halign="center"><m>x</m> compris entre&#xa0;:</cell>
+            <cell colspan="3" halign="center"><m>y</m> compris entre&#xa0;:</cell>
+        </row>
+        <row>
+            <cell halign="center"><m>-\infty</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>c</m></cell>
+            <cell halign="center"><m>-\infty</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>c - x</m></cell>
+        </row>
+        <row>
+            <cell halign="center"><m>-\infty</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>c</m></cell>
+            <cell halign="center"><m>c - x</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>+\infty</m></cell>
+        </row>
+        <row>
+            <cell halign="center"><m>c</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>\infty</m></cell>
+            <cell halign="center"><m>-\infty</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>c - x</m></cell>
+        </row>
+        <row>
+            <cell halign="center"><m>c</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>\infty</m></cell>
+            <cell halign="center"><m>c - x</m></cell>
+            <cell halign="center">et</cell>
+            <cell halign="center"><m>+\infty</m></cell>
+        </row>
+    </tabular>
+
+    <p>
+        Sur ces quatre cas, les trois derniers sont favorables.
+    </p>
+
+    <p>
+        La probabilité, pour que le cours se trouve compris dans l'intervalle
+        <m>dx</m> le premier jour et dans l'intervalle <m>dy</m> le second jour, sera
+        <m>p_x p_y\,dx\,dy</m>.
+    </p>
+
+    <p>
+        La probabilité <m>\mathrm{P}</m>, étant par définition le rapport du nombre des cas
+        favorables à celui des cas possibles, aura pour expression
+        <md>
+            <mrow>\mathrm{P} = \frac{\displaystyle\int_{-\infty}^{c}\int_{c-x}^{\infty} + \int_{c}^{\infty}\int_{-\infty}^{c-x} + \int_{c}^{\infty}\int_{c-x}^{\infty}}{\displaystyle\int_{-\infty}^{c}\int_{-\infty}^{c-x} + \int_{-\infty}^{c}\int_{c-x}^{\infty} + \int_{c}^{\infty}\int_{-\infty}^{c-x} + \int_{c}^{\infty}\int_{c-x}^{\infty}}</mrow>
+        </md>
+        (l'élément est <m>p_x p_y\,dx\,dy</m>).
+    </p>
+
+    <p>
+        Les quatre intégrales du dénominateur représentent les quatre cas
+        possibles; les trois intégrales du numérateur représentent les trois
+        cas favorables. On peut simplifier et écrire, le dénominateur étant égal
+        à un,
+        <md>
+            <mrow>\mathrm{P} = \int_{-\infty}^{c}\int_{c-x}^{\infty} p_x p_y\,dx\,dy + \int_{c}^{\infty}\int_{-\infty}^{\infty} p_x p_y\,dx\,dy.</mrow>
+        </md>
+    </p>
+
+    <p>
+        On pourrait appliquer le même raisonnement en supposant que l'on
+        ait à considérer trois jours consécutifs, puis quatre, etc.
+    </p>
+
+    <p>
+        Cette méthode conduirait à des expressions de plus en plus compliquées,
+        car le nombre des cas favorables irait sans cesse en augmentant.
+        Il est beaucoup plus simple d'étudier la probabilité <m>1 - \mathrm{P}</m> pour
+        que le cours <m>c</m> ne soit jamais atteint.
+    </p>
+
+    <p>
+        Il n'y a plus alors qu'un seul cas favorable quel que soit le nombre
+        de jours, c'est celui où le cours n'est atteint à aucun des jours considérés.
+    </p>
+
+    <!-- page 56 (PDF 64) -->
+    <p>
+        La probabilité <m>1 - \mathrm{P}</m> a pour expression
+        <md>
+            <mrow>1 - \mathrm{P} = \int_{-\infty}^{c}\int_{-\infty}^{c-x_1}\int_{-\infty}^{c-x_1-x_2} \dots \int_{-\infty}^{c-x_1\dots-x_{n-1}} p_{x_1}\dots p_{x_n}\,dx_1\dots dx_n,</mrow>
+        </md>
+        <m>x_1</m> est le cours du premier jour;
+        <m>x_2</m> est le cours du second jour relativement à celui du premier;
+        <m>x_3</m> est le cours relatif du troisième jour, etc.
+    </p>
+
+    <p>
+        La détermination de cette intégrale paraissant difficile, nous résoudrons
+        la question en employant une méthode d'approximation.
+    </p>
+
+    <p>
+        On peut considérer le temps <m>t</m> comme divisé en petits intervalles <m>\Delta t</m>
+        de telle sorte que <m>t = m\Delta t</m>. Pendant l'unité de temps <m>\Delta t</m>, le cours ne
+        variera que de la quantité <m>\pm\Delta x</m>, écart moyen relatif à cette unité de
+        temps.
+    </p>
+
+    <p>
+        <!-- As printed: the sentence ends with a comma. -->
+        Chacun des écarts <m>\pm\Delta x</m> aura pour probabilité <m>\frac{1}{2}</m>,
+    </p>
+
+    <p>
+        Supposons que <m>c = n\Delta x</m> et cherchons la probabilité pour que le
+        cours <m>c</m> soit atteint précisément à l'époque <m>t</m>; c'est-à-dire pour que ce
+        cours soit atteint à cette époque <m>t</m>, sans l'avoir jamais été antérieurement.
+        Si, pendant les <m>m</m> unités de temps, le cours a varié de la quantité
+        <m>n\Delta x</m>, c'est qu'il y a eu <m>\frac{m+n}{2}</m> variations en hausse et <m>\frac{m-n}{2}</m> variations
+        en baisse.
+    </p>
+
+    <p>
+        La probabilité pour que, sur <m>m</m> variations, il y en ait eu <m>\frac{m+n}{2}</m>
+        favorables est
+        <md>
+            <mrow>\frac{m!}{\frac{m-n}{2}!\,\frac{m+n}{2}!}\left(\frac{1}{2}\right)^{m}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ce n'est pas cette probabilité que nous cherchons, mais le produit
+        de cette probabilité par le rapport du nombre des cas où le cours
+        <m>n\Delta x</m> est atteint à l'époque <m>m\Delta t</m>, ne l'ayant pas été précédemment, au
+        nombre total des cas où il est atteint à l'époque <m>m\Delta t</m>.
+    </p>
+
+    <p>
+        Nous allons calculer ce rapport.
+    </p>
+
+    <p>
+        Pendant les <m>m</m> unités de temps que nous considérons, il y a eu
+        <m>\frac{m+n}{2}</m> variations en hausse et <m>\frac{m-n}{2}</m> variations en baisse.
+    </p>
+
+    <!-- page 57 (PDF 65) -->
+    <p>
+        Nous pouvons représenter une des combinaisons donnant une
+        hausse de <m>n\Delta x</m> en <m>m</m> unités de temps par le symbole
+        <md>
+            <mrow>B_1 H_1 H_2 \dots B_{\frac{m-n}{2}} \dots H_{\frac{m+n}{2}},</mrow>
+        </md>
+        <m>B_1</m> indique que, pendant la première unité de temps, il y a eu baisse;
+        <m>H_1</m>, qui vient ensuite, indique qu'il y a eu hausse pendant la seconde
+        unité de temps, etc.
+    </p>
+
+    <p>
+        Pour qu'une combinaison soit favorable, il faut que, en la lisant de
+        droite à gauche, le nombre des H soit constamment supérieur à celui
+        des B. Nous sommes ramenés, comme on voit, au problème suivant&#xa0;:
+    </p>
+
+    <p>
+        <!-- Italic, with "et" and the letters H, B in roman, as printed. "Sur n lettres": the page -->
+        <!-- prints n (zoomed at 600 dpi), though the number of letters is m.                     -->
+        <em>Sur <m>n</m> lettres il y a <m>\frac{m+n}{2}</m> lettres H et <m>\frac{m-n}{2}</m> lettres B; quelle est la
+        probabilité pour que, en écrivant ces lettres au hasard et en les lisant
+        dans un sens déterminé, le nombre des H soit, durant toute la lecture,
+        toujours supérieur à celui des B?</em>
+    </p>
+
+    <p>
+        La solution de ce problème, présenté sous une forme un peu différente,
+        a été donnée par M. André. La probabilité cherchée est égale
+        à <m>\frac{n}{m}</m>.
+    </p>
+
+    <p>
+        La probabilité pour que le cours <m>n\Delta x</m> soit atteint précisément au
+        bout de <m>m</m> unités de temps est donc
+        <md>
+            <mrow>\frac{n}{m}\,\frac{m!}{\frac{m-n}{2}!\,\frac{m+n}{2}!}\left(\frac{1}{2}\right)^{m}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Cette formule est approximative; nous obtiendrons une expression
+        plus exacte en remplaçant la quantité qui multiplie <m>\frac{n}{m}</m> par la valeur
+        exacte de la probabilité à l'époque <m>t</m>, c'est-à-dire par
+        <md>
+            <!-- As printed: the exponent is n²/(πm) here and in the next display (zoomed at 600 dpi). -->
+            <mrow>\frac{\sqrt{2}}{\sqrt{m}\sqrt{\pi}}\,e^{-\frac{n^2}{\pi m}}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        La probabilité que nous cherchons est donc
+        <md>
+            <mrow>\frac{n\sqrt{2}}{m\sqrt{m}\sqrt{\pi}}\,e^{-\frac{n^2}{\pi m}},</mrow>
+        </md>
+        <!-- page 58 (PDF 66) -->
+        ou, en remplaçant <m>n</m> par <m>\frac{2c\sqrt{\pi}}{\sqrt{2}}</m> et <m>m</m> par <m>8\pi k^2 t</m>,
+        <md>
+            <mrow>\frac{dt\,c\sqrt{2}}{2\sqrt{\pi}\,kt\sqrt{t}}\,e^{-\frac{c^2}{4\pi k^2 t}}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- As printed: "à l'époque dt". -->
+        Telle est l'expression de la probabilité pour que le cours <m>c</m> soit
+        atteint à l'époque <m>dt</m>, ne l'ayant pas été antérieurement.
+    </p>
+
+    <p>
+        La probabilité pour que le cours <m>c</m> ne soit pas atteint avant l'époque
+        <m>t</m> aura pour valeur
+        <md>
+            <mrow>1 - \mathrm{P} = A\int_{t}^{\infty}\frac{c\sqrt{2}}{2\sqrt{\pi}\,kt\sqrt{t}}\,e^{-\frac{c^2}{4\pi k^2 t}}\,dt.</mrow>
+        </md>
+    </p>
+
+    <p>
+        J'ai multiplié l'intégrale par une constante à déterminer <m>A</m>, parce
+        que le cours ne peut être atteint que si la quantité désignée par <m>m</m>
+        est paire.
+    </p>
+
+    <p>
+        En posant
+        <md>
+            <mrow>\lambda^2 = \frac{c^2}{4\pi k^2 t},</mrow>
+        </md>
+        on a
+        <md>
+            <mrow>1 - \mathrm{P} = 2\sqrt{2}\,A\int_{0}^{\frac{c}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Pour déterminer <m>A</m>, posons <m>c = \infty</m>, alors <m>\mathrm{P} = 0</m> et
+        <md>
+            <mrow>1 = 2\sqrt{2}\,A\int_{0}^{\infty} e^{-\lambda^2}\,d\lambda = \sqrt{2}\sqrt{\pi}\,A;</mrow>
+        </md>
+        donc
+        <md>
+            <mrow>A = \frac{1}{\sqrt{2}\sqrt{\pi}},</mrow>
+        </md>
+        alors
+        <md>
+            <mrow>1 - \mathrm{P} = \frac{2}{\sqrt{\pi}}\int_{0}^{\frac{c}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>La probabilité, pour que le cours <m>x</m> soit atteint ou dépassé pendant l'intervalle
+        <!-- page 59 (PDF 67) -->
+        de temps <m>t</m> a donc pour expression</em>
+        <md>
+            <mrow>\mathrm{P} = 1 - \frac{2}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda.</mrow>
+        </md>
+    </p>
+
+    <p>
+        La probabilité pour que le cours <m>x</m> soit atteint ou dépassé <em>à l'époque <m>t</m></em>
+        a pour expression, comme nous l'avons vu,
+        <md>
+            <mrow>\mathcal{P} = \frac{1}{2} - \frac{1}{2}\,\frac{2}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda.</mrow>
+        </md>
+    </p>
+
+    <p>
+        On voit que <m>\mathcal{P}</m> est la moitié de <m>\mathrm{P}</m>.
+    </p>
+
+    <p>
+        <em>La probabilité pour qu'un cours soit atteint ou dépassé à l'époque <m>t</m> est
+        la moitié de la probabilité pour que ce cours soit atteint ou dépassé dans
+        l'intervalle de temps <m>t</m>.</em>
+    </p>
+
+    <p>
+        La démonstration directe de ce résultat est très simple&#xa0;: Le cours
+        ne peut être dépassé à l'époque <m>t</m> sans l'avoir été antérieurement. La
+        probabilité <m>\mathcal{P}</m> est donc égale à la probabilité <m>\mathrm{P}</m>, multipliée par la
+        probabilité pour que, le cours étant coté à une époque antérieure à <m>t</m>, soit
+        dépassé à l'époque <m>t</m>; c'est-à-dire, multipliée par <m>\frac{1}{2}</m>. On a donc
+        <md>
+            <mrow>\mathcal{P} = \frac{\mathrm{P}}{2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        On peut remarquer que l'intégrale multiple qui exprime la probabilité
+        <m>1 - \mathrm{P}</m> et qui semble réfractaire aux procédés ordinaires de calcul
+        se trouve déterminée par un raisonnement très simple grâce au calcul
+        des probabilités.
+    </p>
+
+    <paragraphs xml:id="ch7-applications">
+        <title>Applications</title>
+        <p>
+            Les Tables de la fonction <m>\Theta</m> permettent de calculer
+            très facilement la probabilité
+            <md>
+                <mrow>\mathrm{P} = 1 - \Theta\left(\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <!-- page 60 (PDF 68) -->
+        <p>
+            La formule
+            <md>
+                <mrow>\mathrm{P} = 1 - \frac{2}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda</mrow>
+            </md>
+            montre que la probabilité est constante, quand l'écart <m>x</m> est proportionnel
+            à la racine carrée du temps; c'est-à-dire, quand il a une expression
+            de la forme <m>x = ma</m>. Nous allons étudier les probabilités correspondant
+            à certains écarts intéressants.
+        </p>
+
+        <p>
+            Supposons d'abord que <m>x = a = k\sqrt{t}</m>; la probabilité <m>\mathrm{P}</m> est alors égale
+            à <m>0{,}69</m>. Quand l'écart <m>a</m> est atteint, on peut, sans perte, revendre du
+            ferme sur la prime simple <m>a</m>. Donc&#xa0;:
+        </p>
+
+        <p>
+            <!-- The m of "simple" is broken in the print. -->
+            <em>Il y a deux chances sur trois pour que l'on puisse, sans perte, revendre
+            du ferme sur une prime simple.</em>
+        </p>
+
+        <p>
+            Particularisons la question en l'appliquant à la rente 3 pour 100;
+            sur une période de 60 mois, 38 fois, on a pu revendre à l'écart <m>a</m>; ce
+            qui correspond à une probabilité de 0,63.
+        </p>
+
+        <p>
+            Étudions maintenant le cas où <m>x = 2a</m>.
+        </p>
+
+        <p>
+            La formule précédente donne pour probabilité 0,43.
+        </p>
+
+        <p>
+            Quand l'écart <m>2a</m> est atteint, on peut revendre sans perte du ferme
+            sur une prime double; ainsi&#xa0;:
+        </p>
+
+        <p>
+            <em>Il y a quatre chances sur dix pour que l'on puisse, sans perte, revendre
+            du ferme sur une prime double.</em>
+        </p>
+
+        <p>
+            Sur une période de 60 liquidations, la rente 3 pour 100 a atteint
+            23 fois l'écart <m>2a</m>, ce qui donne pour probabilité 0,38.
+        </p>
+
+        <p>
+            L'écart <m>0{,}7a</m> est celui de l'option du double; la probabilité correspondante
+            est 0,78.
+        </p>
+
+        <p>
+            <em>On a trois chances sur quatre de pouvoir, sans perte, revendre du ferme
+            sur une option du double.</em>
+        </p>
+
+        <p>
+            L'option du triple doit se traiter à un écart <m>1{,}1a</m> auquel correspond
+            la probabilité 0,66.
+        </p>
+
+        <!-- page 61 (PDF 69) -->
+        <p>
+            <em>On a deux chances sur trois de pouvoir, sans perte, revendre du ferme
+            sur une option du triple.</em>
+        </p>
+
+        <p>
+            Citons, enfin, comme écarts remarquables l'écart <m>1{,}7a</m> qui correspond
+            à une probabilité de <m>\frac{1}{2}</m> et l'écart <m>2{,}9a</m> qui correspond à une
+            probabilité de <m>\frac{1}{4}</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-esperance-mathematique-apparente">
+        <title>Espérance mathématique apparente</title>
+        <p>
+            L'espérance mathématique
+            <md>
+                <!-- The first "=" is broken in the print. -->
+                <mrow>\mathcal{E}_1 = \mathrm{P}x = x - \frac{2x}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda</mrow>
+            </md>
+            est une fonction de <m>x</m> et de <m>t</m>; différentions-la par rapport à <m>x</m>, nous
+            aurons
+            <md>
+                <mrow>\frac{\partial\mathcal{E}_1}{\partial x} = 1 - \frac{2}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda - \frac{x\,e^{-\frac{x^2}{4\pi k^2 t}}}{\pi k\sqrt{t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si l'on considère une époque déterminée <m>t</m>, cette espérance sera
+            maxima lorsque
+            <md>
+                <mrow>\frac{\partial\mathcal{E}_1}{\partial x} = 0,</mrow>
+            </md>
+            c'est-à-dire, quand <m>x = 2a</m>, environ.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-esperance-totale-apparente">
+        <title>Espérance totale apparente</title>
+        <p>
+            L'espérance totale correspondant au
+            temps <m>t</m> sera l'intégrale
+            <md>
+                <mrow>\int_{0}^{\infty}\mathrm{P}x\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Posons
+            <md>
+                <!-- UNREADABLE: PDF 69, the upper limit of the inner integral is broken in the print -->
+                <!-- (a dot over a bar over "2√π" and a damaged last letter). Supplied as x/(2√π a),  -->
+                <!-- which the following f'(a) forces.                                              -->
+                <mrow>f(a) = \int_{0}^{\infty}\left(x - \frac{2x}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,a}} e^{-\lambda^2}\,d\lambda\right)dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Différentions en <m>a</m>, nous aurons
+            <md>
+                <mrow>f'(a) = \frac{1}{\pi a^2}\int_{0}^{\infty} x^2 e^{-\frac{x^2}{4\pi a^2}}\,dx,</mrow>
+            </md>
+            <!-- page 62 (PDF 70) -->
+            ou <m>f'(a) = 2\pi a</m>. On a donc
+            <md>
+                <mrow>f(a) = \pi a^2 = \pi k^2 t.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'espérance totale est proportionnelle au temps.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-epoque-plus-grande-probabilite">
+        <title>Époque de la plus grande probabilité</title>
+        <p>
+            La probabilité
+            <md>
+                <mrow>\mathrm{P} = 1 - \frac{2}{\sqrt{\pi}}\int_{0}^{\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda</mrow>
+            </md>
+            est une fonction de <m>x</m> et de <m>t</m>.
+        </p>
+
+        <p>
+            L'étude de sa variation, en considérant <m>x</m> comme variable, ne présente
+            aucune particularité; la fonction décroît constamment quand <m>x</m>
+            croît.
+        </p>
+
+        <p>
+            Supposons maintenant que <m>x</m> soit constant et étudions la variation
+            de la fonction en considérant <m>t</m> comme variable, nous aurons en différentiant
+            <md>
+                <!-- As printed: no k in the denominator here (zoomed), unlike the next display. -->
+                <mrow>\frac{\partial\mathrm{P}}{\partial t} = \frac{x\,e^{-\frac{x^2}{4\pi k^2 t}}}{2\pi t\sqrt{t}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous déterminerons l'époque de la probabilité maxima en annulant
+            la dérivée
+            <md>
+                <mrow>\frac{\partial^2\mathrm{P}}{\partial t^2} = \frac{x\,e^{-\frac{x^2}{4\pi k^2 t}}}{2\pi kt\sqrt{t}}\left(\frac{x^2}{4\pi k^2 t} - \frac{3}{2}\right);</mrow>
+            </md>
+            on a alors
+            <md>
+                <mrow>t = \frac{x^2}{6\pi k^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Supposons, par exemple, que <m>x = k\sqrt{t_1}</m>, nous aurons <m>t = \frac{t_1}{6\pi}</m>.
+        </p>
+
+        <p>
+            <em>L'époque la plus probable à laquelle on peut sans perte revendre du
+            ferme sur une prime simple est située au dix-huitième de la durée de
+            l'échéance.</em>
+        </p>
+
+        <p>
+            Si nous supposons maintenant que <m>x = 2k\sqrt{t_1}</m>, nous obtenons
+            <m>t = \frac{2t_1}{3\pi}</m>.
+        </p>
+
+        <!-- page 63 (PDF 71) -->
+        <p>
+            <em>L'époque la plus probable à laquelle on peut sans perte revendre du
+            ferme sur une prime double est située au cinquième de la durée de
+            l'échéance.</em>
+        </p>
+
+        <p>
+            La probabilité <m>\mathrm{P}</m> correspondant à l'époque <m>t = \frac{x^2}{6\pi k^2}</m> a pour valeur
+            <m>1 - \Theta\left(\frac{\sqrt{6}}{2}\right) = 0{,}08</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-epoque-moyenne">
+        <title>Époque moyenne</title>
+        <p>
+            Lorsqu'un événement peut se produire à différentes
+            époques, on appelle époque moyenne de l'arrivée de l'événement
+            la somme des produits des probabilités correspondant aux
+            époques données par leurs durées respectives.
+        </p>
+
+        <p>
+            La durée moyenne est égale à la somme des espérances de durée.
+        </p>
+
+        <p>
+            L'époque moyenne à laquelle le cours <m>x</m> sera dépassé est donc
+            exprimée par l'intégrale
+            <md>
+                <mrow>\int_{0}^{\infty} t\,\frac{d\mathrm{P}}{dt}\,dt = \int_{0}^{\infty}\frac{x}{2\pi k\sqrt{t}}\,e^{-\frac{x^2}{4\pi k^2 t}}\,dt;</mrow>
+            </md>
+            en posant <m>\frac{x^2}{4\pi k^2 t} = y^2</m>, elle devient
+            <md>
+                <mrow>\frac{x^2}{2\pi\sqrt{\pi}\,k^2}\int_{0}^{\infty}\frac{e^{-y^2}}{y^2}\,dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette intégrale est infinie.
+        </p>
+
+        <p>
+            L'époque moyenne est donc infinie.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-epoque-probable-absolue">
+        <title>Époque probable absolue</title>
+        <p>
+            Ce sera l'époque pour laquelle on aura
+            <m>\mathrm{P} = \frac{1}{2}</m> ou
+            <md>
+                <mrow>\Theta\left(\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}\right) = \frac{1}{2};</mrow>
+            </md>
+            on en déduit
+            <md>
+                <mrow>t = \frac{x^2}{2{,}89\,k^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'époque probable absolue varie, de même que l'époque la plus
+            probable, proportionnellement au carré de la quantité <m>x</m>, et elle est
+            environ six fois supérieure à l'époque la plus probable.
+        </p>
+    </paragraphs>
+
+    <!-- page 64 (PDF 72) -->
+    <paragraphs xml:id="ch7-epoque-probable-relative">
+        <title>Époque probable relative</title>
+        <p>
+            Il est intéressant de connaître, non seulement
+            la probabilité pour qu'un cours <m>x</m> soit coté dans un intervalle
+            de temps <m>t</m>, mais encore l'époque probable <m>T</m> à laquelle ce cours doit
+            être atteint; cette époque est évidemment différente de celle dont nous
+            venons de nous occuper.
+        </p>
+
+        <p>
+            L'intervalle de temps <m>T</m> sera tel qu'il y aura autant de chances pour
+            que le cours soit atteint avant l'époque <m>T</m> que de chances pour qu'il
+            soit coté dans la suite, c'est-à-dire dans l'intervalle de temps <m>T,t</m>.
+        </p>
+
+        <p>
+            <m>T</m> sera donné par la formule
+            <md>
+                <!-- The "=" is broken in the print. -->
+                <mrow>\int_{0}^{T}\frac{\partial\mathrm{P}}{\partial t}\,dt = \frac{1}{2}\int_{0}^{t}\frac{\partial\mathrm{P}}{\partial t}\,dt</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>1 - 2\Theta\left(\frac{x}{2\sqrt{\pi}\,k\sqrt{T}}\right) = -\Theta\left(\frac{x}{2\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Comme application, supposons que <m>x = k\sqrt{t}</m>; la formule donne
+            <m>T = 0{,}18t</m>; donc
+        </p>
+
+        <p>
+            <em>On a autant de chances de pouvoir sans perte revendre du ferme sur
+            une prime simple pendant le premier cinquième de la durée de l'engagement
+            que pendant les quatre autres cinquièmes.</em>
+        </p>
+
+        <p>
+            Pour traiter un exemple particulier, supposons qu'il s'agisse de la
+            rente et que <m>t = 30</m> jours, alors <m>T</m> sera égal à 5 jours. Il y a donc autant
+            de chances, nous apprend la formule, pour que l'on puisse revendre
+            la rente avec l'écart <m>a</m> (<m>28^{\mathrm{c}}</m> en moyenne) pendant les cinq premiers
+            jours, que de chances pour qu'on puisse les revendre dans les
+            vingt-cinq jours qui suivent. Parmi les 60 liquidations sur lesquelles
+            portent nos observations, 38 fois l'écart a été atteint&#xa0;: 18 fois pendant
+            les quatre premiers jours, 2 fois pendant le cinquième et 18 fois
+            au delà du cinquième jour.
+        </p>
+
+        <p>
+            L'observation est donc d'accord avec la théorie.
+        </p>
+
+        <p>
+            Supposons maintenant que <m>x = 2k\sqrt{t}</m>, nous trouvons <m>T = 0{,}42t</m>;
+            or la quantité <m>2k\sqrt{t}</m> est l'écart de la prime double, on peut donc dire&#xa0;:
+        </p>
+
+        <p>
+            <em>Il y a autant de chances pour que l'on puisse sans perte revendre du
+            <!-- page 65 (PDF 73) -->
+            ferme sur une prime double pendant les quatre premiers dixièmes de la
+            durée de l'engagement que pendant les six autres dixièmes.</em>
+        </p>
+
+        <p>
+            Occupons-nous encore de la rente&#xa0;: nos observations précédentes
+            nous ont montré que, dans 23 cas sur 60 liquidations, l'écart <m>2a</m>
+            (<m>56^{\mathrm{c}}</m> en moyenne) avait été atteint; sur ces 23 cas, l'écart a été atteint
+            11 fois avant le 14 du mois et 12 fois après cette époque.
+        </p>
+
+        <p>
+            L'époque probable serait <m>0{,}11t</m> pour l'option du double et <m>0{,}21t</m>
+            pour l'option du triple.
+        </p>
+
+        <p>
+            Enfin, l'époque probable serait la moitié de l'époque totale si <m>x</m> était
+            égal à <m>2{,}5k\sqrt{t}</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-distribution-probabilite">
+        <title>Distribution de la probabilité</title>
+        <p>
+            Nous avons jusqu'à présent résolu
+            deux problèmes&#xa0;:
+        </p>
+
+        <p>
+            La recherche de la probabilité à l'époque <m>t</m>.
+        </p>
+
+        <p>
+            La recherche de la probabilité pour qu'un cours soit atteint dans un
+            intervalle de temps <m>t</m>.
+        </p>
+
+        <p>
+            <!-- As printed (zoomed at 600 dpi): "peur que" for "pour que", and the first -->
+            <!-- "connaitre" without its circumflex, the second "connaître" with it.       -->
+            Nous allons résoudre ce dernier problème d'une façon complète; il
+            ne suffit pas de connaitre la probabilité peur que le cours soit atteint
+            avant l'époque <m>t</m>; il faut aussi connaître la loi de probabilité à l'époque <m>t</m>
+            dans le cas où le cours n'est pas atteint.
+        </p>
+
+        <p>
+            Je suppose, par exemple, que nous achetions de la rente pour la
+            revendre avec un bénéfice <m>c</m>. Si à l'époque <m>t</m> la revente n'a pu être
+            effectuée, quelle sera, à cette époque, la loi de probabilité de notre
+            opération?
+        </p>
+
+        <p>
+            Si le cours <m>c</m> n'a pas été atteint, cela provient de ce que la variation
+            maxima à la hausse a été inférieure à <m>c</m>, alors que la baisse a pu être
+            indéfinie; il y a donc dissymétrie évidente de la courbe des probabilités
+            à l'époque <m>t</m>.
+        </p>
+
+        <p>
+            Cherchons quelle sera la forme de cette courbe.
+        </p>
+
+        <p>
+            <!-- Printed "(fig. 11)", with "fig." in italic. -->
+            Soit ABCEG la courbe des probabilités à l'époque <m>t</m>, en supposant
+            que l'opération dût subsister jusqu'à cette époque (<xref ref="ch7-figure-11"/>).
+        </p>
+
+        <p>
+            La probabilité pour que, à l'époque <m>t</m>, le cours <m>c</m> soit dépassé est
+            représentée par l'aire DCEG qui, évidemment, ne fera plus partie de
+            la courbe des probabilités dans le cas de la revente possible.
+        </p>
+
+        <!-- page 66 (PDF 74) -->
+        <p>
+            Nous pouvons même affirmer <em>a priori</em> que l'aire de la courbe des
+            probabilités devra encore, dans ce cas, être diminuée d'une quantité
+            égale à DCEG, puisque la probabilité <m>\mathrm{P}</m> est le double de la probabilité
+            représentée par DCEG.
+        </p>
+
+        <!-- Original: Fig. 11 (label above the drawing, no caption) -->
+        <figure xml:id="ch7-figure-11">
+            <caption/>
+            <image source="ch7-figure-11" width="60%">
+                <description>
+                    <p>
+                        A horizontal axis labelled x at its right end, with the points G′, O, c, H′, D, H marked on it from left to right.
+                        A dashed bell-shaped curve rises from the far left through A to its top B, above O, and falls through C, E and G
+                        towards the axis on the right; a short horizontal tangent is drawn at B.
+                        A solid curve starts with the dashed one at the far left, rises through M, just below A, to its top K,
+                        on the vertical OB below B, where a short horizontal tangent is drawn, and falls steeply to the axis at D.
+                        A solid vertical segment joins D to the point C of the dashed curve.
+                        Below the axis, a dashed curve from G′ falls through E′ to C′, directly below D, joined to D by a dashed vertical:
+                        the reflection of the branch GEC.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Si le cours <m>c</m> est atteint à l'époque <m>t_1</m>, le cours H aura, à cet instant,
+            la même probabilité que le cours H′ symétrique.
+        </p>
+
+        <p>
+            La possibilité de la revente au cours <m>c</m> supprime donc, en même
+            temps que la probabilité en H, une probabilité égale en H′, et pour
+            avoir la probabilité à l'époque <m>t</m>, nous devons retrancher des ordonnées
+            de la courbe ABC celles de la courbe G′E′C′, symétrique de GEC.
+            La courbe de probabilité cherchée sera donc la courbe DKM.
+        </p>
+
+        <p>
+            Cette courbe a pour équation
+            <md>
+                <mrow>p = \frac{1}{2\pi k\sqrt{t}}\left[e^{-\frac{x^2}{4\pi k^2 t}} - e^{-\frac{(2c-x)^2}{4\pi k^2 t}}\right].</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-cours-probabilite-maxima">
+        <title>Cours de probabilité maxima</title>
+        <p>
+            Pour obtenir le cours dont la probabilité
+            est la plus grande, dans le cas où le cours <m>c</m> n'a pas été atteint,
+            il suffit de poser <m>\frac{dp}{dx} = 0</m>; on obtient ainsi
+            <md>
+                <mrow>\frac{x}{2c - x} + e^{-\frac{c(c-x)}{\pi k^2 t}} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si l'on suppose <m>c = a = k\sqrt{t}</m>, on obtient
+            <md>
+                <mrow>x_m = -1{,}5a,</mrow>
+            </md>
+            si l'on suppose <m>c = 2a</m>, on obtient
+            <md>
+                <mrow>x_m = -0{,}4a.</mrow>
+            </md>
+        </p>
+
+        <!-- page 67 (PDF 75) -->
+        <p>
+            Enfin, on obtiendrait
+            <md>
+                <mrow>x_m = -c,</mrow>
+            </md>
+            si <m>c</m> était égal à <m>1{,}33a</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-cours-probable">
+        <title>Cours probable</title>
+        <p>
+            Cherchons l'expression de la probabilité dans
+            l'intervalle zéro, <m>u</m>; ce sera
+            <md>
+                <mrow>\frac{1}{2\pi k\sqrt{t}}\int_{0}^{u} e^{-\frac{x^2}{4\pi k^2 t}}\,dx - \frac{1}{2\pi k\sqrt{t}}\int_{0}^{u} e^{-\frac{(2c-x)^2}{4\pi k^2 t}}\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le premier terme a pour valeur
+            <md>
+                <mrow>\frac{1}{2}\,\Theta\left(\frac{u}{2\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Dans le second, posons
+            <md>
+                <mrow>2\sqrt{\pi}\,k\sqrt{t}\,\lambda = 2c - x;</mrow>
+            </md>
+            ce terme deviendra
+            <md>
+                <mrow>-\frac{1}{2}\,\frac{2}{\sqrt{\pi}}\int_{0}^{\frac{2c}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda + \frac{1}{2}\,\frac{2}{\sqrt{\pi}}\int_{0}^{\frac{2c-u}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'expression cherchée de la probabilité est donc
+            <md>
+                <mrow>\frac{1}{2}\,\Theta\left(\frac{u}{2\sqrt{\pi}\,k\sqrt{t}}\right) - \frac{1}{2}\,\Theta\left(\frac{2c}{2\sqrt{\pi}\,k\sqrt{t}}\right) + \frac{1}{2}\,\Theta\left(\frac{2c - u}{2\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: "connaitre" without its circumflex (zoomed). -->
+            Il est intéressant d'étudier le cas où <m>u = c</m> pour connaitre la probabilité
+            de bénéfice d'un achat ferme lorsque le cours de revente n'a
+            pu être atteint.
+        </p>
+
+        <p>
+            La formule ci-dessus devient dans l'hypothèse <m>u = c</m>
+            <md>
+                <mrow>\Theta\left(\frac{c}{2\sqrt{\pi}\,k\sqrt{t}}\right) - \frac{1}{2}\,\Theta\left(\frac{2c}{2\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Supposons que <m>c = a</m>, la probabilité est alors 0,03.
+        </p>
+
+        <p>
+            Si l'écart <m>a</m> n'a jamais été atteint dans l'intervalle <m>t</m>, il n'y a que
+            <!-- page 68 (PDF 76) -->
+            trois chances sur cent pour que, à l'époque <m>t</m>, le cours se trouve compris
+            entre zéro et <m>a</m>.
+        </p>
+
+        <p>
+            On peut acheter une prime simple avec l'idée préconçue de revendre
+            du ferme sur cette prime dès que son écart sera atteint.
+        </p>
+
+        <p>
+            La probabilité de la revente est, comme nous l'avons vu, 0,69. La
+            probabilité pour que la revente n'ait pas lieu et qu'il y ait bénéfice
+            est 0,03 et la probabilité de perte est 0,28.
+        </p>
+
+        <p>
+            Supposons que <m>c = 2a</m>, la probabilité est alors 0,13.
+        </p>
+
+        <p>
+            Si l'écart <m>2a</m> n'a jamais été atteint dans l'intervalle <m>t</m>, il y a treize
+            chances sur cent pour que, à l'époque <m>t</m>, le cours se trouve compris
+            entre zéro et <m>2a</m>.
+        </p>
+
+        <p>
+            Le cours probable est celui dont l'ordonnée divise en deux parties
+            égales l'aire de la courbe des probabilités. Il n'est pas possible d'exprimer
+            sa valeur en termes finis.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch7-esperance-reelle">
+        <title>Espérance réelle</title>
+        <p>
+            L'espérance mathématique <m>k\sqrt{t} = a</m> exprime
+            l'espérance d'une opération qui doit durer jusqu'à l'époque <m>t</m>.
+        </p>
+
+        <p>
+            Si l'on se propose de réaliser l'opération dans le cas où un certain
+            écart serait atteint avant l'époque <m>t</m>, l'espérance mathématique a une
+            valeur toute différente, variant évidemment entre zéro et <m>k\sqrt{t}</m> quand
+            l'écart choisi varie entre zéro et l'infini.
+        </p>
+
+        <p>
+            Soit <m>c</m> le cours de réalisation d'un achat, par exemple; pour obtenir
+            l'espérance positive réelle de l'opération, on doit ajouter à l'espérance
+            de revente <m>c\mathrm{P}</m> l'espérance positive correspondant au cas où la
+            revente n'a pas lieu, c'est-à-dire la quantité
+            <md>
+                <mrow>\int_{0}^{c}\frac{x}{2\pi k\sqrt{t}}\left[e^{-\frac{x^2}{4\pi k^2 t}} - e^{-\frac{(2c-x)^2}{4\pi k^2 t}}\right]dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si l'on effectue l'intégration du premier terme et si l'on ajoute l'intégrale
+            entière à l'espérance de revente
+            <md>
+                <mrow>c\mathrm{P} = c - c\,\frac{2}{\sqrt{\pi}}\int_{0}^{\frac{c}{2\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda,</mrow>
+            </md>
+            <!-- page 69 (PDF 77) -->
+            on obtient pour expression de l'espérance réelle
+            <md>
+                <!-- The "=" after E and the "-" before c are faint; the λ of the exponent is broken. -->
+                <mrow>\mathcal{E} = c + k\sqrt{t}\left(1 - e^{-\frac{c^2}{\pi k^2 t}}\right) - c\,\frac{2}{\sqrt{\pi}}\int_{0}^{\frac{c}{\sqrt{\pi}\,k\sqrt{t}}} e^{-\lambda^2}\,d\lambda,</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\mathcal{E} = c + k\sqrt{t}\left(1 - e^{-\frac{c^2}{\pi k^2 t}}\right) - c\,\Theta\left(\frac{c}{\sqrt{\pi}\,k\sqrt{t}}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si l'on suppose que <m>c = \infty</m>, on retrouve bien <m>\mathcal{E} = k\sqrt{t}</m>. On pourrait
+            facilement développer <m>\mathcal{E}</m> en série; mais la formule qui précède est plus
+            avantageuse, elle se calcule avec les Tables de logarithmes et avec
+            celles de la fonction <m>\Theta</m>.
+        </p>
+
+        <p>
+            Pour <m>c = a</m>, on obtient
+            <md>
+                <mrow>\mathcal{E} = 0{,}71a;</mrow>
+            </md>
+            on a de même pour <m>c = 2a</m>
+            <md>
+                <!-- The 5 is worn but legible (zoomed at 600 dpi). -->
+                <mrow>\mathcal{E} = 0{,}95a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Les espérances de revente étaient, pour ces mêmes écarts, <m>0{,}69a</m>
+            et <m>0{,}86a</m>.
+        </p>
+
+        <p>
+            L'<em>écart moyen</em> en baisse, lorsque le cours <m>c</m> n'est pas atteint, a pour
+            valeur
+            <md>
+                <mrow>\frac{\displaystyle\int_{-\infty}^{0} px\,dx}{\displaystyle\int_{-\infty}^{0} p\,dx} = \frac{\mathcal{E}}{1 - \mathrm{P} - \mathrm{P}_1},</mrow>
+            </md>
+            <m>\mathrm{P}_1</m> désignant la quantité <m>\int_{0}^{c} p\,dx</m>.
+        </p>
+
+        <p>
+            L'écart moyen a donc pour valeur <m>2{,}54a</m> lorsque <m>c = a</m> et <m>2{,}16a</m>
+            lorsque <m>c = 2a</m>.
+        </p>
+
+        <p>
+            Si l'on suppose <m>c = \infty</m>, on voit que l'écart moyen est égal à <m>2a</m>, résultat
+            déjà obtenu.
+        </p>
+
+        <p>
+            Reprenons, à titre d'exemple, le problème général relatif à l'écart <m>a</m>.
+        </p>
+
+        <p>
+            J'achète ferme avec l'idée préconçue de revendre avec l'écart
+            <!-- page 70 (PDF 78) -->
+            <m>a = k\sqrt{t}</m>. Si à l'époque <m>t</m> la vente n'a pu être effectuée, je vendrai quel
+            que soit le cours.
+        </p>
+
+        <p>
+            Quels sont les principaux résultats que fournit le Calcul des probabilités
+            sur cette opération?
+        </p>
+
+        <p>
+            L'espérance réelle positive de l'opération est <m>0{,}71a</m>.
+        </p>
+
+        <p>
+            La probabilité de la revente est 0,69.
+        </p>
+
+        <p>
+            L'époque la plus probable de la revente est <m>\frac{t}{18}</m>.
+        </p>
+
+        <p>
+            L'époque probable de la revente est <m>\frac{t}{5}</m>.
+        </p>
+
+        <p>
+            Si la revente n'a pas lieu, la probabilité de réussite est 0,03, la probabilité
+            de perte 0,28, l'espérance positive <m>0{,}02a</m>, l'espérance négative
+            <m>0{,}71a</m>; la perte moyenne <m>2{,}54a</m>.
+        </p>
+
+        <p>
+            La probabilité totale de réussite est 0,72.
+        </p>
+
+        <!-- The two closing paragraphs follow after extra space, with no head; they are kept in the -->
+        <!-- last run-in division, which runs to the end of the chapter.                             -->
+        <p>
+            Je ne crois pas nécessaire de présenter d'autres exemples; on voit
+            que la théorie actuelle résout par le Calcul des probabilités la plupart
+            des problèmes auxquels conduit l'étude de la spéculation.
+        </p>
+
+        <p>
+            Une dernière remarque ne sera peut-être pas inutile. Si, à l'égard de
+            plusieurs questions traitées dans cette étude, j'ai comparé les résultats
+            de l'observation à ceux de la théorie, ce n'était pas pour vérifier des
+            formules établies par les méthodes mathématiques, mais pour montrer
+            seulement que le marché, à son insu, obéit à une loi qui le domine&#xa0;:
+            la loi de la probabilité.
+        </p>
+        <!-- The printer's imprint at the foot of p. 70 ("28213 Paris. — Imprimerie Gauthier-Villars, -->
+        <!-- quai des Grands-Augustins, 55.") is not part of the text.                                -->
+    </paragraphs>
 </chapter>
