@@ -1,7 +1,444 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 45 (PDF 53) -->
+    <!-- Heading printed "OPÉRATIONS A PRIME." in capitals near the foot of p. 45, after the  -->
+    <!-- italic closing sentence of ch4; the unaccented capital A is "à" in ordinary case, and -->
+    <!-- the final period is left to PreTeXt. The chapter is divided only by bold run-in heads -->
+    <!-- ("... —"), each a titled paragraphs element here.                                     -->
     <title>Opérations à prime</title>
-    <p>
-        Not yet transcribed (printed pages 45-49).
-    </p>
+
+    <paragraphs xml:id="ch5-ecart-des-primes">
+        <title>Écart des primes</title>
+        <p>
+            Connaissant la valeur de <m>a</m> pour une époque
+            donnée, on calcule facilement l'écart vrai par la formule
+            <md>
+                m = \pi a \pm \sqrt{\pi^2 a^2 - 4\pi a(a - h)}.
+            </md>
+        </p>
+
+        <!-- page 46 (PDF 54) -->
+        <p>
+            Connaissant l'écart vrai on obtient l'écart coté en ajoutant la
+            quantité <m>nb</m> à l'écart vrai; <m>n</m> est le nombre de jours qui séparent de la
+            réponse.
+        </p>
+
+        <p>
+            Dans le cas d'une prime fin prochain, on ajoute la quantité
+            <m>[25 + (n - 30)b]</m>.
+        </p>
+
+        <p>
+            On arrive ainsi aux résultats suivants&#xa0;:
+        </p>
+
+        <!-- Each table below is set off and centred, under an italic heading; the heading is its   -->
+        <!-- first row here. "Écart coté" stands over a horizontal brace that spans the two columns -->
+        <!-- of figures (a cell spanning both columns here). The dot leaders after each row's label -->
+        <!-- are left out (typography); "»" is the printer's ditto mark for "jours"; the unaccented -->
+        <!-- capital "A" (for "À") is kept as printed.                                              -->
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Primes dont</em> 50.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell colspan="2" halign="center">Écart coté</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>calculé.</cell>
+                <cell>observé.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>50,01</cell>
+                <cell>52,62</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>20,69</cell>
+                <cell>21,22</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>13,23</cell>
+                <cell>14,71</cell>
+            </row>
+        </tabular>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Primes dont</em> 25.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell colspan="2" halign="center">Écart coté</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>calculé.</cell>
+                <cell>observé.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>72,70</cell>
+                <cell>72,80</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>37,78</cell>
+                <cell>37,84</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>25,17</cell>
+                <cell>27,39</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>12,24</cell>
+                <cell>17,40</cell>
+            </row>
+        </tabular>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Primes dont</em> 10.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell colspan="2" halign="center">Écart coté</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>calculé.</cell>
+                <cell>observé.</cell>
+            </row>
+            <row>
+                <cell>A 30 jours</cell>
+                <cell>66,19</cell>
+                <cell>60,93</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>48,62</cell>
+                <cell>46,43</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>26,91</cell>
+                <cell>32,89</cell>
+            </row>
+        </tabular>
+
+        <p>
+            Dans le cas de la prime dont <m>5^{\mathrm{c}}</m> pour le lendemain nous avons
+            <!-- The second "=" is faint and broken on the page (it reads as "=:" in places). -->
+            <md>
+                h = 5, \qquad a = 5{,}45
+            </md>
+            d'où
+            <!-- The "=" is almost worn away on the page ("m : 0,81"); read as "=". -->
+            <md>
+                m = 0{,}81;
+            </md>
+            l'écart vrai est donc 5,81; en y ajoutant <m>b_1 = \frac{365}{307} b = 0{,}31</m> on obtient
+            l'écart calculé 6,12.
+        </p>
+
+        <p>
+            La moyenne des cinq dernières années donne 7,36.
+        </p>
+
+        <!-- page 47 (PDF 55) -->
+        <p>
+            Les chiffres observés et calculés concordent dans leur ensemble,
+            mais ils présentent certaines divergences qu'il est indispensable
+            d'expliquer.
+        </p>
+
+        <p>
+            Ainsi l'écart observé de la prime dont 10 à 30 jours est trop faible;
+            il est facile d'en comprendre la raison&#xa0;: Dans les périodes très
+            mouvementées, alors que la prime dont 10 serait à un très fort écart, on ne
+            cote pas cette prime; la moyenne observée se trouve donc diminuée de
+            ce fait.
+        </p>
+
+        <p>
+            D'autre part, il n'est pas niable que le marché ait eu, pendant
+            plusieurs années, une tendance à coter à de trop forts écarts les primes à
+            courtes échéances; il se rend d'autant moins compte de la juste
+            proportion des écarts que ceux-ci sont plus petits et que l'échéance est
+            plus proche.
+        </p>
+
+        <p>
+            Il faut cependant ajouter qu'il semble s'être aperçu de son erreur,
+            car en 1898 il a paru exagérer dans le sens inverse.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch5-probabilite-de-levee">
+        <title>Probabilité de levée des primes</title>
+        <p>
+            Pour qu'une prime soit levée, il faut
+            que le cours de la réponse des primes soit supérieur au cours du pied
+            de la prime; la probabilité de levée est donc exprimée par l'intégrale
+            <md>
+                \int_{\varepsilon}^{\infty} p\, dx,
+            </md>
+            <m>\varepsilon</m> étant le cours vrai du pied de la prime.
+        </p>
+
+        <p>
+            Cette intégrale est facile à calculer, comme on l'a vu précédemment;
+            elle conduit aux résultats suivants&#xa0;:
+        </p>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de levée des primes dont</em> 50.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>0,63</cell>
+                <cell>0,59</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>0,71</cell>
+                <cell>0,75</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,77</cell>
+                <cell>0,76</cell>
+            </row>
+        </tabular>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de levée des primes dont</em> 25.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>0,41</cell>
+                <cell>0,40</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>0,47</cell>
+                <cell>0,46</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,53</cell>
+                <cell>0,53</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>0,65</cell>
+                <cell>0,65</cell>
+            </row>
+        </tabular>
+
+        <!-- page 48 (PDF 56) -->
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de levée des primes dont</em> 10.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 30 jours</cell>
+                <cell>0,24</cell>
+                <cell>0,21</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,28</cell>
+                <cell>0,26</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>0,36</cell>
+                <cell>0,38</cell>
+            </row>
+        </tabular>
+
+        <p>
+            On peut dire que les primes /50 sont levées trois fois sur quatre, les
+            primes /25 deux fois sur quatre et les primes /10 une fois sur quatre.
+        </p>
+
+        <p>
+            La probabilité de levée de la prime dont <m>5^{\mathrm{c}}</m> pour le lendemain
+            est, d'après le calcul&#xa0;: 0,48; le résultat de 1456 observations donne
+            671 primes certainement levées et 76 dont la levée est douteuse; en
+            comptant ces 76 dernières primes la probabilité serait 0,51, en ne les
+            comptant pas elle serait 0,46, soit en moyenne 0,48 comme l'indique
+            la théorie.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch5-probabilite-de-benefice">
+        <title>Probabilité de bénéfice des primes</title>
+        <p>
+            Pour qu'une prime donne du
+            bénéfice à son acheteur, il faut que la réponse des primes se fasse à un
+            cours supérieur à celui de la prime. La probabilité de bénéfice est
+            donc exprimée par l'intégrale
+            <md>
+                \int_{\varepsilon_1}^{\infty} p\, dx,
+            </md>
+            <m>\varepsilon_1</m> étant le cours de la prime.
+        </p>
+
+        <p>
+            Cette intégrale conduit aux résultats ci-après&#xa0;:
+        </p>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de bénéfice des primes dont</em> 50.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>0,40</cell>
+                <cell>0,39</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>0,43</cell>
+                <cell>0,41</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,44</cell>
+                <cell>0,40</cell>
+            </row>
+        </tabular>
+
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de bénéfice des primes dont</em> 25.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 45 jours</cell>
+                <cell>0,30</cell>
+                <cell>0,27</cell>
+            </row>
+            <row>
+                <cell>30 »</cell>
+                <cell>0,33</cell>
+                <cell>0,31</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,36</cell>
+                <cell>0,30</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>0,41</cell>
+                <cell>0,40</cell>
+            </row>
+        </tabular>
+
+        <!-- page 49 (PDF 57) -->
+        <tabular>
+            <col halign="left"/>
+            <col halign="right"/>
+            <col halign="right"/>
+            <row>
+                <cell colspan="3" halign="center"><em>Probabilité de bénéfice des primes dont</em> 10.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Calculée.</cell>
+                <cell>Observée.</cell>
+            </row>
+            <row>
+                <cell>A 30 jours</cell>
+                <cell>0,20</cell>
+                <cell>0,16</cell>
+            </row>
+            <row>
+                <cell>20 »</cell>
+                <cell>0,22</cell>
+                <cell>0,18</cell>
+            </row>
+            <row>
+                <cell>10 »</cell>
+                <cell>0,27</cell>
+                <cell>0,25</cell>
+            </row>
+        </tabular>
+
+        <p>
+            On voit qu'entre les limites ordinaires de la pratique, la probabilité
+            de réussite de l'achat d'une prime varie peu. L'achat /50 réussit
+            quatre fois sur dix, l'achat /25 trois fois sur dix et l'achat /10 deux
+            fois sur dix.
+        </p>
+
+        <p>
+            D'après le calcul, l'acheteur de prime dont <m>5^{\mathrm{c}}</m> pour le lendemain a
+            une probabilité de réussite de 0,34, l'observation de 1456 cotes montre
+            que 410 primes auraient certainement donné des bénéfices et que 80
+            autres donnent un résultat douteux, la probabilité observée est donc
+            0,31.
+        </p>
+    </paragraphs>
+    <!-- The chapter ends here, mid-page on p. 49 (PDF 57), before the heading "OPÉRATIONS COMPLEXES." (ch6). -->
 </chapter>
