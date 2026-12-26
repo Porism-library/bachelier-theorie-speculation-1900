@@ -23,8 +23,9 @@
 
     <p>
         Pour que le cours <m>c</m> soit atteint ou dépassé, il faut que le premier
+        <!-- As printed: the paragraph ends with a comma (zoomed). -->
         jour le cours soit compris entre <m>c</m> et <m>\infty</m> ou que, le second jour, il soit
-        compris entre <m>c - x</m> et <m>\infty</m>.
+        compris entre <m>c - x</m> et <m>\infty</m>,
     </p>
 
     <!-- page 55 (PDF 63) -->
