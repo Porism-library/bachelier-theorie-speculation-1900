@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: bachelier-theorie-speculation-1900
+scan: {provider: internet-archive, provider_id: "bachelier-theorie-de-la-speculation", sha256: 0bc8ceded20a5864d8ef696b774895aec318c077195cb20abc8026716a1f5acd}
