@@ -1,7 +1,349 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 41 (PDF 49) -->
+    <!-- Heading printed "OPÉRATIONS FERMES." in capitals, two-thirds down the page, after the end of ch3; -->
+    <!-- final period left to PreTeXt. The chapter is divided only by bold run-in heads ("... —"),       -->
+    <!-- each a titled paragraphs element here.                                                           -->
     <title>Opérations fermes</title>
+
     <p>
-        Not yet transcribed (printed pages 41-45).
+        Maintenant que nous avons achevé l'étude générale des probabilités
+        nous allons l'appliquer à la recherche des probabilités des principales
+        opérations de bourse en commençant par les plus simples, les opérations
+        fermes et les opérations à prime, et nous terminerons par l'étude
+        des combinaisons de ces opérations.
     </p>
+
+    <p>
+        La théorie de la spéculation sur les marchandises, beaucoup plus
+        simple que celle des valeurs, a déjà été traitée; nous avons, en effet,
+        <!-- page 42 (PDF 50) -->
+        calculé la probabilité et l'espérance des primes simples des stellages
+        et des options.
+    </p>
+
+    <p>
+        La théorie des opérations de bourse dépend de deux coefficients&#xa0;: <m>b</m>
+        et <m>k</m>.
+    </p>
+
+    <p>
+        Leur valeur, à un instant donné, peut se déduire facilement de
+        l'écart du terme au comptant et de l'écart d'une prime quelconque.
+    </p>
+
+    <p>
+        <!-- Printed "3 °/₀", the old form of the percent sign, set here as %, as in ch2. -->
+        Dans l'étude qui va suivre, nous ne nous occuperons que de la
+        rente 3&#xa0;%, qui est une des valeurs sur laquelle on traite régulièrement
+        des primes.
+    </p>
+
+    <p>
+        Nous prendrons pour valeurs de <m>b</m> et <m>k</m> leurs valeurs moyennes
+        pour les cinq dernières années (1894 à 1898), c'est-à-dire
+        <!-- The first "=" is broken in the print ("=:"). -->
+        <md>
+            <mrow>b \amp = 0{,}264,</mrow>
+            <mrow>k \amp = 5</mrow>
+        </md>
+        (le temps est exprimé en jours et l'unité de variation est le centime).
+    </p>
+
+    <p>
+        Nous entendrons par valeurs <em>calculées</em> celles qui sont déduites des
+        formules de la théorie avec les valeurs ci-dessus données aux
+        constantes <m>b</m> et <m>k</m>.
+    </p>
+
+    <p>
+        Les valeurs <em>observées</em> sont celles que l'on déduit directement de la
+        compilation des cotes durant ce même espace de temps de 1894 à
+        1898<fn>Toutes les observations sont extraites de la <pubtitle>Cote de la Bourse et de la Banque</pubtitle>.</fn>.
+    </p>
+
+    <p>
+        Dans les Chapitres qui vont suivre nous aurons constamment à
+        connaître les valeurs moyennes de la quantité <m>a</m> à différentes époques;
+        la formule
+        <md>
+            <mrow>a = 5\sqrt{t}</mrow>
+        </md>
+        donne
+    </p>
+
+    <!-- The dot leaders of the printed table are left out; the ditto marks are kept. -->
+    <tabular>
+        <row>
+            <cell>Pour</cell>
+            <cell halign="center">45</cell>
+            <cell>jours</cell>
+            <cell><m>a = 33{,}54</m></cell>
+        </row>
+        <row>
+            <cell halign="center">»</cell>
+            <cell halign="center">30</cell>
+            <cell halign="center">»</cell>
+            <cell><m>a = 27{,}38</m></cell>
+        </row>
+        <row>
+            <cell halign="center">»</cell>
+            <cell halign="center">20</cell>
+            <cell halign="center">»</cell>
+            <cell><m>a = 22{,}36</m></cell>
+        </row>
+        <row>
+            <cell halign="center">»</cell>
+            <cell halign="center">10</cell>
+            <cell halign="center">»</cell>
+            <!-- As printed: 5√10 is 15,81; the other rows agree with a = 5√t. -->
+            <cell><m>a = 16{,}13</m></cell>
+        </row>
+    </tabular>
+
+    <p>
+        Pour un jour, il semble que l'on devrait avoir <m>a = 5</m>; mais dans
+        tous les calculs de probabilités où il s'agit de moyennes on ne peut
+        poser <m>t = 1</m> pour un jour.
+    </p>
+
+    <!-- page 43 (PDF 51) -->
+    <p>
+        En effet, il y a 365 jours dans l'année, mais seulement 307 jours de
+        bourse. Le <em>jour moyen</em> de la bourse est donc <m>t = \frac{365}{307}</m>; il donne
+        <md>
+            <mrow>a = 5{,}45.</mrow>
+        </md>
+    </p>
+
+    <p>
+        On peut faire la même remarque pour le coefficient <m>b</m>. Dans tous
+        les calculs relatifs à un jour de bourse on doit remplacer <m>b</m> par
+        <m>b_1 = \frac{365}{307}b = 0{,}313</m>.
+    </p>
+
+    <paragraphs xml:id="ch4-ecart-probable">
+        <title>Écart probable</title>
+        <p>
+            Cherchons l'intervalle de cours <m>(-\alpha, +\alpha)</m> tel
+            que, au bout d'un mois, la rente ait autant de chances de se trouver
+            dans cet intervalle que de chances de se trouver en dehors.
+        </p>
+
+        <p>
+            On devra avoir
+            <md>
+                <mrow>\int_0^{\alpha} p\,dx = \frac{1}{4},</mrow>
+            </md>
+            d'où
+            <md>
+                <mrow>\alpha = \pm 46.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Pendant les 60 derniers mois, 33 fois la variation a été circonscrite
+            entre ces limites et 27 fois elle les a dépassées.
+        </p>
+
+        <p>
+            On peut chercher de même l'intervalle relatif à un jour; on a ainsi
+            <!-- The "=" is faint and broken in the print. -->
+            <md>
+                <mrow>\alpha = \pm 9.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Sur 1452 observations, 815 fois la variation a été inférieure à <m>9^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            Dans la question qui précède, nous avons supposé que le cours
+            coté se confondait avec le cours vrai; dans ces conditions, la probabilité
+            et l'espérance mathématique de l'acheteur et du vendeur sont les
+            mêmes. En réalité, le cours coté est inférieur au cours vrai de la
+            quantité <m>nb</m>, si <m>n</m> est le nombre de jours séparant de l'échéance.
+        </p>
+
+        <p>
+            L'écart probable de <m>46^{\mathrm{c}}</m> de part et d'autre du cours vrai correspond à
+            l'intervalle compris entre <m>54^{\mathrm{c}}</m> en hausse au-dessus du cours coté et
+            <m>38^{\mathrm{c}}</m> en baisse au-dessous de ce cours.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch4-formule-cas-general">
+        <title>Formule de la probabilité dans le cas général</title>
+        <p>
+            Pour trouver la
+            probabilité de la hausse pour une période de <m>n</m> jours, il faut
+            <!-- The circumflex of "connaître" is not visible on the page (worn); the entry prints it on PDF 50. -->
+            connaître
+            <!-- page 44 (PDF 52) -->
+            l'écart <m>nb</m> du cours vrai au cours coté; la probabilité est alors égale à
+            <md>
+                <mrow>\int_{-nb}^{\infty} p\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité de la baisse sera égale à l'unité diminuée de la probabilité
+            de la hausse.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch4-achat-au-comptant">
+        <title>Probabilité de l'achat au comptant</title>
+        <p>
+            Cherchons la probabilité de
+            réussite d'un achat au comptant destiné à être revendu dans 30 jours.
+        </p>
+
+        <p>
+            On doit remplacer dans la formule précédente la quantité <m>nb</m> par 25.
+        </p>
+
+        <p>
+            La probabilité est alors égale à 0,64&#xa0;:
+        </p>
+
+        <p>
+            L'opération a deux chances sur trois de réussir.
+        </p>
+
+        <p>
+            Si l'on veut avoir la probabilité pour un an, on doit remplacer la
+            quantité <m>nb</m> par 300. La formule <m>a = k\sqrt{t}</m> donne
+            <md>
+                <mrow>a = 95{,}5.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On trouve que la probabilité est
+            <md>
+                <mrow>0{,}89.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Neuf fois sur dix un achat de rente au comptant produit un bénéfice
+            au bout d'un an.</em>
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch4-achat-ferme">
+        <title>Probabilité de l'achat ferme</title>
+        <p>
+            Cherchons la probabilité de réussite
+            d'un achat ferme effectué au début du mois.
+        </p>
+
+        <p>
+            On a
+            <md>
+                <mrow>nb = 7{,}91, \qquad a = 27{,}38.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On en déduit que&#xa0;:
+        </p>
+
+        <!-- The dot leaders of the printed table are left out; the ditto marks are kept. -->
+        <tabular>
+            <row>
+                <cell>La probabilité de la</cell>
+                <cell>hausse</cell>
+                <cell>est</cell>
+                <cell>0,55</cell>
+            </row>
+            <row>
+                <cell halign="center">»</cell>
+                <cell>baisse</cell>
+                <cell halign="center">»</cell>
+                <cell>0,45</cell>
+            </row>
+        </tabular>
+
+        <p>
+            <!-- Printed "croit" without the circumflex (kept as printed); PDF 53 prints "croît". -->
+            La probabilité de l'achat croit avec le temps; pour un an, on a
+            <md>
+                <mrow>n = 365, \qquad nb = 96{,}36, \qquad a = 95{,}5.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La probabilité a alors pour valeur 0,65.
+        </p>
+
+        <p>
+            Quand on effectue un achat ferme pour le revendre au bout d'un an,
+            on a deux chances sur trois de réussir.
+        </p>
+
+        <!-- page 45 (PDF 53) -->
+        <p>
+            Il est évident que si le report mensuel était de <m>25^{\mathrm{c}}</m> la probabilité de
+            l'achat serait 0,50.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch4-avantage-mathematique">
+        <title>Avantage mathématique des opérations fermes</title>
+        <p>
+            Il me paraît indispensable,
+            comme je l'ai déjà fait remarquer, d'étudier l'avantage mathématique
+            d'un jeu dès qu'il n'est pas équitable, et c'est le cas des
+            opérations fermes.
+        </p>
+
+        <p>
+            Si nous supposons <m>b = 0</m>, l'espérance mathématique de l'achat
+            ferme est <m>a - a = 0</m>. L'avantage de l'opération est <m>\frac{a}{2a} = \frac{1}{2}</m> comme
+            d'ailleurs dans tout jeu équitable.
+        </p>
+
+        <p>
+            Cherchons l'avantage mathématique d'un achat ferme de <m>n</m> jours en
+            supposant <m>b \gt 0</m>. L'acheteur aura, pendant cette période, touché la
+            somme <m>nb</m> provenant de la différence entre les coupons et les reports,
+            et son espérance sera <m>a - a + nb</m>; son avantage mathématique sera
+            donc
+            <md>
+                <mrow>\frac{a + nb}{2a + nb}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'avantage du vendeur serait
+            <md>
+                <mrow>\frac{a}{2a + nb}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Occupons-nous spécialement du cas de l'acheteur.
+        </p>
+
+        <p>
+            Quand <m>b \gt 0</m> son avantage mathématique croît de plus en plus
+            avec <m>n</m>; il est constamment supérieur à la probabilité.
+        </p>
+
+        <p>
+            Pour un mois, l'avantage de l'acheteur est 0,563 et sa probabilité
+            0,55. Pour un an, son avantage est 0,667 et sa probabilité 0,65.
+        </p>
+
+        <p>
+            On peut donc dire que&#xa0;:
+        </p>
+
+        <p>
+            <em>L'avantage d'une opération ferme est à peu près égal à sa probabilité.</em>
+        </p>
+    </paragraphs>
 </chapter>

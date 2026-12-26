@@ -1,0 +1,10 @@
+entry: ch4
+decisions:
+  - pdf_page: 52
+    where: "Probabilité de l'achat ferme, sentence after the hausse/baisse table"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"croit\" with a plain dotted i (zoomed at 300 dpi); the transcription had silently corrected it to \"croît\". Restored as printed with an XML comment; PDF 53 prints \"croît\"."
+summary: "The one finding was right: the page prints \"croit\" without a circumflex on PDF 52, and the transcription had silently corrected it. It is now kept as printed with a comment; nothing else changed."
