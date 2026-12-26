@@ -323,7 +323,7 @@
             cherchée sera égale au produit de la probabilité pour que le cours <m>x</m>
             soit coté à l'époque <m>t_1</m>, c'est-à-dire <m>p_{x,t_1}\,dx</m>, multipliée par la
             probabilité pour que, le cours <m>x</m> étant coté à l'époque <m>t_1</m>, le cours <m>z</m> soit coté
-            à l'époque <m>t_1 + t_2</m>, c'est-à-dire, multipliée par <m>p_{z-x,t_2}\,dz</m>.
+            à l'époque <m>t_1 + t_2</m>, c'est-à-dire, multipliée par<fn xml:id="ch3-reading-1">In the scan, the second time subscript of <m>p_{z-x,t_2}\,dz</m> in this sentence looks like <m>t_1</m>, while in the displays below it is blurred and may read <m>t_2</m>. We read <m>t_2</m>, which the argument needs: the move from <m>x</m> to <m>z</m> takes the time <m>t_2</m>. <url href="https://github.com/Porism-library/bachelier-theorie-speculation-1900/issues/5" visual="the question on GitHub">See the question on GitHub</url></fn> <m>p_{z-x,t_2}\,dz</m>.
         </p>
 
         <p>
@@ -1132,9 +1132,6 @@
                 <mrow>f(t) &amp;= \frac{1}{\sqrt{2}\sqrt{\pi}} &amp;&amp; \text{pour } t \gt 0,</mrow>
                 <mrow>f(t) &amp;= 0 &amp;&amp; \text{pour } t \lt 0.</mrow>
             </md>
-        </p>
-
-        <p>
             Cette dernière égalité nous montre que l'intégrale <m>\mathcal{P}</m> aura ses éléments
             nuls tant que <m>t - \frac{c^2 x^2}{2\alpha^2}</m> sera plus petit que zéro, c'est-à-dire tant que
             <m>\alpha</m> sera plus petit que <m>\frac{cx}{\sqrt{2}\sqrt{t}}</m>; on doit donc prendre pour limite inférieure
@@ -1553,9 +1550,6 @@
             <md>
                 <mrow>a = \frac{\pi(2h + m) \pm \sqrt{\pi^2 (2h + m)^2 - 4\pi m^2}}{4\pi}.</mrow>
             </md>
-        </p>
-
-        <p>
             Avec cette même approximation on aura pour valeur de <m>m</m> en fonction
             de <m>a</m>
             <md>
