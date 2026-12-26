@@ -1,0 +1,10 @@
+entry: ch7
+decisions:
+  - pdf_page: 62
+    where: "last line of the page, end of the paragraph \"Pour que le cours c soit atteint ou dépassé ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints a final comma after ∞ (zoomed), which the transcription had silently changed to a full stop; the comma is restored with an As-printed comment, as on PDF 64"
+summary: "The single finding was confirmed on the zoomed scan: the printed final comma on PDF 62 had been silently changed to a full stop. It is restored as printed, with a comment. No other changes."
