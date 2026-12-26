@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: L. Bachelier, Théorie de la spéculation, Paris, Gauthier-Villars, 1900. -->
+<!-- Catalog record: books/bachelier-theorie-speculation-1900.yml.  Scan: internet-archive bachelier-theorie-de-la-speculation. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-bachelier-theorie-speculation-1900">
+        <title>Théorie de la spéculation</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Introduction, printed pages [5]-6 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: Les opérations de bourse, printed pages 6-15 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: Les probabilités dans les opérations de bourse, printed pages 15-41 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: Opérations fermes, printed pages 41-45 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: Opérations à prime, printed pages 45-49 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: Opérations complexes, printed pages 49-54 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: Probabilité pour qu'un cours soit atteint dans un intervalle de temps donné, printed pages 54-70 -->
+        <xi:include href="entries/ch7.ptx"/>
+
+    </book>
+</pretext>
