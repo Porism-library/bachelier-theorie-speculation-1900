@@ -1,0 +1,3 @@
+entry: ch1
+decisions: []
+summary: "The single reviewer (claude) reported no findings. A check of the scan (PDF 13-14) found no unreported errors; this included 'publiée;', which the page prints without a space before the semicolon. The transcription and conventions.md are unchanged."
