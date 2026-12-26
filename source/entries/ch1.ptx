@@ -1,7 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page [5] (PDF 13) -->
+    <!-- The page opens with the work's head title, "THÉORIE DE LA SPÉCULATION.", over a rule; -->
+    <!-- it is the book's title (the book element's title), not part of this chapter.            -->
+    <!-- Heading printed "INTRODUCTION." in capitals; final period left to PreTeXt. -->
     <title>Introduction</title>
+
     <p>
-        Not yet transcribed (printed pages [5]-6).
+        Les influences qui déterminent les mouvements de la Bourse sont
+        innombrables, des événements passés, actuels ou même escomptables,
+        ne présentant souvent aucun rapport apparent avec ses variations, se
+        répercutent sur son cours.
     </p>
+
+    <p>
+        A côté des causes en quelque sorte naturelles des variations,
+        interviennent aussi des causes factices&#xa0;: la Bourse agit sur elle-même et le
+        mouvement actuel est fonction, non seulement des mouvements
+        antérieurs, mais aussi de la position de place.
+    </p>
+
+    <p>
+        La détermination de ces mouvements se subordonne à un nombre
+        infini de facteurs&#xa0;: il est dès lors impossible d'en espérer la
+        prévision mathématique. Les opinions contradictoires relatives à ces
+        variations se partagent si bien qu'au même instant les acheteurs croient à
+        la hausse et les vendeurs à la baisse.
+    </p>
+
+    <p>
+        Le Calcul des probabilités ne pourra sans doute jamais s'appliquer
+        aux mouvements de la cote et la dynamique de la Bourse ne sera
+        jamais une science exacte.
+    </p>
+
+    <p>
+        Mais il est possible d'étudier mathématiquement l'état statique du
+        marché à un instant donné, c'est-à-dire d'établir la loi de probabilité
+        des variations de cours qu'admet à cet instant le marché. Si le marché,
+        en effet, ne prévoit pas les mouvements, il les considère comme étant
+        plus ou moins probables, et cette probabilité peut s'évaluer
+        mathématiquement.
+    </p>
+
+    <!-- page 6 (PDF 14) -->
+    <p>
+        La recherche d'une formule qui l'exprime ne paraît pas jusqu'à ce
+        <!-- "paraît": the mark over the i is small and worn but peaked, read as a circumflex (PDF 14). -->
+        jour avoir été publiée; elle sera l'objet de ce travail.
+    </p>
+
+    <p>
+        J'ai cru nécessaire de rappeler d'abord quelques notions théoriques
+        relatives aux opérations de bourse en y joignant certains aperçus
+        nouveaux indispensables à nos recherches ultérieures.
+    </p>
+    <!-- A short rule follows; the next entry (ch2, "LES OPÉRATIONS DE BOURSE.") begins below it. -->
 </chapter>
