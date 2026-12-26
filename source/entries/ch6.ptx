@@ -1,7 +1,507 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 49 (PDF 57) -->
+    <!-- Heading printed "OPÉRATIONS COMPLEXES." in spaced capitals, half-way down the page, after -->
+    <!-- the end of ch5; final period left to PreTeXt. The chapter is divided only by bold run-in  -->
+    <!-- heads ("... —"), each a titled paragraphs element here, as in ch2.                         -->
     <title>Opérations complexes</title>
-    <p>
-        Not yet transcribed (printed pages 49-54).
-    </p>
+
+    <paragraphs xml:id="ch6-classification-operations-complexes">
+        <title>Classification des opérations complexes</title>
+        <p>
+            Comme on traite du ferme
+            et souvent jusqu'à trois primes pour la même échéance, on pourrait
+            entreprendre en même temps des opérations triples et même quadruples.
+        </p>
+
+        <p>
+            Les opérations triples sortent déjà du nombre de celles que l'on
+            peut considérer comme classiques, leur étude est très intéressante,
+            mais trop longue pour pouvoir être exposée ici. Nous nous bornerons
+            donc aux opérations doubles.
+        </p>
+
+        <p>
+            On peut les diviser en deux groupes suivant qu'elles contiennent
+            ou non du ferme.
+        </p>
+
+        <p>
+            Les opérations contenant du ferme se composeront d'un achat ferme
+            et d'une vente à prime, ou inversement.
+        </p>
+
+        <p>
+            Les opérations à prime contre prime consistent dans la vente d'une
+            grosse prime suivie de l'achat d'une petite, ou inversement.
+        </p>
+
+        <p>
+            La proportion des achats et des ventes peut d'ailleurs varier à l'infini.
+            Pour simplifier la question, nous n'étudierons que deux proportions
+            très simples&#xa0;:
+        </p>
+
+        <p>
+            <!-- The ordinals 1°, 2° (a raised small o) are written with degree, as in ch2. -->
+            1<degree/> La seconde opération porte sur le même chiffre que la première.
+        </p>
+
+        <!-- page 50 (PDF 58) -->
+        <p>
+            2<degree/> Elle porte sur un chiffre double.
+        </p>
+
+        <p>
+            Pour fixer les idées, nous supposerons que l'on opère au début du
+            mois et nous prendrons pour écarts vrais les écarts moyens depuis
+            cinq ans&#xa0;: 12,78/50, 29,87/25 et 58,28/10.
+        </p>
+
+        <p>
+            Nous remarquerons aussi que pour les opérations à un mois le cours
+            vrai est plus élevé que le cours coté, de la quantité <m>7{,}91 = 30b</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-achat-ferme-contre-vente-prime">
+        <title>Achat ferme contre vente à prime</title>
+        <p>
+            On achète en réalité du ferme
+            au cours <m>-30b = -7{,}91</m> et l'on vend à prime /25 au cours <m>+29{,}87</m>.
+        </p>
+
+        <p>
+            Il est facile de représenter l'opération par une construction géométrique
+            (<xref ref="ch6-figure-7"/>)&#xa0;: l'achat ferme est représenté par la droite AMB:
+        </p>
+
+        <!-- Original: Fig. 7 (label above the drawing, no caption) -->
+        <figure xml:id="ch6-figure-7">
+            <caption/>
+            <image source="ch6-figure-7" width="50%">
+                <description>
+                    <p>
+                        A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
+                        rising at 45 degrees from A (below the axis, at the left) through M, on the axis just left of O,
+                        to B at the top right. A dashed horizontal line from C at the left to D, a little to the right
+                        of O and above the axis, joined to the axis by a short dotted vertical; from D a dashed line
+                        falls at 45 degrees to E at the bottom right. A solid broken line: from H at the bottom left
+                        rising at 45 degrees through N on the axis (left of M) to K, above D, then horizontal to L
+                        at the right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <m>\mathrm{MO} = 30b</m>. La vente à prime est représentée par la ligne brisée CDE,
+            l'opération résultante sera représentée par la ligne brisée HNKL,
+            l'abscisse du point N sera
+            <md>
+                -(25 + 30b).
+            </md>
+        </p>
+
+        <p>
+            On voit que l'opération donne un bénéfice limité égal à l'écart coté
+            de la prime; à la baisse, le risque est illimité.
+        </p>
+
+        <p>
+            La probabilité de réussite de l'opération est exprimée par l'intégrale
+            <md>
+                \int_{-25-30b}^{+\infty} p\,dx = 0{,}68.
+            </md>
+        </p>
+
+        <p>
+            Si l'on avait vendu une prime /50 la probabilité de réussite aurait
+            été&#xa0;: 0,80.
+        </p>
+
+        <p>
+            Il est intéressant de connaître la probabilité dans le cas d'un report
+            de <m>25^{\mathrm{c}}</m> (<m>b = 0</m>).
+            <!-- page 51 (PDF 59) -->
+            Cette probabilité est 0,64 en vendant /25 et 0,76 en vendant /50.
+        </p>
+
+        <p>
+            Si l'on revend une prime sur un achat au comptant, la probabilité
+            est 0,76 en revendant /25 et 0,86 en revendant /50.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-vente-ferme-contre-achat-prime">
+        <title>Vente ferme contre achat à prime</title>
+        <p>
+            Cette opération est inverse de
+            la précédente; elle donne à la hausse une perte limitée et à la baisse
+            un bénéfice illimité. C'est, par conséquent, une prime à la baisse, prime
+            dont l'écart est constant et l'importance variable, à l'inverse des primes
+            à la hausse.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-achat-ferme-contre-vente-double">
+        <title>Achat ferme contre vente du double à prime</title>
+        <p>
+            On achète ferme au
+            cours vrai <m>-30b</m> et l'on vend le double au cours 29,87/25.
+        </p>
+
+        <p>
+            La <xref ref="ch6-figure-8"/> représente géométriquement l'opération; elle montre que
+            le risque est illimité à la hausse comme à la baisse.
+        </p>
+
+        <!-- Original: Fig. 8 (label above the drawing, no caption, no lettered points) -->
+        <figure xml:id="ch6-figure-8">
+            <caption/>
+            <image source="ch6-figure-8" width="55%">
+                <description>
+                    <p>
+                        A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
+                        rising at 45 degrees from the bottom, crossing the axis just left of O, to the top right.
+                        A dashed horizontal line from the left to a point a little right of O and above the axis,
+                        joined to the axis by a dashed vertical; from that point a dashed line falls steeply to
+                        the bottom. A solid inverted V: a line rising at 45 degrees from the bottom left, crossing
+                        the axis far left of O, to an apex above the end of the dashed horizontal, then falling at
+                        45 degrees, crossing the axis far right of O, to the bottom right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            On gagne entre les cours <m>-(50 + 30b)</m> et <m>59{,}74 + 30b</m>. La probabilité
+            de réussite
+            <!-- No limits are printed on this integral (checked at 600 dpi). -->
+            <md>
+                \int p\,dx = 0{,}64.
+            </md>
+        </p>
+
+        <p>
+            En vendant /50 la probabilité serait 0,62 et en vendant /10 on aurait
+            pour probabilité 0,62.
+        </p>
+
+        <p>
+            Si l'on avait acheté 2 unités ferme pour en vendre 3/50, la probabilité
+            aurait été 0,66.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-vente-ferme-contre-achat-double">
+        <title>Vente ferme contre achat du double à prime</title>
+        <p>
+            C'est l'opération
+            <!-- page 52 (PDF 60) -->
+            inverse de la précédente; elle donne des bénéfices dans le cas d'une forte
+            hausse et dans celui d'une forte baisse.
+        </p>
+
+        <p>
+            Sa probabilité est&#xa0;: 0,27.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-achat-grosse-vente-petite">
+        <title>Achat d'une grosse prime contre vente d'une petite</title>
+        <p>
+            Je suppose
+            qu'on ait fait simultanément les deux opérations suivantes&#xa0;:
+        </p>
+
+        <!-- Set off and centred as two lines with dot leaders, the amounts in a column. -->
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell>Acheté à</cell>
+                <cell>12,78/50</cell>
+            </row>
+            <row>
+                <cell>Vendu à</cell>
+                <!-- The slash of "29,87/25" is broken in the print; read as /25 (the /25 premium of the text). -->
+                <cell>29,87/25</cell>
+            </row>
+        </tabular>
+
+        <p>
+            Au-dessous du pied de la grosse prime (<m>-37{,}22</m>), les deux primes
+            sont abandonnées et l'on perd <m>25^{\mathrm{c}}</m>.
+        </p>
+
+        <p>
+            A partir du cours <m>-37{,}22</m> on est acheteur, et au cours de <m>-12{,}22</m>
+            l'opération est nulle. On gagne ensuite jusqu'à ce que le pied de la
+            prime /25, c'est-à-dire le cours <m>+4{,}87</m> soit atteint.
+        </p>
+
+        <p>
+            Alors on est liquidé et l'on gagne l'écart. En baisse on perd donc
+            <m>25^{\mathrm{c}}</m>, c'est le risque maximum; en hausse on gagne l'écart.
+        </p>
+
+        <p>
+            Le risque est limité, le bénéfice l'est également.
+        </p>
+
+        <p>
+            La <xref ref="ch6-figure-9"/> représente géométriquement l'opération.
+        </p>
+
+        <!-- Original: Fig. 9 (label above the drawing, no caption, no lettered points) -->
+        <figure xml:id="ch6-figure-9">
+            <caption/>
+            <image source="ch6-figure-9" width="50%">
+                <description>
+                    <p>
+                        A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
+                        rising at 45 degrees from a dashed horizontal at the bottom left, crossing the axis right
+                        of O, to the top right; a dashed vertical joins the bottom dashed horizontal to the axis.
+                        A dashed horizontal at the top left ends a little right of O, from where a dashed line falls
+                        at 45 degrees to the bottom right. A solid broken line: horizontal at the left below the
+                        axis, rising at 45 degrees from the foot of the dashed vertical, crossing the axis just left
+                        of O, to a level above the axis, then horizontal to the right; a short solid stroke joins
+                        its upper corner to the end of the upper dashed horizontal.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            La probabilité de réussite est donnée par l'intégrale
+            <!-- The upper limit shows a worn mark before the infinity sign, read as + (as on PDF 58); -->
+            <!-- the lower limit, in small type, shows a separator like a full stop, read as the decimal comma. -->
+            <md>
+                \int_{-12{,}22}^{+\infty} p\,dx = 0{,}59.
+            </md>
+        </p>
+
+        <p>
+            En achetant /25 pour vendre /10, la probabilité de réussite serait
+            0,38.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-vente-grosse-achat-petite">
+        <title>Vente d'une grosse prime contre achat d'une petite</title>
+        <p>
+            Cette opération,
+            qui est la contre-partie de la précédente, se discute sans difficulté; en
+            <!-- page 53 (PDF 61) -->
+            baisse on gagne la différence du montant des primes, en hausse on
+            perd leur écart.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-achat-grosse-vente-petite-double">
+        <title>Achat d'une grosse prime contre vente d'une petite en quantité double</title>
+        <p>
+            Je suppose qu'on ait fait l'opération suivante&#xa0;:
+        </p>
+
+        <!-- Set off and centred as two lines with dot leaders, the amounts in a column. -->
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell>Achat à</cell>
+                <cell>12,78/50</cell>
+            </row>
+            <row>
+                <cell>Vente du double</cell>
+                <cell>29,87/25</cell>
+            </row>
+        </tabular>
+
+        <p>
+            En forte baisse, les primes sont abandonnées, elles se compensent;
+            c'est une opération <em>en blanc</em>. Au pied de la grosse prime, c'est-à-dire
+            au cours <m>-37{,}22</m>, on devient acheteur et l'on gagne progressivement
+            jusqu'au pied de la petite (<m>+4{,}87</m>).
+        </p>
+
+        <p>
+            A ce moment, le bénéfice est maximum (42,09 centimes) et l'on
+            devient vendeur. On reperd progressivement le bénéfice et au cours
+            <!-- "45,96": the 4 is faint but legible (600 dpi); kept as printed (see notes). -->
+            de 45,96 ce bénéfice est nul.
+        </p>
+
+        <p>
+            Au delà on perd proportionnellement à la hausse.
+        </p>
+
+        <p>
+            En résumé, l'opération donne un bénéfice limité, un risque nul à la
+            baisse et illimité à la hausse.
+        </p>
+
+        <p>
+            La <xref ref="ch6-figure-10"/> représente géométriquement l'opération.
+        </p>
+
+        <!-- Original: Fig. 10 (label above the drawing, no caption, no lettered points) -->
+        <figure xml:id="ch6-figure-10">
+            <caption/>
+            <image source="ch6-figure-10" width="45%">
+                <description>
+                    <p>
+                        A horizontal axis marked x at the right, with the origin O on it. A dashed horizontal at
+                        the bottom left, then a dashed line rising at 45 degrees, crossing the axis right of O, to
+                        the top right. A dashed horizontal at the top left ending right of O, from where a dashed
+                        line falls steeply to below the axis. A solid broken line: along the axis from the left,
+                        rising at 45 degrees from a point left of O to an apex above and right of O, then falling
+                        at 45 degrees, crossing the axis, to the bottom right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Set off as three lines with dot leaders; the ditto marks » (for "Probabilité") are kept. -->
+        <tabular halign="left">
+            <col/>
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell>Probabilité</cell>
+                <cell>de l'opération en blanc</cell>
+                <cell>0,30</cell>
+            </row>
+            <row>
+                <cell halign="center">»</cell>
+                <cell>de bénéfice</cell>
+                <cell>0,45</cell>
+            </row>
+            <row>
+                <cell halign="center">»</cell>
+                <cell>de perte</cell>
+                <cell>0,25</cell>
+            </row>
+        </tabular>
+    </paragraphs>
+
+    <paragraphs xml:id="ch6-vente-grosse-achat-petite-double">
+        <title>Vente d'une grosse prime contre achat d'une petite en quantité double</title>
+        <p>
+            La discussion et la représentation géométrique de cette opération,
+            inverse de la précédente, ne présentent aucune difficulté. Il est inutile
+            de nous y arrêter.
+        </p>
+    </paragraphs>
+
+    <!-- page 54 (PDF 62) -->
+    <paragraphs xml:id="ch6-classification-pratique">
+        <title>Classification pratique des opérations de bourse</title>
+        <p>
+            Au point de vue
+            pratique, on peut diviser les opérations de bourse en quatre classes&#xa0;:
+        </p>
+
+        <p>
+            Les opérations à la hausse.
+        </p>
+
+        <p>
+            Les opérations à la baisse.
+        </p>
+
+        <p>
+            Les opérations en prévision d'un grand mouvement dans un sens
+            quelconque.
+        </p>
+
+        <p>
+            Les opérations en prévision des petits mouvements.
+        </p>
+
+        <p>
+            Le Tableau suivant résume les principales opérations à la hausse&#xa0;:
+        </p>
+
+        <!-- "Probabilité moyenne." stands over the three columns above a horizontal brace.     -->
+        <!-- The = of "b = 25/30" is broken in the print; "b = 0.26" shows a separator like a     -->
+        <!-- full stop in the small type, read as the decimal comma. "C" in the rows is printed -->
+        <!-- so (for "contre"); dot leaders omitted; the ditto marks » are kept.                 -->
+        <tabular halign="left">
+            <col/>
+            <col halign="center"/>
+            <col halign="center"/>
+            <col halign="center"/>
+            <row>
+                <cell/>
+                <cell colspan="3">Probabilité moyenne.</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>b = \frac{25}{30}</m></cell>
+                <cell><m>b = 0{,}26</m></cell>
+                <cell><m>b = 0</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>(report nul).</cell>
+                <cell>(report moyen).</cell>
+                <cell>(report égal aux coupons).</cell>
+            </row>
+            <row>
+                <cell>Achat /10</cell>
+                <cell>0,20</cell>
+                <cell>0,20</cell>
+                <cell>0,20</cell>
+            </row>
+            <row>
+                <cell>Achat /25</cell>
+                <cell>0,33</cell>
+                <cell>0,33</cell>
+                <cell>0,33</cell>
+            </row>
+            <row>
+                <cell>Achat /25 C vente /10</cell>
+                <cell>0,38</cell>
+                <cell>0,38</cell>
+                <cell>0,38</cell>
+            </row>
+            <row>
+                <cell>Achat /50</cell>
+                <cell>0,43</cell>
+                <cell>0,43</cell>
+                <cell>0,43</cell>
+            </row>
+            <row>
+                <cell>Achat ferme</cell>
+                <cell>0,64</cell>
+                <cell>0,55</cell>
+                <cell>0,50</cell>
+            </row>
+            <row>
+                <cell>Achat /50 C vente /25</cell>
+                <cell>0,59</cell>
+                <cell>0,59</cell>
+                <cell>0,59</cell>
+            </row>
+            <row>
+                <cell>Achat ferme C vente /25</cell>
+                <cell>0,76</cell>
+                <cell>0,68</cell>
+                <cell>0,64</cell>
+            </row>
+            <row>
+                <cell><nbsp/><nbsp/>»<nbsp/><nbsp/><nbsp/><nbsp/>»<nbsp/><nbsp/><nbsp/><nbsp/>/50</cell>
+                <cell>0,86</cell>
+                <cell>0,80</cell>
+                <cell>0,76</cell>
+            </row>
+        </tabular>
+
+        <p>
+            Il suffit d'inverser ce Tableau pour obtenir l'échelle des opérations
+            à la baisse.
+        </p>
+    </paragraphs>
 </chapter>
