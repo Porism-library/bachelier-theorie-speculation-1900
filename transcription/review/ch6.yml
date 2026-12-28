@@ -1,3 +1,13 @@
 entry: ch6
-decisions: []
+decisions:
+  - pdf_page: 61
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'de 45,96'
+    corrected: 'de 46,96'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 57-62 and reported no findings; the faint marks it mentions are already kept at their sensible reading with comments. Nothing to settle, and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

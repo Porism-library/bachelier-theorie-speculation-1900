@@ -268,8 +268,7 @@
         </tabular>
 
         <p>
-            <!-- Printed "croit" without the circumflex (kept as printed); PDF 53 prints "croît". -->
-            La probabilité de l'achat croit avec le temps; pour un an, on a
+            La probabilité de l'achat croît avec le temps; pour un an, on a
             <md>
                 <mrow>n = 365, \qquad nb = 96{,}36, \qquad a = 95{,}5.</mrow>
             </md>

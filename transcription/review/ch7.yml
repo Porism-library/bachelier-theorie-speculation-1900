@@ -7,4 +7,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "the page prints a final comma after ∞ (zoomed), which the transcription had silently changed to a full stop; the comma is restored with an As-printed comment, as on PDF 64"
+  - pdf_page: 65
+    where: 'p. 57'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Sur <m>n</m> lettres'
+    corrected: 'Sur <m>m</m> lettres'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 62'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{4\pi k^2 t}}}{2\pi t\sqrt{t}}'
+    corrected: '{4\pi k^2 t}}}{2\pi kt\sqrt{t}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 73
+    where: 'p. 65'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'probabilité peur'
+    corrected: 'probabilité pour'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 75
+    where: 'p. 67'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pour connaitre'
+    corrected: 'pour connaître'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the zoomed scan: the printed final comma on PDF 62 had been silently changed to a full stop. It is restored as printed, with a comment. No other changes."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

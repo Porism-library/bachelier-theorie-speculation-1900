@@ -36,4 +36,77 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The line starts flush left on the page, so it continues the paragraph that holds the display for a. Joined it to that paragraph."
+  - pdf_page: 28
+    where: 'p. 20, last display'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}}\right)}\, dx'
+    corrected: '\frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}}\right)^2}\, dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 29
+    where: 'p. 21, second display'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\pi p_2^2 z^2 \frac{'
+    corrected: 'e^{-\pi p_2^2 z^2 + \frac{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 39
+    where: 'p. 31, second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'p_{x+m} + p_x + m'
+    corrected: 'p_{x+m} = p_x + m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 42
+    where: 'p. 34, 1°'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'compris entre <m>+\infty</m> et <m>m</m>'
+    corrected: 'compris entre <m>-\infty</m> et <m>m</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 43
+    where: 'p. 35'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\int^{\infty} px\, dx'
+    corrected: '\int_0^{\infty} px\, dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 44
+    where: 'p. 36'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2678\pi^3'
+    corrected: '2688\pi^3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 44
+    where: 'p. 36'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\int_a p\, dx'
+    corrected: '\int_a^{\infty} p\, dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 48
+    where: 'p. 40'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\frac{x}{4\pi a^2}},'
+    corrected: 'e^{-\frac{x^2}{4\pi a^2}},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed two paragraphs that were split after displays against the page (PDF 40, 47). Rejected the two missing-circumflex findings: the scan shows circumflexes. The t₁/t₂ subscript on PDF 27 is left as a question with a reader note; the text keeps t₂."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

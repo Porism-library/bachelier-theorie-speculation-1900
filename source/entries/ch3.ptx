@@ -407,20 +407,18 @@
             <md>
                 <mrow>p_1 p_2 e^{-\pi p_2^2 z^2} \int_{-\infty}^{+\infty} e^{-\pi (p_1^2 + p_2^2) x^2 + 2\pi p_2^2 z x}\, dx</mrow>
             </md>
-            ou
-            <!-- The bracket in the inner exponent carries no square in the print (PDF 28); kept as printed. -->
+            ou<fn xml:id="ch3-corrected-1">The original prints the bracket in the exponent without a square, an apparent typo. It completes the square of the display before it, and the substitution gives <m>e^{-\pi u^2}</m>.</fn>
             <md>
-                <mrow>p_1 p_2 e^{-\pi p_2^2 z^2 + \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi\left(x\sqrt{p_1^2 + p_2^2} - \frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}}\right)}\, dx;</mrow>
+                <mrow>p_1 p_2 e^{-\pi p_2^2 z^2 + \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi\left(x\sqrt{p_1^2 + p_2^2} - \frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}}\right)^2}\, dx;</mrow>
             </md>
             <!-- page 21 (PDF 29) -->
             posons
             <md>
                 <mrow>x\sqrt{p_1^2 + p_2^2} - \frac{p_2^2 z}{\sqrt{p_1^2 + p_2^2}} = u;</mrow>
             </md>
-            nous aurons alors
-            <!-- No sign is printed between the two terms of the exponent (PDF 29); kept as printed. -->
+            nous aurons alors<fn xml:id="ch3-corrected-2">The original prints no sign between the two terms of the exponent, an apparent typo. The display before it has a plus sign.</fn>
             <md>
-                <mrow>\frac{p_1 p_2 e^{-\pi p_2^2 z^2 \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}}}{\sqrt{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi u^2}\, du.</mrow>
+                <mrow>\frac{p_1 p_2 e^{-\pi p_2^2 z^2 + \frac{\pi p_2^4 z^2}{p_1^2 + p_2^2}}}{\sqrt{p_1^2 + p_2^2}} \int_{-\infty}^{+\infty} e^{-\pi u^2}\, du.</mrow>
             </md>
         </p>
 
@@ -719,10 +717,10 @@
 
         <p>
             Si nous posons <m>x = n\,\Delta x</m>, la probabilité aura pour expression
-            <!-- The digit under the radical has the shape of this book's 3 (compare 1 + 3α on PDF 35), -->
-            <!-- not of its 2; the computation from the preceding formulas gives √2. Kept as printed.    -->
+            <!-- The digit under the radical is damaged and can be taken for a 3; it has the height and the flat foot -->
+            <!-- of this book's 2, and the computation from the preceding formulas gives √2.                          -->
             <md>
-                <mrow>p = \frac{\sqrt{3}}{\sqrt{\pi}\sqrt{m}}\, e^{-\frac{n^2}{\pi m}}.</mrow>
+                <mrow>p = \frac{\sqrt{2}}{\sqrt{\pi}\sqrt{m}}\, e^{-\frac{n^2}{\pi m}}.</mrow>
             </md>
         </p>
     </paragraphs>
@@ -1074,11 +1072,10 @@
 
         <p>
             Développons les expressions de <m>p_{x-m}</m> et <m>p_{x+m}</m> en négligeant les termes
-            qui contiennent <m>m^2</m>, nous aurons
-            <!-- The second line is printed with "+" where the first has "=" (PDF 39); kept as printed. -->
+            qui contiennent <m>m^2</m>, nous aurons<fn xml:id="ch3-corrected-3">The original prints a plus sign after <m>p_{x+m}</m>, an apparent misprint. Compare the line before it.</fn>
             <md>
                 <mrow>p_{x-m} = p_x - m\frac{dp_x}{dx},</mrow>
-                <mrow>p_{x+m} + p_x + m\frac{dp_x}{dx}.</mrow>
+                <mrow>p_{x+m} = p_x + m\frac{dp_x}{dx}.</mrow>
             </md>
         </p>
 
@@ -1221,8 +1218,7 @@
 
         <!-- page 34 (PDF 42) -->
         <p>
-            <!-- "+ ∞" as printed here (PDF 42); the list on PDF 41 has "−∞". -->
-            1<degree/> Pour tous les cours compris entre <m>+\infty</m> et <m>m</m>, la prime est
+            1<degree/> Pour tous les cours compris entre <m>-\infty</m> et <m>m</m><fn xml:id="ch3-corrected-4">The original prints <m>+\infty</m>, an apparent misprint. The integral that follows runs from <m>-\infty</m> to <m>m</m>.</fn>, la prime est
             abandonnée, c'est-à-dire que l'acheteur subit une perte <m>h</m>. Son espérance
             mathématique pour un cours compris dans l'intervalle donné est donc
             <m>-ph</m> et pour tout l'intervalle
@@ -1335,10 +1331,9 @@
         </p>
 
         <p>
-            De la formule
-            <!-- The integral is printed without a lower limit (PDF 43); kept as printed. -->
+            De la formule<fn xml:id="ch3-corrected-5">The original prints the integral without its lower limit, an apparent typo.</fn>
             <md>
-                <mrow>a = \int^{\infty} px\, dx = k\sqrt{t},</mrow>
+                <mrow>a = \int_0^{\infty} px\, dx = k\sqrt{t},</mrow>
             </md>
             <!-- page 36 (PDF 44) -->
             nous déduisons le principe suivant, un des plus importants de notre
@@ -1380,9 +1375,9 @@
             <md>
                 <mrow>\frac{1}{2\pi a} \int_0^u e^{-\frac{x^2}{4\pi a^2}}\, dx</mrow>
             </md>
-            ou
+            ou<fn xml:id="ch3-corrected-6">The original prints <m>2678</m>, an apparent misprint. The coefficient is <m>7 \cdot 3! \cdot 4^3</m>.</fn>
             <md>
-                <mrow>\frac{1}{2\pi a}\left(u - \frac{u^3}{12\pi a^2} + \frac{u^5}{160\pi^2 a^4} - \frac{u^7}{2678\pi^3 a^6} + \dots\right).</mrow>
+                <mrow>\frac{1}{2\pi a}\left(u - \frac{u^3}{12\pi a^2} + \frac{u^5}{160\pi^2 a^4} - \frac{u^7}{2688\pi^3 a^6} + \dots\right).</mrow>
             </md>
         </p>
 
@@ -1396,8 +1391,7 @@
         </p>
 
         <p>
-            <!-- The integral is printed without an upper limit (PDF 44). -->
-            L'intégrale <m>\int_a p\, dx</m> représente la probabilité de réussite du preneur
+            L'intégrale <m>\int_a^{\infty} p\, dx</m><fn xml:id="ch3-corrected-7">The original prints the integral without its upper limit, an apparent typo. The next display has it.</fn> représente la probabilité de réussite du preneur
             de prime simple. Or
             <md>
                 <mrow>\int_a^{\infty} p\, dx = \frac{1}{2} - \int_0^{a} p\, dx = 0{,}345.</mrow>
@@ -1629,10 +1623,9 @@
             <md>
                 <mrow>r = (n - 1)\int_r^{\infty} p(x - r)\, dx</mrow>
             </md>
-            ou, en remplaçant <m>p</m> par sa valeur,
-            <!-- The exponent's numerator is printed x, without a square (PDF 48); kept as printed. -->
+            ou, en remplaçant <m>p</m> par sa valeur,<fn xml:id="ch3-corrected-8">The original prints <m>x</m> in the exponent, an apparent misprint. It is the value of <m>p</m> found earlier.</fn>
             <md>
-                <mrow>p = \frac{1}{2\pi a}\, e^{-\frac{x}{4\pi a^2}},</mrow>
+                <mrow>p = \frac{1}{2\pi a}\, e^{-\frac{x^2}{4\pi a^2}},</mrow>
             </md>
             et, en développant en série,
             <md>
