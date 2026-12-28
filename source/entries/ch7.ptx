@@ -205,12 +205,11 @@
     </p>
 
     <p>
-        <!-- Italic, with "et" and the letters H, B in roman, as printed. "Sur n lettres": the page -->
         <!-- prints n (zoomed at 600 dpi), though the number of letters is m.                     -->
-        <em>Sur <m>n</m> lettres il y a <m>\frac{m+n}{2}</m> lettres H et <m>\frac{m-n}{2}</m> lettres B; quelle est la
+        <em>Sur <m>m</m> lettres il y a <m>\frac{m+n}{2}</m> lettres H et <m>\frac{m-n}{2}</m> lettres B; quelle est la
         probabilité pour que, en écrivant ces lettres au hasard et en les lisant
         dans un sens déterminé, le nombre des H soit, durant toute la lecture,
-        toujours supérieur à celui des B?</em>
+        toujours supérieur à celui des B?</em><fn xml:id="ch7-corrected-1">The original prints <m>n</m>, an apparent misprint. The two numbers of letters given add up to <m>m</m>.</fn>
     </p>
 
     <p>
@@ -511,10 +510,9 @@
 
         <p>
             Supposons maintenant que <m>x</m> soit constant et étudions la variation
-            de la fonction en considérant <m>t</m> comme variable, nous aurons en différentiant
+            de la fonction en considérant <m>t</m> comme variable, nous aurons en différentiant<fn xml:id="ch7-corrected-2">The original prints no <m>k</m> in the denominator, an apparent misprint. Differentiation of <m>\mathrm{P}</m> gives it, and the next display has it.</fn>
             <md>
-                <!-- As printed: no k in the denominator here (zoomed), unlike the next display. -->
-                <mrow>\frac{\partial\mathrm{P}}{\partial t} = \frac{x\,e^{-\frac{x^2}{4\pi k^2 t}}}{2\pi t\sqrt{t}}.</mrow>
+                <mrow>\frac{\partial\mathrm{P}}{\partial t} = \frac{x\,e^{-\frac{x^2}{4\pi k^2 t}}}{2\pi kt\sqrt{t}}.</mrow>
             </md>
         </p>
 
@@ -716,10 +714,8 @@
         </p>
 
         <p>
-            <!-- As printed (zoomed at 600 dpi): "peur que" for "pour que", and the first -->
-            <!-- "connaitre" without its circumflex, the second "connaître" with it.       -->
             Nous allons résoudre ce dernier problème d'une façon complète; il
-            ne suffit pas de connaitre la probabilité peur que le cours soit atteint
+            ne suffit pas de connaître la probabilité pour<fn xml:id="ch7-corrected-3">The original prints <q>peur</q>, an apparent typo.</fn> que le cours soit atteint
             avant l'époque <m>t</m>; il faut aussi connaître la loi de probabilité à l'époque <m>t</m>
             dans le cas où le cours n'est pas atteint.
         </p>
@@ -870,8 +866,7 @@
         </p>
 
         <p>
-            <!-- As printed: "connaitre" without its circumflex (zoomed). -->
-            Il est intéressant d'étudier le cas où <m>u = c</m> pour connaitre la probabilité
+            Il est intéressant d'étudier le cas où <m>u = c</m> pour connaître<fn xml:id="ch7-corrected-4">The original prints <q>connaitre</q>, an apparent typo.</fn> la probabilité
             de bénéfice d'un achat ferme lorsque le cours de revente n'a
             pu être atteint.
         </p>

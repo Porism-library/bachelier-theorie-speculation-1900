@@ -15,3 +15,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **0 / o, 1 / ı (old-style numerals)**: The book sets hanging numerals: zero is a small round o at x-height, one a short ı like a small capital I. In formulas and tables they are digits (0,4769; 1,688; b = 0), never the letters o, i or I. Write: `0, 1`. (see PDF 37, 62)
 - **t / ι**: The italic t has a very short cross-bar and can look like ι; there is no ι in the book. Always t (time). Write: `t`. (see PDF 37, 44)
 - **x / χ**: The italic x is a rounded, curly form (two back-to-back c-shapes); there is no χ in the book. Always x. Write: `x`. (see PDF 34, 39)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.
