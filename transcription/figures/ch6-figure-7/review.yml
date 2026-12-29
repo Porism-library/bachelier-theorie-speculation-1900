@@ -1,0 +1,15 @@
+figure: ch6-figure-7
+findings:
+  - kind: style
+    severity: minor
+    where: "the short vertical below K and D, x = 388, y = 151 to 291"
+    scan_shows: "A visibly lighter line than the other dashed lines: thin, short broken strokes (the transcription calls it 'a short dotted vertical'), clearly finer than the heavy dashes of AMB and CDE."
+    redraw_shows: "A dashed line with thickness 2.5 and dash '8 3'. It looks almost as heavy as AMB and CDE (thickness 3), with long dashes and short gaps, so it no longer stands apart as the lighter construction line."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations of axis and ordinate"
+    scan_shows: "The transcription's description calls the vertical below D 'dotted'."
+    redraw_shows: "The annotations call it 'a dashed vertical'. That is close enough not to mislead, but it does not match the transcription's wording."
+    confidence: low
+summary: "Every line, crossing, end and label matches the scan: AMB, CDE, HNKL, the axis, the O tick and all twelve labels. The annotations state the incidences the text uses (M and N on the axis, K above D, MO = 30b, N's abscissa). The only difference is that the vertical below D is drawn about as heavy as the main dashed lines, where the scan has a finer dotted stroke."

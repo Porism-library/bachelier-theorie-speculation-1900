@@ -1,0 +1,21 @@
+figure: ch6-figure-10
+findings:
+  - kind: style
+    severity: minor
+    where: "the solid broken line, falling leg from the apex (292, 359) to its end (578, 73)"
+    scan_shows: "The rising leg (132,198)-(292,359) is heavy, about 3 units wide. The falling leg is much thinner, about 1.5 units, close to the axis's weight, especially below the axis."
+    redraw_shows: "The whole solid polygon is drawn at thickness 3.5, so the falling leg is as heavy as the rising leg and heavier than in the scan."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the axis right of the zero crossing, near x = 486-492 and x = 504-510"
+    scan_shows: "Two short breaks in the axis line, much like the breaks the redraw keeps between x = 357 and 409. They are probably print defects."
+    redraw_shows: "The axis runs unbroken from x = 409 to 616. The breaks between 357 and 409 are reproduced but these are not, which is inconsistent (it is harmless if all of them are defects)."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation of upper-dashed"
+    scan_shows: "The steep dashed line leaves the upper horizontal at x = 292, directly above the solid line's apex. It crosses the solid falling leg near (335, 316) before it crosses the rising dashed line near (369, 251) and the axis near (394, 199)."
+    redraw_shows: "The geometry is correct. The annotation says the line falls 'from a point right of O', but not that this corner is directly above the peak of the solid line. The text uses that incidence: the maximum profit is at the foot of the small premium. The annotation also leaves out the crossing with the solid line and names only the crossings with the rising dashed line and the axis."
+    confidence: medium
+summary: "The redraw is faithful in geometry, topology, dashes, labels and the black square at the crossing. Only small differences remain: the falling solid leg is heavier than in the scan, two small axis breaks are not reproduced, and the upper-dashed annotation could state that its corner lies above the solid line's apex."

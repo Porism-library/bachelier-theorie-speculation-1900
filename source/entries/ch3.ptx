@@ -1177,7 +1177,8 @@
         <!-- Original: Fig. 5 (label above the drawing, no caption). -->
         <figure xml:id="ch3-figure-5">
             <caption/>
-            <image source="ch3-figure-5" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-5.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis labelled x at its right end and a vertical axis labelled y at its top,
@@ -1187,6 +1188,60 @@
                         rises at 45 degrees to the right, crossing the x axis and going on upward.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-5-diagram">
+                    <diagram dimensions="(925,442)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,925,442)">
+                        <definition>O=(314.5,223.8)</definition>
+                        <definition>Q=(574.5,222.8)</definition>
+                        <definition>R=(574.5,106.2)</definition>
+                        <definition>S=(573,106.2)</definition>
+                        <definition>T=(877,383)</definition>
+
+                        <group at="x-axis">
+                          <line endpoints="((23.5,224.4),(153,224.3))" thickness="2.5"/>
+                          <line endpoints="((157,224.3),O)" thickness="2.5" dash="6 3 10 9 106 12 11 1"/>
+                          <line endpoints="(O,(665,222.6))" thickness="2.5"/>
+                          <line endpoints="((665,222.6),(826,222.5))" thickness="2.5" dash="20 8 3 8"/>
+                        </group>
+                        <group at="y-axis">
+                          <line endpoints="((314.5,30),(315,396))" thickness="2.5"/>
+                          <line endpoints="((314.5,19.4),(314.5,25))" thickness="2.5"/>
+                          <line endpoints="((315,403),(315,433))" thickness="2.5" dash="12 6 3 6"/>
+                        </group>
+                        <group at="lower-line">
+                          <line endpoints="((27,107.8),(151.6,107.7))" thickness="2.5"/>
+                          <line endpoints="((165,107.6),(314.5,106.5))" thickness="2.5" dash="19.6 10.4 7 11.5 8.2 5.3 49 5.5 2.1 6.4 24.5 1"/>
+                          <line endpoints="((314.5,106.5),S)" thickness="2.5"/>
+                        </group>
+                        <line at="h-segment" endpoints="(Q,R)" thickness="2" dash="5 8"/>
+                        <line at="diagonal" endpoints="(S,T)" thickness="3"/>
+
+                        <label at="lab-O" anchor="(298,240)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-m" anchor="(366,238)" alignment="c"><m>m</m></label>
+                        <label at="lab-y" anchor="(336,418)" alignment="c"><m>y</m></label>
+                        <label at="lab-x" anchor="(806,205)" alignment="c"><m>x</m></label>
+                        <label at="lab-h" anchor="(553,170)" alignment="c"><m>h</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 5, for the law of premium spreads. Axes x and y crossing at the origin O, the true price of the firm contract; a horizontal line a distance h below the x axis, ending at the price m; and a straight line rising from its end, crossing the x axis at m plus h. Four parts.">
+                          <annotation ref="x-axis" text="The x axis, horizontal, the prices, through O. The letter m is printed on it a short distance right of O, well left of the corner at the price m.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="lab-m"/>
+                          </annotation>
+                          <annotation ref="y-axis" text="The y axis, vertical, through O.">
+                            <annotation ref="lab-y"/>
+                            <annotation ref="lab-O"/>
+                          </annotation>
+                          <annotation ref="lower-line" text="A horizontal line a distance h below the x axis, the constant loss h of the buyer for prices from minus infinity to m. It runs from the left edge, crossing the y axis, and ends in a corner at abscissa m.">
+                            <annotation ref="h-segment" text="A dotted vertical segment marked h, from the x axis down to the corner at abscissa m: the distance h between the two horizontal lines.">
+                              <annotation ref="lab-h"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="diagonal" text="A straight line rising to the right at about 45 degrees from the corner at abscissa m. Below the x axis, from m to m plus h, it is the loss m plus h minus x; it crosses the x axis at m plus h, about h right of the corner as drawn; above the axis, beyond m plus h, it is the gain."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1280,7 +1335,8 @@
         <!-- Original: Fig. 6 (label above the drawing, no caption). -->
         <figure xml:id="ch3-figure-6">
             <caption/>
-            <image source="ch3-figure-6" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-6.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis and a vertical axis crossing near the middle. Just left of the vertical axis,
@@ -1291,6 +1347,47 @@
                         below the horizontal one, then the horizontal axis, and going on upward.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-6-diagram">
+                    <diagram dimensions="(992,442)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,992,442)">
+                        <definition>O=(550.9,246)</definition>
+                        <definition>F=(440.5,73.5)</definition>
+                        <definition>Fa=(439,246)</definition>
+                        <definition>C=(549.3,174.5)</definition>
+                        <polygon at="x-axis" points="((21,243.3),(500,246.1),(973,243.6))" stroke="black" thickness="4"/>
+                        <line at="y-axis" endpoints="((552,15),(550.6,438))" thickness="4"/>
+                        <group at="payoff">
+                          <group at="payoff-flat">
+                            <line endpoints="((17,71),(85.5,71.8))" thickness="4"/>
+                            <line endpoints="((89,71.8),F)" thickness="4"/>
+                          </group>
+                          <line at="payoff-rise" endpoints="(F,(800,404))" thickness="4.4"/>
+                        </group>
+                        <line at="h-segment" endpoints="(F,Fa)" thickness="2.5" dash="7 5"/>
+                        <line at="m-arrow" endpoints="((452,282.8),(538.4,282.8))" thickness="2.5" arrows="2"/>
+                        <label at="lab-m" anchor="(493,301)" alignment="c"><m>m</m></label>
+                        <label at="lab-h" anchor="(417,168)" alignment="c"><m>h</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 6: a premium whose foot falls on the negative side. Two axes, a vertical segment h below the horizontal axis, a double arrow m, and a broken line, flat then rising. Four parts.">
+                          <annotation ref="axes" text="The two axes, crossing near the middle: a horizontal axis of prices x and a vertical axis at x equal to zero.">
+                            <annotation ref="x-axis" text="The horizontal axis, the prices x."/>
+                            <annotation ref="y-axis" text="The vertical axis, at x equal to zero."/>
+                          </annotation>
+                          <annotation ref="m-arrow" text="A double arrow m above the horizontal axis, from the foot of the premium on the left to the vertical axis: m is negative here.">
+                            <annotation ref="lab-m"/>
+                          </annotation>
+                          <annotation ref="h-segment" text="A dotted vertical segment h, from the horizontal axis at the foot of the premium down to the horizontal part of the broken line: the buyer's loss h.">
+                            <annotation ref="lab-h"/>
+                          </annotation>
+                          <annotation ref="payoff" text="The broken line, the buyer's gain or loss at each price x. Its corner is at x equal to m, the foot of the premium, directly below the left end of the arrow m.">
+                            <annotation ref="payoff-flat" text="The horizontal part, at depth h below the horizontal axis, from the left up to the corner at x equal to m: for any price below m the buyer abandons the premium and loses h."/>
+                            <annotation ref="payoff-rise" text="The rising part, from the corner at x equal to m, at 45 degrees: the gain grows as fast as the price. It crosses the vertical axis below the horizontal one, then crosses the horizontal axis to the right of the vertical axis, at the price m plus h. Between m and m plus h the buyer loses m plus h minus x; beyond m plus h the buyer gains x minus m minus h."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

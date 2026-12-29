@@ -1,0 +1,9 @@
+figure: ch2-figure-3
+findings:
+  - kind: missing
+    severity: minor
+    where: "isolated round blob at about (227, 318), above and left of B"
+    scan_shows: "A solid round dot about 4 units across, standing alone in empty space, not on any line and not named in the text. It is most likely an ink speck, like the smaller speck at about (292, 98) to the left of the label A."
+    redraw_shows: "Nothing there. That is right if the blob is a speck, which seems likely, since the text names only O, A, B and the lines."
+    confidence: low
+summary: "The redraw is faithful. The axis, the 45-degree line OB through O and B, the dashed vertical AB from the axis to the line, and the labels O, A, B, x, x all sit where the scan's do, with the same incidences, and the annotations match the text. The one note is a stray round blob in the scan, left out of the redraw; it is almost certainly a printing speck."

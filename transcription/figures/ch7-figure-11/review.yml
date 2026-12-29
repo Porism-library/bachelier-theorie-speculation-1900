@@ -1,0 +1,15 @@
+figure: ch7-figure-11
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation for G prime, near x = 200 to 235, below the axis"
+    scan_shows: "G′ is printed under the lower dashed curve at about x = 235, well to the right of where that curve begins (about x = 55). The point G′ itself is a point on that curve, and the redraw defines it there, at (200,157)."
+    redraw_shows: "The annotation says G′ is 'near where the lower dashed curve begins'. It does not say G′ lies on the curve G′E′C′, and G′ is not a child of curve-GpEpCp even though E′ and C′ are. The text names the curve G′E′C′ by its three points, so a listener would expect to find G′ under it."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation ref c-mark, on the axis between O and D"
+    scan_shows: "c is printed above the axis between O and H′, with no tick of its own."
+    redraw_shows: "The annotation refers to 'c-mark', and diagram.xml defines nothing with that name (no definition, point or line). The text is read out correctly in `./fig annotations`, but the reference may highlight nothing except lab-c. I could not confirm that from here."
+    confidence: low
+summary: "The redraw matches the scan closely: every curve, tangent, vertical, tick, dot and label is present and in place. The dashing is right, M sits just below A and K on OB, C and C′ are dotted, and D C and D C′ are vertical above and below D. The only findings are two small points in the annotations."

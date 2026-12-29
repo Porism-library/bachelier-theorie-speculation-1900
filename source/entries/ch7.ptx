@@ -761,7 +761,8 @@
         <!-- Original: Fig. 11 (label above the drawing, no caption) -->
         <figure xml:id="ch7-figure-11">
             <caption/>
-            <image source="ch7-figure-11" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-11.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis labelled x at its right end, with the points G′, O, c, H′, D, H marked on it from left to right.
@@ -774,6 +775,104 @@
                         the reflection of the branch GEC.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-11-diagram">
+                    <diagram dimensions="(1100,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1100,450)">
+                        <definition>O=(530,160.3)</definition>
+                        <definition>B=(531.8,406)</definition>
+                        <definition>K=(531,374.5)</definition>
+                        <definition>D=(700.5,159)</definition>
+                        <definition>C=(702.8,295)</definition>
+                        <definition>Cp=(700,30)</definition>
+                        <definition>A=(300,241)</definition>
+                        <definition>M=(300,232.2)</definition>
+                        <definition>E=(780,223.5)</definition>
+                        <definition>G=(940,168.5)</definition>
+                        <definition>Gp=(200,157)</definition>
+                        <definition>Ep=(580,114.8)</definition>
+                        <definition>Hp=(636.5,158.6)</definition>
+                        <definition>H=(764.5,157.4)</definition>
+
+                        <line at="axis" endpoints="((25,162.3),(1072,156.4))" thickness="3.5"/>
+                        <line at="tick-Hp" endpoints="((636.5,151),(636.5,166))" thickness="3.5"/>
+                        <line at="tick-H" endpoints="((764.5,150),(764.5,164.5))" thickness="3.5"/>
+
+                        <spline at="curve-ABCEG" stroke="black" thickness="4.5" dash="14 5"
+                          points="((57,169.5),(100,170.5),(150,177),(200,189.8),(260,214.8),A,(320,256.5),(360,295),(400,339.2),(440,373.8),(480,396.8),B,(570,400.2),(610,382.8),(650,350),(690,307.8),C,(740,253.2),E,(820,201.2),(860,186.5),(900,176),G,(1003,163))"/>
+                        <line at="tangent-B" endpoints="((432,406),(632,406))" thickness="3.5"/>
+                        <line at="OB" endpoints="(O,(532,407.5))" thickness="4"/>
+
+                        <spline at="curve-DKM" stroke="black" thickness="4.5"
+                          points="((60,167.5),(100,168.5),(160,175.8),(200,185),(250,203.5),M,(340,262.5),(370,291.2),(400,321.5),(430,347.2),(460,364.8),(508,376.2),(550,366.5),(570,356),(600,333.2),(630,303),(660,262.2),(680,225.2),(690,197.8),D)"/>
+                        <line at="tangent-K" endpoints="((463,376),(561,376))" thickness="3.5"/>
+                        <line at="DC" endpoints="(D,C)" thickness="4"/>
+                        <point at="pt-C" p="C" size="3" fill="black"/>
+
+                        <spline at="curve-GpEpCp" stroke="black" thickness="4.5" dash="14 5"
+                          points="((55,159.5),(100,158.5),(150,157.5),Gp,(250,156),(300,154.8),(360,152),(410,148.5),(450,145.5),(500,138.5),(540,129.8),Ep,(620,96.2),(660,68.8),(690,40.2),Cp)"/>
+                        <line at="DCp" endpoints="(D,Cp)" thickness="3.5" dash="10 4"/>
+                        <point at="pt-Cp" p="Cp" size="3" fill="black"/>
+
+                        <label at="lab-A" anchor="(287,255)" alignment="c" scale="1.7"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(534.5,423)" alignment="c" scale="1.7"><m>\mathrm{B}</m></label>
+                        <label at="lab-C" anchor="(714,311)" alignment="c" scale="1.7"><m>\mathrm{C}</m></label>
+                        <label at="lab-E" anchor="(802,232)" alignment="c" scale="1.7"><m>\mathrm{E}</m></label>
+                        <label at="lab-G" anchor="(957,188)" alignment="c" scale="1.7"><m>\mathrm{G}</m></label>
+                        <label at="lab-K" anchor="(510,359)" alignment="c" scale="1.7"><m>\mathrm{K}</m></label>
+                        <label at="lab-M" anchor="(290.5,206)" alignment="c" scale="1.7"><m>\mathrm{M}</m></label>
+                        <label at="lab-O" anchor="(517.5,177)" alignment="c" scale="1.7"><m>\mathrm{O}</m></label>
+                        <label at="lab-c" anchor="(591,170)" alignment="c" scale="1.7"><m>c</m></label>
+                        <label at="lab-Hp" anchor="(642,140)" alignment="c" scale="1.7"><m>\mathrm{H}'</m></label>
+                        <label at="lab-D" anchor="(716,140)" alignment="c" scale="1.7"><m>\mathrm{D}</m></label>
+                        <label at="lab-H" anchor="(765,138)" alignment="c" scale="1.7"><m>\mathrm{H}</m></label>
+                        <label at="lab-x" anchor="(1045,139)" alignment="c" scale="1.7"><m>x</m></label>
+                        <label at="lab-Gp" anchor="(235,140)" alignment="c" scale="1.7"><m>\mathrm{G}'</m></label>
+                        <label at="lab-Ep" anchor="(599,87)" alignment="c" scale="1.7"><m>\mathrm{E}'</m></label>
+                        <label at="lab-Cp" anchor="(722,29)" alignment="c" scale="1.7"><m>\mathrm{C}'</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Probability curves at the epoch t, drawn over a horizontal axis x. A dashed bell curve A B C E G, the solid curve D K M obtained when the price c may be reached, and below the axis the dashed curve G prime E prime C prime, symmetric to G E C. Four parts.">
+                          <annotation ref="axis" text="The horizontal axis x, carrying G prime, O, c, H prime, D and H from left to right.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="Gp" text="G prime, printed below the axis at the left, near where the lower dashed curve begins."><annotation ref="lab-Gp"/></annotation>
+                            <annotation ref="O" text="O, the origin, foot of the vertical through B."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="c-mark" text="c, printed above the axis between O and D: the price c is at D."><annotation ref="lab-c"/></annotation>
+                            <annotation ref="tick-Hp" text="H prime, a tick on the axis, symmetric to H with respect to D."><annotation ref="lab-Hp"/></annotation>
+                            <annotation ref="D" text="D, on the axis at the price c, where the solid curve D K M meets the axis."><annotation ref="lab-D"/></annotation>
+                            <annotation ref="tick-H" text="H, a tick on the axis to the right of D."><annotation ref="lab-H"/></annotation>
+                          </annotation>
+                          <annotation ref="curve-ABCEG" text="The dashed curve A B C E G, the curve of probabilities at the epoch t if the operation lasts until then. It rises from the far left through A to its top B, above O, and falls through C, E and G towards the axis.">
+                            <annotation ref="A" text="A, on the rising branch."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="B" text="B, the top of the curve, with a short horizontal tangent, joined to O by a vertical.">
+                              <annotation ref="lab-B"/>
+                              <annotation ref="tangent-B" text="The horizontal tangent at B."/>
+                              <annotation ref="OB" text="The vertical O B, through K."/>
+                            </annotation>
+                            <annotation ref="C" text="C, on the falling branch, directly above D. The area D C E G lies under the curve to the right of D C."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="E" text="E, on the falling branch beyond C."><annotation ref="lab-E"/></annotation>
+                            <annotation ref="G" text="G, near the right end, close to the axis."><annotation ref="lab-G"/></annotation>
+                          </annotation>
+                          <annotation ref="DKM-group" text="The solid curve D K M, the probability curve sought, with the solid vertical D C.">
+                            <annotation ref="curve-DKM" text="The curve D K M. It starts with the dashed curve at the far left, rises through M, just below A, to its top K on the vertical O B, and falls steeply to the axis at D.">
+                              <annotation ref="M" text="M, on the rising branch, just below A."><annotation ref="lab-M"/></annotation>
+                              <annotation ref="K" text="K, the top of the curve, on the vertical O B below B."><annotation ref="lab-K"/></annotation>
+                              <annotation ref="tangent-K" text="The horizontal tangent at K."/>
+                              <annotation ref="D" text="D, where the curve ends on the axis."/>
+                            </annotation>
+                            <annotation ref="DC" text="The solid vertical D C, from D on the axis up to C on the dashed curve."><annotation ref="pt-C"/></annotation>
+                          </annotation>
+                          <annotation ref="reflect-group" text="Below the axis, the dashed curve G prime E prime C prime, symmetric to G E C, with the dashed vertical D C prime.">
+                            <annotation ref="curve-GpEpCp" text="The dashed curve G prime E prime C prime, starting at the left just under the axis and falling ever more steeply to C prime, directly below D.">
+                              <annotation ref="Ep" text="E prime, on the curve, symmetric to E."><annotation ref="lab-Ep"/></annotation>
+                              <annotation ref="Cp" text="C prime, the end of the curve, directly below D, symmetric to C."><annotation ref="lab-Cp"/></annotation>
+                            </annotation>
+                            <annotation ref="DCp" text="The dashed vertical from D down to C prime."><annotation ref="pt-Cp"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

@@ -1,0 +1,15 @@
+figure: ch6-figure-8
+findings:
+  - kind: missing
+    severity: minor
+    where: "lower left, below the axis, near (38, 88)"
+    scan_shows: "A small solid round blob of ink, about 7 units across, standing alone between the left edge and the rising leg of the inverted V. Nothing in the text refers to it and it touches no line, so it is most likely a stray speck of print, not a point or a label."
+    redraw_shows: "Nothing there."
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "label x at the right end of the axis, near (785, 115)"
+    scan_shows: "The italic x is followed by a small raised dot ('x·'), which is probably a printing mark or punctuation and not part of the label."
+    redraw_shows: "x alone, without the dot."
+    confidence: low
+summary: "The redraw is faithful. The axis, with its dashed right end, the O mark and both labels, the solid inverted V, the dashed 45-degree line, and the dashed horizontal, vertical (finer above the corner) and steep falling line are all in place, and every crossing matches the scan within a line's width. The annotations are correct against the text. The only differences are a stray ink blob at the lower left and a dot after x, both probably printing marks."

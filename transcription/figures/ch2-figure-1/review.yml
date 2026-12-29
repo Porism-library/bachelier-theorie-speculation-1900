@@ -1,0 +1,9 @@
+figure: ch2-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "label O, in the annotation tree"
+    scan_shows: "O is the meeting point of both axes and the start of the line OBE."
+    redraw_shows: "lab-O is grouped only under the t-axis stop. The incidences are stated in words ('Les deux axes, se coupant en O', 'vertical par O'), so O can still be found, but a listener on the y-axis or OBE stop does not reach the O label there. This is a grouping choice."
+    confidence: medium
+summary: "Every line, dashed extension, point and label of the scan is in the redraw, placed and meeting as printed (O, B, E, D, G, F, C, A all match within a line's width; dashed OBE extensions, FB and GE stay dashed). The only finding is a minor grouping point in the annotations."
