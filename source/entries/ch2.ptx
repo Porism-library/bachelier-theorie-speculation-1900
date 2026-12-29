@@ -139,7 +139,8 @@
         <!-- Original: Fig. 1 (label above the drawing, no caption) -->
         <figure xml:id="ch2-figure-1">
             <caption/>
-            <image source="ch2-figure-1" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Axes y (vertical) and t (horizontal) meeting at O. A point A on the t axis, with a vertical segment from A up to D.
@@ -148,6 +149,66 @@
                         a solid horizontal segment from D to E, and a dashed line from G (on AD, below D) to E.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-1-diagram">
+                    <diagram dimensions="(1038,438)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1038,438)">
+                        <definition>O=(185.5,79.5)</definition>
+                        <definition>A=(526.8,80.8)</definition>
+                        <definition>B=(526.8,206.2)</definition>
+                        <definition>C=(185.5,206.2)</definition>
+                        <definition>F=(185.5,156.4)</definition>
+                        <definition>D=(526.8,333)</definition>
+                        <definition>E=(868,333)</definition>
+                        <definition>G=(526.8,284)</definition>
+
+                        <line at="t-axis" endpoints="((84,79.4),(977,83.4))" thickness="4"/>
+                        <line at="y-axis" endpoints="((185.5,18.4),(185.5,435.5))" thickness="4"/>
+                        <label at="lab-t" anchor="(952.5,65.6)" alignment="c"><m>t</m></label>
+                        <label at="lab-y" anchor="(165,414)" alignment="c"><m>y</m></label>
+                        <label at="lab-O" anchor="(202.6,62.7)" alignment="c"><m>\mathrm{O}</m></label>
+
+                        <line at="AD" endpoints="(A,D)" thickness="4"/>
+                        <label at="lab-A" anchor="(531,62.7)" alignment="c"><m>\mathrm{A}</m></label>
+
+                        <group at="OBE">
+                          <line endpoints="(O,E)" thickness="4"/>
+                          <line endpoints="((24.4,19.7),O)" thickness="4" dash="9 5"/>
+                          <line endpoints="(E,(1004.6,384.2))" thickness="4" dash="9 5"/>
+                        </group>
+                        <label at="lab-B" anchor="(544,194.5)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-E" anchor="(881,321)" alignment="c"><m>\mathrm{E}</m></label>
+
+                        <line at="CB" endpoints="(C,B)" thickness="4"/>
+                        <label at="lab-C" anchor="(168.8,212)" alignment="c"><m>\mathrm{C}</m></label>
+                        <line at="DE" endpoints="(D,E)" thickness="4"/>
+                        <label at="lab-D" anchor="(511,336)" alignment="c"><m>\mathrm{D}</m></label>
+
+                        <line at="FB" endpoints="(F,B)" thickness="3.5" dash="9 5"/>
+                        <label at="lab-F" anchor="(167.5,160)" alignment="c"><m>\mathrm{F}</m></label>
+                        <line at="GE" endpoints="(G,E)" thickness="3.5" dash="9 5"/>
+                        <label at="lab-G" anchor="(511,284)" alignment="c"><m>\mathrm{G}</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Les cours en fonction du temps. Axes y et t, se coupant en O ; O A est un mois. La droite O B E, marche du comptant ; les horizontales C B et D E, cours du terme ; deux droites pointillées F B et G E. Cinq parties.">
+                          <annotation ref="axes" text="Les deux axes, se coupant en O.">
+                            <annotation ref="t-axis" text="L'axe t, horizontal, des temps. Il porte O, puis A."><annotation ref="lab-t"/><annotation ref="lab-O"/></annotation>
+                            <annotation ref="y-axis" text="L'axe y, vertical par O, des cours. Il porte C au-dessus de O, et F entre O et C sur le dessin."><annotation ref="lab-y"/></annotation>
+                          </annotation>
+                          <annotation ref="AD" text="L'ordonnée de A, du point A de l'axe t jusqu'à D. O A représente un mois entre deux liquidations, en O et en A. Elle porte B, puis G, puis D, en montant."><annotation ref="lab-A"/></annotation>
+                          <annotation ref="OBE" text="La droite O B E, montante : la marche logique de la rente au comptant, A B valant 25 centimes. Elle passe par B sur l'ordonnée de A et finit en trait plein en E, au niveau de D ; elle est prolongée en pointillé au-delà de E et en dessous de O."><annotation ref="lab-B"/><annotation ref="lab-E"/></annotation>
+                          <annotation ref="steps" text="Le cours du terme : il saute de O en C, suit l'horizontale C B pendant le mois, puis saute de B en D.">
+                            <annotation ref="CB" text="L'horizontale C B, de C sur l'axe y jusqu'à B."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="DE" text="L'horizontale D E, de D, en haut de l'ordonnée de A, jusqu'à E sur la droite O B E."><annotation ref="lab-D"/></annotation>
+                          </annotation>
+                          <annotation ref="dashed" text="Deux droites pointillées, moins inclinées que O B E.">
+                            <annotation ref="FB" text="La droite pointillée de F, sur l'axe y sous C, jusqu'à B."><annotation ref="lab-F"/></annotation>
+                            <annotation ref="GE" text="La droite pointillée de G, sur l'ordonnée de A sous D, jusqu'à E."><annotation ref="lab-G"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -199,7 +260,8 @@
         <!-- Original: Fig. 2 (label above the drawing, no caption) -->
         <figure xml:id="ch2-figure-2">
             <caption/>
-            <image source="ch2-figure-2" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Axes y (vertical) and t (horizontal) meeting at N. A point A on the t axis, with a vertical segment from A up to B.
@@ -207,6 +269,49 @@
                         A point F on the y axis, joined to B by a straight segment rising gently from F to B.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-2-diagram">
+                    <diagram dimensions="(679,329)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,679,329)">
+                        <definition>N=(133.5,72.8)</definition>
+                        <definition>A=(501.2,72.8)</definition>
+                        <definition>B=(501.2,257.8)</definition>
+                        <definition>F=(133.5,210.5)</definition>
+
+                        <line at="t-axis" endpoints="((4.5,72.8),(653,72.8))" thickness="3.5"/>
+                        <line at="y-axis" endpoints="((133.5,8.7),(133.5,326.5))" thickness="3"/>
+                        <line at="AB" endpoints="((501.2,35.6),B)" thickness="3"/>
+                        <line at="NB" endpoints="((18,14.6),(610,312))" thickness="3"/>
+                        <line at="FB" endpoints="(F,B)" thickness="3"/>
+
+                        <label at="lab-y" anchor="(112.5,302)" alignment="c"><m>y</m></label>
+                        <label at="lab-t" anchor="(637,52.5)" alignment="c"><m>t</m></label>
+                        <label at="lab-N" anchor="(150,55.6)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-A" anchor="(515.6,56)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(499.4,277.7)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-F" anchor="(119,214)" alignment="c"><m>\mathrm{F}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes y and t meeting at N, the epoch considered. A on the t axis is the settlement; B lies above A. A straight line rises through N and B, and a gentler segment joins F on the y axis to B. Five parts.">
+                          <annotation ref="axes" text="The axes, meeting at N.">
+                            <annotation ref="t-axis" text="The horizontal axis t. It carries N and then A to the right."><annotation ref="lab-t"/></annotation>
+                            <annotation ref="y-axis" text="The vertical axis y, through N. It carries F above N."><annotation ref="lab-y"/></annotation>
+                          </annotation>
+                          <annotation ref="NA" text="N and A on the t axis; N A is the time until the settlement.">
+                            <annotation ref="N" text="N, the epoch considered, where the axes meet and the slanting line crosses them."><annotation ref="lab-N"/></annotation>
+                            <annotation ref="A" text="A, the settlement, on the t axis to the right of N."><annotation ref="lab-A"/></annotation>
+                          </annotation>
+                          <annotation ref="AB" text="The vertical segment A B, from A up to B: the rise of the cash price during the time N A. As drawn it runs a little below the t axis.">
+                            <annotation ref="B" text="B, top of A B, where the slanting line through N and the segment F B meet."><annotation ref="lab-B"/></annotation>
+                          </annotation>
+                          <annotation ref="NB" text="The straight line through N and B, drawn from below and left of N and continued beyond B."/>
+                          <annotation ref="FB" text="The segment F B, rising gently from F to B. N F is the gap between cash and forward price; all prices on F B are equivalent.">
+                            <annotation ref="F" text="F, on the y axis above N."><annotation ref="lab-F"/></annotation>
+                            <annotation ref="B" text="B, the end of F B."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -287,7 +392,8 @@
              preceding paragraph, between "donne pour" and "bénéfice x". -->
         <figure xml:id="ch2-figure-3">
             <caption/>
-            <image source="ch2-figure-3" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-3.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis labelled x at its right end, with the origin O and a point A to its right;
@@ -295,6 +401,36 @@
                         from A up to the point B on that line.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-3-diagram">
+                    <diagram dimensions="(542,342)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,542,342)">
+                        <definition>O=(186.5,130)</definition>
+                        <definition>A=(317,131.8)</definition>
+                        <definition>B=(317,258.3)</definition>
+                        <line at="axis" endpoints="((16,127.8),(522.5,133.4))" thickness="2.5"/>
+                        <label at="lab-axis-x" anchor="(510,114)" alignment="c"><m>x</m></label>
+                        <label at="lab-O" anchor="(180.5,147)" alignment="c"><m>\mathrm{O}</m></label>
+                        <line at="OB" endpoints="((71,16),(401,341))" thickness="2.8"/>
+                        <line at="AB" endpoints="(A,B)" thickness="2.2" dash="7 6"/>
+                        <label at="lab-A" anchor="(318.5,114)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(303.5,272)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-OA-x" anchor="(246,114)" alignment="c"><m>x</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Geometric representation of a firm purchase: the line of prices x with origin O, the point A at price x, and the line O B rising at 45 degrees, with the ordinate A B. Three parts.">
+                          <annotation ref="axis" text="The axis of x, the line of prices, horizontal, with O on it and A to the right of O.">
+                            <annotation ref="lab-axis-x"/>
+                            <annotation ref="O" text="O, the origin, the price of the purchase, where the line O B crosses the axis."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="A" text="A, on the axis to the right of O; the distance O A, marked x, is the price x."><annotation ref="lab-A"/><annotation ref="lab-OA-x"/></annotation>
+                          </annotation>
+                          <annotation ref="AB" text="The dashed ordinate A B, vertical from A up to B; A B equals O A, the profit x.">
+                            <annotation ref="B" text="B, on the line O B, directly above A."><annotation ref="lab-B"/></annotation>
+                          </annotation>
+                          <annotation ref="OB" text="The line O B, representing the firm purchase, inclined at 45 degrees to the line of prices; it passes through O and B and continues below the axis to the left of O."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -594,7 +730,8 @@
         <!-- Original: Fig. 4 (label above the drawing, no caption) -->
         <figure xml:id="ch2-figure-4">
             <caption/>
-            <image source="ch2-figure-4" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-4.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis labelled x at its right end, with the origin O, a point A to its right and a point B
@@ -602,6 +739,49 @@
                         below O, to C, and a straight line from C rising through B to F: the broken line DCF.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-4-diagram">
+                    <diagram dimensions="(762,317)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,762,317)">
+                        <definition>O=(187.8,137.4)</definition>
+                        <definition>A=(424.3,136.9)</definition>
+                        <definition>C=(424.3,40.3)</definition>
+                        <definition>B=(534.2,136.5)</definition>
+                        <definition>F=(723.5,302.5)</definition>
+                        <definition>D=(14.5,40.8)</definition>
+
+                        <line at="axis" endpoints="((15,138),(751.5,135.8))" thickness="3"/>
+                        <line at="O" endpoints="((187.8,130),(187.8,146))" thickness="2.5"/>
+                        <line at="AC" endpoints="(A,C)" thickness="2.5" dash="6 6.6"/>
+                        <line at="DC" endpoints="(D,C)" thickness="3"/>
+                        <line at="CF" endpoints="(C,F)" thickness="3"/>
+
+                        <label at="lab-O" anchor="(187.8,155)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-A" anchor="(424,157)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-h" anchor="(408,99)" alignment="c"><m>h</m></label>
+                        <label at="lab-B" anchor="(545,116)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-x" anchor="(733,115)" alignment="c"><m>x</m></label>
+                        <label at="lab-F" anchor="(683,284)" alignment="c"><m>\mathrm{F}</m></label>
+                        <label at="lab-C" anchor="(424,20)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-D" anchor="(31,22)" alignment="c"><m>\mathrm{D}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Geometric representation of a purchase with a premium of h. A horizontal axis x with origin O and points A and B, and below it the broken line D C F. Three parts.">
+                          <annotation ref="axis" text="The horizontal axis of prices, labelled x at its right end. On it, from left to right: O, A and B.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="O" text="O, the origin, marked by a short tick on the axis: the firm price when the premium was dealt."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="A" text="A, to the right of O: the foot of the premium, the price E one minus h."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="B" text="B, further right, where the line C F crosses the axis."><annotation ref="lab-B"/></annotation>
+                          </annotation>
+                          <annotation ref="AC" text="A dashed vertical of length h, from A down to C."><annotation ref="lab-h"/></annotation>
+                          <annotation ref="broken-line" text="The broken line D C F, which represents the operation.">
+                            <annotation ref="DC" text="The horizontal segment from D, at the left below the axis, to C: below the price E one minus h the loss is constant."><annotation ref="lab-D"/></annotation>
+                            <annotation ref="C" text="C, directly below A, the corner of the broken line."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="CF" text="The straight line C B F, rising from C through B on the axis to F at the upper right: above the foot of the premium the operation is like a firm one dealt at E one."><annotation ref="lab-F"/><annotation ref="B" text="B, where C F crosses the axis."/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

@@ -1,0 +1,265 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 11
+settled: 11
+figures:
+  ch2-figure-1:
+    entry: ch2
+    original: Fig. 1 (label above the drawing, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.61
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.974
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, dashed extension, point and label of the scan is in the redraw, placed and meeting as printed (O, B, E, D, G, F, C, A all match within a line's width; dashed OBE extensions, FB and GE stay dashed). The only finding is a minor grouping point in the annotations.
+  ch2-figure-2:
+    entry: ch2
+    original: Fig. 2 (label above the drawing, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.5
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.966
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan. It has the same five lines (the t and y axes, A B carried a little below the axis, the line through N and B carried on past B, and F B), the same endpoints, the same meetings at N and B, and the same labels y, t, N, A, B, F on the same sides. The annotations are accurate and state the incidences the text relies on (N A, A B, N F, F B).
+  ch2-figure-3:
+    entry: ch2
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.37
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.935
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axis, the 45-degree line OB through O and B, the dashed vertical AB from the axis to the line, and the labels O, A, B, x, x all sit where the scan's do, with the same incidences, and the annotations match the text. The one note is a stray round blob in the scan, left out of the redraw; it is almost certainly a printing speck.
+  ch2-figure-4:
+    entry: ch2
+    original: Fig. 4 (label above the drawing, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.51
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.911
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan everywhere I checked. The axis, the tick at O (x ≈ 188, y 130–146), the dashed vertical AC with about seven dashes, the horizontal DC, and the line CF crossing the axis at B (≈ 535, 137) and ending at F (≈ 724, 302.5) all lie within a line's width of the scan. All eight labels (O, A, B, C, D, F upright; h, x italic) are present and sit on the same sides, and the annotations match the text's lines CBF and DCF, the point A at E₁ − h and the crossing at B.
+  ch3-figure-5:
+    entry: ch3
+    original: Fig. 5 (label above the drawing, no caption).
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.25
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: lower-line, h-segment and diagonal annotations; the corner at (574, 106) and the diagonal's crossing of the x axis near x = 700
+          what: 'scan shows: The text works the figure in three price ranges: from -infinity to m the buyer loses h (the lower line, a distance h below the axis); from m to m + h the loss is m + h - x (the diagonal below the axis); from m + h to +infinity there is a gain (the diagonal above the axis). So the corner where the lower line ends and the diagonal starts, the foot of the h segment, is at price m, and the'
+    match:
+      scan_ink_matched: 0.943
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axes, the lower line ending in the corner at abscissa m, the dotted h segment, and the 45-degree line crossing the x axis near x = 700 all match the scan in place, ending and incidence, and the annotations agree with the text (m, m + h, h). The only differences are a stray speck and tick marks beside the labels, which are almost certainly not part of the figure.
+  ch3-figure-6:
+    entry: ch3
+    original: Fig. 6 (label above the drawing, no caption).
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.84
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: the payoff annotation, where the rising line crosses the horizontal axis, near x = 625, y = 245
+          what: "scan shows: The rising line crosses the horizontal axis to the right of the vertical axis. In the text this is the price m + h: the buyer loses m + h - x between m and m + h and gains x - m - h beyond it. The corner of the broken line sits at x = m, the foot. redraw shows: The annotation says only that the line crosses 'the horizontal axis', and never says that this crossing is the price m + h. It"
+    match:
+      scan_ink_matched: 0.98
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. The axes, the broken line (with the print's small break near x = 87), the dashed segment h, the double arrow m and both labels are in place within a line's width. The rise crosses the vertical axis at y ≈ 175 and the horizontal axis at x ≈ 627, as in the scan. The annotations agree with the text, including the crossing at m + h. The only note is a low-confidence wording nit about the arrow's ends.
+  ch6-figure-7:
+    entry: ch6
+    original: Fig. 7 (label above the drawing, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.56
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.931
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "Every line, crossing, end and label matches the scan: AMB, CDE, HNKL, the axis, the O tick and all twelve labels. The annotations state the incidences the text uses (M and N on the axis, K above D, MO = 30b, N's abscissa). The only difference is that the vertical below D is drawn about as heavy as the main dashed lines, where the scan has a finer dotted stroke."
+  ch6-figure-8:
+    entry: ch6
+    original: Fig. 8 (label above the drawing, no caption, no lettered points)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.07
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotations of diag, option and vee
+          what: "scan shows: The text names the parts this figure draws: the outright purchase at the true price -30b ('achat ferme au cours vrai -30b'), the sale of twice the amount with an option at 29,87/25 ('vente du double à prime'), and the resulting operation, which gains between the prices -(50 + 30b) and 59,74 + 30b. Geometrically, the dashed 45-degree line is the outright purchase and crosses the axis at"
+    match:
+      scan_ink_matched: 0.977
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: The redraw is faithful. The axis, with its dashed right end, the O mark and both labels, the solid inverted V, the dashed 45-degree line, and the dashed horizontal, vertical (finer above the corner) and steep falling line are all in place, and every crossing matches the scan within a line's width. The annotations are correct against the text. The only differences are a stray ink blob at the lower left and a dot after x, both probably printing marks.
+  ch6-figure-9:
+    entry: ch6
+    original: Fig. 9 (label above the drawing, no caption, no lettered points)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.99
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of 'result' (the solid broken line), its lower corner at about (237, 108)
+          what: "scan shows: The dashed vertical at x = 237 runs from the bottom dashed corner (y about 14) up to the axis (y about 204). The solid line's lower corner lies partway up it, at y about 108. It is not at the foot. Economically this is the price -37,22, where the solid line turns. redraw shows: The drawing is correct: A = (237,107.8) lies on the dashed vertical D–E. But the annotation says the solid li"
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation ref 'result-group'
+          what: "scan shows: The solid broken line and the short solid stroke belong together, as the combined operation. redraw shows: diagram.xml has no element with at=\"result-group\". The 'result' polygon and the 'stroke-BC' line are separate children of <coordinates>, not wrapped in a <group at=\"result-group\">. './fig annotations' lists the stop, but in PreFigure an annotation ref with no matching element may "
+    match:
+      scan_ink_matched: 0.981
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan within a line's width everywhere I checked: the axis with its O tick, the five dashed segments, the solid broken line and the short stroke B–C. The crossings, the corner on the dashed vertical and the O and x labels also match. The annotations correctly state the incidences the text relies on (-37,22 corner, null point at -12,22 left of O, foot of the /25 at +4,87). The specks of ink at about (75,250) and (88,48) in the scan are print noise and are rightly left out."
+  ch6-figure-10:
+    entry: ch6
+    original: Fig. 10 (label above the drawing, no caption, no lettered points)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.27
+    review:
+      findings: 3
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: the small black square on the falling solid line, at about (384, 267)
+          what: 'scan shows: A clearly visible filled black square about 5-6 units across, sitting on the falling solid line where the rising dashed line crosses it. redraw shows: The point M is declared (size=2, square), but at that size it does not show in redraw.png. The crossing looks like a plain line crossing with no mark. The annotation still says a small black square is there.'
+        - job: 1
+          round: 1
+          kind: missing
+          where: the steep falling dashed line, in its break between G1 (360.5, 266) and G2 (391.5, 204)
+          what: "scan shows: One more dash of the falling line in the middle of that stretch, a small caret-shaped mark at about x 363-373, y 242-250. It lies on the falling line and also on the rising dashed line, where the two dashed lines cross. Without it, the scan's gaps there are about 15-30 units. redraw shows: One unbroken gap of about 70 units from (360.5, 266) to (391.5, 204). The falling dashed line sto"
+    match:
+      scan_ink_matched: 0.972
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: "The redraw is faithful in geometry, topology, dashes, labels and the black square at the crossing. Only small differences remain: the falling solid leg is heavier than in the scan, two small axis breaks are not reproduced, and the upper-dashed annotation could state that its corner lies above the solid line's apex."
+  ch7-figure-11:
+    entry: ch7
+    original: Fig. 11 (label above the drawing, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.07
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.994
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: every curve, tangent, vertical, tick, dot and label is present and in place. The dashing is right, M sits just below A and K on OB, C and C′ are dotted, and D C and D C′ are vertical above and below D. The only findings are two small points in the annotations.'

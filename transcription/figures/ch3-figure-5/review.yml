@@ -1,0 +1,15 @@
+figure: ch3-figure-5
+findings:
+  - kind: missing
+    severity: minor
+    where: "isolated speck between the axes and the lower line, near (382, 155)"
+    scan_shows: "a small solid blob about 4 x 3 units standing alone in the empty region between the y axis and the h segment. It is on no line and the text never refers to it, so it is almost certainly a printing speck, not a point of the figure."
+    redraw_shows: "nothing there"
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "just right of the label m, near (395, 245), and right of h, near (565, 165)"
+    scan_shows: "a small slanted tick after m (it could be read as m′) and a similar tiny mark after h. The text uses only m, m + h and h, never m′, so these are most likely type or ink specks, like the dot before y and the dots after x."
+    redraw_shows: "plain m and h with no prime; this is probably correct"
+    confidence: low
+summary: "The redraw is faithful. The axes, the lower line ending in the corner at abscissa m, the dotted h segment, and the 45-degree line crossing the x axis near x = 700 all match the scan in place, ending and incidence, and the annotations agree with the text (m, m + h, h). The only differences are a stray speck and tick marks beside the labels, which are almost certainly not part of the figure."

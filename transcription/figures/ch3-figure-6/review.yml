@@ -1,0 +1,9 @@
+figure: ch3-figure-6
+findings:
+  - kind: annotation
+    severity: minor
+    where: "payoff annotation, corner at x = 440 versus left tip of the m arrow at x = 452"
+    scan_shows: "The left arrowhead of m stops at about x = 452, about 12 units right of the dotted segment h and the corner (x = 440). Its right arrowhead stops at about x = 538, about 13 units short of the vertical axis. So the arrow stands for the span from the foot to the axis but does not touch either one."
+    redraw_shows: "The arrow is drawn just as the scan has it (452 to 538.4). The annotations say the corner is 'directly below the left end of the arrow m' and the arrow runs 'from the foot of the premium ... to the vertical axis'. That is right as a meaning but slightly overstated as geometry. It could say 'under the left end' or 'roughly below'."
+    confidence: low
+summary: "Faithful. The axes, the broken line (with the print's small break near x = 87), the dashed segment h, the double arrow m and both labels are in place within a line's width. The rise crosses the vertical axis at y ≈ 175 and the horizontal axis at x ≈ 627, as in the scan. The annotations agree with the text, including the crossing at m + h. The only note is a low-confidence wording nit about the arrow's ends."

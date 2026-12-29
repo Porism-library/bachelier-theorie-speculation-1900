@@ -79,7 +79,8 @@
         <!-- Original: Fig. 7 (label above the drawing, no caption) -->
         <figure xml:id="ch6-figure-7">
             <caption/>
-            <image source="ch6-figure-7" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-7.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
@@ -91,6 +92,69 @@
                         at the right.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-7-diagram">
+                    <diagram dimensions="(750,404)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,750,404)">
+                        <definition>H=(112.5,15.6)</definition>
+                        <definition>K=(387.5,294.4)</definition>
+                        <definition>L=(732.5,294.8)</definition>
+                        <definition>N=(245.9,150.9)</definition>
+                        <definition>A=(215.4,16.3)</definition>
+                        <definition>B=(596,401.5)</definition>
+                        <definition>M=(348.4,150.9)</definition>
+                        <definition>O=(370.2,150.9)</definition>
+                        <definition>C=(19,252.4)</definition>
+                        <definition>D=(387.7,252.5)</definition>
+                        <definition>E=(622.5,23.5)</definition>
+
+                        <line at="axis" endpoints="((17.5,150.3),(732.5,151.5))" thickness="3"/>
+                        <line at="O-tick" endpoints="((370.2,143.7),(370.2,157.5))" thickness="3"/>
+                        <line at="ordinate" endpoints="((387.7,291),(387.7,151.2))" thickness="2.5" dash="8 3"/>
+
+                        <line at="AMB" endpoints="(A,B)" thickness="3" dash="11 5"/>
+                        <polygon at="CDE" points="(C,D,E)" stroke="black" thickness="3" dash="12 6"/>
+                        <polygon at="HNKL" points="(H,K,L)" stroke="black" thickness="3.5"/>
+
+                        <label at="lab-x" anchor="(710.6,137.5)" alignment="c"><m>x</m></label>
+                        <label at="lab-O" anchor="(370,129)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-M" anchor="(341,168)" alignment="c"><m>\mathrm{M}</m></label>
+                        <label at="lab-N" anchor="(237,165)" alignment="c"><m>\mathrm{N}</m></label>
+                        <label at="lab-A" anchor="(251,28)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(619,398)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-C" anchor="(33,265)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-D" anchor="(401,262)" alignment="c"><m>\mathrm{D}</m></label>
+                        <label at="lab-E" anchor="(632,31)" alignment="c"><m>\mathrm{E}</m></label>
+                        <label at="lab-H" anchor="(113,31)" alignment="c"><m>\mathrm{H}</m></label>
+                        <label at="lab-K" anchor="(384,309)" alignment="c"><m>\mathrm{K}</m></label>
+                        <label at="lab-L" anchor="(705,310)" alignment="c"><m>\mathrm{L}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Geometric construction of a bought firm contract against a sold option. A horizontal axis x with origin O, a dashed line A M B for the firm purchase, a dashed broken line C D E for the option sale, and a solid broken line H N K L for the result. Four parts.">
+                          <annotation ref="axis" text="The horizontal axis x, carrying N, M and O from left to right, and the foot of a dashed vertical below D.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="O-tick" text="O, the origin, marked by a short tick on the axis."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="ordinate" text="A short dashed vertical from just below K down through D to the axis, a little right of O."/>
+                          </annotation>
+                          <annotation ref="AMB" text="The dashed straight line A M B, the firm purchase, rising at about 45 degrees from A below the axis at the left to B at the top right.">
+                            <annotation ref="lab-A"/>
+                            <annotation ref="M" text="M, where A M B crosses the axis just left of O. M O equals 30 b."><annotation ref="lab-M"/></annotation>
+                            <annotation ref="lab-B"/>
+                          </annotation>
+                          <annotation ref="CDE" text="The dashed broken line C D E, the sale of the option: horizontal from C at the left to D, above the axis a little right of O, then falling at about 45 degrees to E at the bottom right, crossing A M B and the axis.">
+                            <annotation ref="lab-C"/>
+                            <annotation ref="lab-D"/>
+                            <annotation ref="lab-E"/>
+                          </annotation>
+                          <annotation ref="HNKL" text="The solid broken line H N K L, the resulting operation: rising at about 45 degrees from H at the bottom left, through N on the axis, to K directly above D, then horizontal to L at the right, crossing C D and A M B.">
+                            <annotation ref="lab-H"/>
+                            <annotation ref="N" text="N, where H N K L crosses the axis, left of M. Its abscissa is minus the quantity 25 plus 30 b."><annotation ref="lab-N"/></annotation>
+                            <annotation ref="lab-K"/>
+                            <annotation ref="lab-L"/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -159,7 +223,8 @@
         <!-- Original: Fig. 8 (label above the drawing, no caption, no lettered points) -->
         <figure xml:id="ch6-figure-8">
             <caption/>
-            <image source="ch6-figure-8" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-8.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
@@ -171,6 +236,47 @@
                         45 degrees, crossing the axis far right of O, to the bottom right.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-8-diagram">
+                    <diagram dimensions="(820,430)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,820,430)">
+                        <definition>O=(383.5,137.4)</definition>
+                        <definition>A=(405.2,392)</definition>
+                        <definition>T=(405,341.6)</definition>
+                        <definition>F=(405,137.2)</definition>
+                        <group at="axis">
+                          <line endpoints="((10,140.2),(731,135.9))" thickness="3.5"/>
+                          <line endpoints="((736,135.8),(767.5,135.7))" thickness="2.5"/>
+                          <line endpoints="((773,135.6),(810,135.4))" thickness="2.5"/>
+                        </group>
+                        <polygon at="origin" points="((383.5,143.5),(386.2,137.4),(383.5,131.5),(380.8,137.4))" closed="yes" fill="black" stroke="black" thickness="1"/>
+                        <label at="lab-O" anchor="(383.5,113)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-x" anchor="(785,117)" alignment="c"><m>x</m></label>
+                        <polygon at="vee" points="((16,3),A,(787,3))" stroke="black" thickness="3.5"/>
+                        <line at="diag" endpoints="((229,7),(643,419))" thickness="2.8" dash="10 7"/>
+                        <line at="horiz" endpoints="((11,341.6),T)" thickness="2.8" dash="9 6"/>
+                        <group at="vert">
+                          <line endpoints="(F,T)" thickness="2.5" dash="8 5"/>
+                          <line endpoints="(T,A)" thickness="1.5" dash="5 9"/>
+                        </group>
+                        <line at="fall" endpoints="(T,(573,6))" thickness="2.8" dash="8 6"/>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 8: buying outright and selling twice the amount with an option, drawn as lines over a horizontal axis of prices x with origin O. Four parts: the axis, the outright purchase, the double option sale, and the resulting operation.">
+                          <annotation ref="axis" text="The horizontal axis of prices, x at the right end, where it is drawn in long dashes.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="origin" text="The origin O, a small mark on the axis, labelled below."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="diag" text="The outright purchase at the true price minus 30 b: a dashed straight line rising at 45 degrees from the bottom to the top right. It crosses the axis a little left of O, at the price minus 30 b."/>
+                          <annotation ref="option" text="The sale of twice the amount with an option at 29,87 over 25: a dashed broken line, horizontal above the axis, then falling twice as steeply as the purchase line, as drawn. Three parts.">
+                            <annotation ref="horiz" text="The dashed horizontal, from the left edge to the corner a little right of O, above the axis."/>
+                            <annotation ref="fall" text="The dashed line falling from the corner to the bottom, crossing the axis right of O. Its slope is about twice that of the purchase line, as drawn: the sale is of double the amount."/>
+                            <annotation ref="vert" text="The dashed vertical from the axis, a little right of O, up to the corner; above the corner it continues, finer and sparser, to the apex of the resulting operation."/>
+                          </annotation>
+                          <annotation ref="vee" text="The resulting operation, a solid inverted V: rising at 45 degrees from the bottom left, to an apex above the dashed corner, then falling at 45 degrees to the bottom right. It crosses the axis far left of O, at the price minus open 50 plus 30 b close, and far right of O, at the price 59,74 plus 30 b. Between these two crossings it lies above the axis: the operation gains. Outside them it falls without limit on both sides: the risk is unlimited at the rise and at the fall."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -257,7 +363,8 @@
         <!-- Original: Fig. 9 (label above the drawing, no caption, no lettered points) -->
         <figure xml:id="ch6-figure-9">
             <caption/>
-            <image source="ch6-figure-9" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-9.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis marked x at the right, with the origin O on it. A dashed straight line
@@ -270,6 +377,56 @@
                         its upper corner to the end of the upper dashed horizontal.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-9-diagram">
+                    <diagram dimensions="(780,356)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,780,356)">
+                        <definition>A=(237,107.8)</definition>
+                        <definition>B=(366,253.5)</definition>
+                        <definition>C=(354,299.2)</definition>
+                        <definition>D=(237,13.8)</definition>
+                        <definition>E=(237,204.5)</definition>
+
+                        <!-- axis -->
+                        <polygon at="axis" points="((18,202.8),(400,205.2),(600,207.1),(770,207.6))" stroke="black" thickness="3"/>
+                        <line at="tick-O" endpoints="((342.2,199.5),(342.2,212.5))" thickness="2.5"/>
+                        <label at="lab-O" anchor="(344.4,183.5)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-x" anchor="(742,186)" alignment="c"><m>x</m></label>
+
+                        <!-- dashed lines: the bought large option -->
+                        <group at="bought">
+                          <line endpoints="((18,12.2),D)" thickness="3" dash="10 6"/>
+                          <line endpoints="(D,E)" thickness="3" dash="10 6"/>
+                          <line endpoints="(D,(536,356))" thickness="3" dash="12 8"/>
+                        </group>
+
+                        <!-- dashed lines: the sold small option -->
+                        <group at="sold">
+                          <line endpoints="((18,296.8),C)" thickness="3" dash="10 6"/>
+                          <line endpoints="(C,(689,0))" thickness="3" dash="12 8"/>
+                        </group>
+
+                        <!-- solid broken line: the result -->
+                        <group at="result-group">
+                          <polygon at="result" points="((18,106.2),A,B,(765,254.8))" stroke="black" thickness="3"/>
+                          <line at="stroke-BC" endpoints="(B,C)" thickness="3"/>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 9: the purchase of a large option against the sale of a small one, drawn as gain against price. A horizontal axis x with origin O, two dashed broken lines for the two options, and a solid broken line for the combined operation. Four parts.">
+                          <annotation ref="axis" text="The horizontal axis of prices, x at the right, with the origin O marked by a short tick.">
+                            <annotation ref="lab-x"/>
+                            <annotation ref="tick-O" text="The origin O, on the axis."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="bought" text="Dashed: the bought large option, foot at the price minus 37,22. Horizontal at the bottom left up to a corner at minus 37,22, then a straight line rising to the top right, crossing the axis right of O. A dashed vertical runs from that corner up to the axis, left of O as drawn."/>
+                          <annotation ref="sold" text="Dashed: the sold small option, foot at the price plus 4,87. Horizontal at the top left, ending at plus 4,87, a little right of O, then a straight line falling from there to the bottom right."/>
+                          <annotation ref="result-group" text="Solid: the combined operation and a short connecting stroke.">
+                            <annotation ref="result" text="The solid broken line. At the left it runs horizontal below the axis: below minus 37,22 the loss is a constant 25 centimes. At minus 37,22 it turns at a point on the dashed vertical, partway between the lower dashed corner and the axis, and rises, crossing the axis just left of O at minus 12,22, where the operation is null. Near plus 4,87 it reaches its upper corner, above the axis, and runs horizontal to the right: the gain of the spread."/>
+                            <annotation ref="stroke-BC" text="A short solid stroke from the upper corner of the solid line up to the right end of the upper dashed horizontal, at plus 4,87."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -348,7 +505,8 @@
         <!-- Original: Fig. 10 (label above the drawing, no caption, no lettered points) -->
         <figure xml:id="ch6-figure-10">
             <caption/>
-            <image source="ch6-figure-10" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-10.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal axis marked x at the right, with the origin O on it. A dashed horizontal at
@@ -359,6 +517,61 @@
                         at 45 degrees, crossing the axis, to the bottom right.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-10-diagram">
+                    <diagram dimensions="(640,410)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,640,410)">
+                        <definition>O=(265,198.5)</definition>
+                        <definition>A=(132,198.2)</definition>
+                        <definition>S=(292.3,358.8)</definition>
+                        <definition>Z=(452,199)</definition>
+                        <definition>E=(578,73)</definition>
+                        <definition>LC=(134.5,16)</definition>
+                        <definition>LE=(505,385.5)</definition>
+                        <definition>UC=(292,401.5)</definition>
+                        <definition>G1=(360.5,266)</definition>
+                        <definition>G2=(391.5,204)</definition>
+                        <definition>UE=(458,72)</definition>
+                        <definition>M=(385,266)</definition>
+
+                        <group at="axis">
+                          <line endpoints="((10,197.6),(357,198.9))" thickness="2"/>
+                          <line endpoints="((364,198.9),(372,198.9))" thickness="2"/>
+                          <line endpoints="((384,198.9),(398,199))" thickness="2"/>
+                          <line endpoints="((409,199),(616,199.8))" thickness="2"/>
+                        </group>
+                        <line at="tick-O" endpoints="((265,194),(265,205.5))" thickness="2"/>
+                        <label at="lab-O" anchor="(260,185)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-x" anchor="(598,184)" alignment="c"><m>x</m></label>
+
+                        <group at="lower-dashed">
+                          <polygon points="((8,14.5),(100,16),LC,(180,60),(300,181.5),(317.5,199))" stroke="black" thickness="2.5" dash="10 6"/>
+                          <line endpoints="((317.5,199),LE)" thickness="2" dash="6 8"/>
+                        </group>
+
+                        <group at="upper-dashed">
+                          <polygon points="((26,399.5),(150,400.5),(260,402),UC,G1)" stroke="black" thickness="2.5" dash="8 6"/>
+                          <line endpoints="((366.5,254),(372,243))" thickness="2"/>
+                          <line endpoints="(G2,UE)" thickness="2" dash="9 8"/>
+                        </group>
+
+                        <polygon at="solid" points="((10,197.8),A,S,Z,E)" stroke="black" thickness="3.5"/>
+                        <point at="dot" p="M" size="2.5" fill="black" style="box"/>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 10: the purchase of a large premium against the sale of twice as many small ones. A horizontal axis x with origin O, two dashed broken lines for the two premiums, and a solid broken line for the combined operation. Four parts.">
+                          <annotation ref="axis" text="The horizontal axis of prices, with the origin O marked by a short tick, and x at the right end.">
+                            <annotation ref="tick-O" text="The origin O, the current price."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="lab-x"/>
+                          </annotation>
+                          <annotation ref="lower-dashed" text="Dashed line of the large premium bought: horizontal at the bottom left, then rising at 45 degrees from its foot, crossing the axis right of O, up to the top right."/>
+                          <annotation ref="upper-dashed" text="Dashed line of the small premiums sold, in double quantity: horizontal at the top left, then falling steeply, twice as steep, from a point right of O, crossing the rising dashed line, then the axis, and running below it."/>
+                          <annotation ref="solid" text="Solid broken line of the operation: along the axis on the left, where the premiums compensate; rising at 45 degrees from the foot of the large premium, left of O, to a peak above and right of O, the maximum profit at the foot of the small premium; then falling at 45 degrees, crossing the axis where the profit is nil, and on below it, the loss growing with the rise.">
+                            <annotation ref="dot" text="A small black square on the falling part of the solid line, where the rising dashed line crosses it, as drawn."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

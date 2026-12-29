@@ -1,0 +1,3 @@
+figure: ch6-figure-9
+findings: []
+summary: "The redraw matches the scan within a line's width everywhere I checked: the axis with its O tick, the five dashed segments, the solid broken line and the short stroke B–C. The crossings, the corner on the dashed vertical and the O and x labels also match. The annotations correctly state the incidences the text relies on (-37,22 corner, null point at -12,22 left of O, foot of the /25 at +4,87). The specks of ink at about (75,250) and (88,48) in the scan are print noise and are rightly left out."
