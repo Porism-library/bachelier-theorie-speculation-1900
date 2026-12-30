@@ -1072,7 +1072,7 @@
 
         <p>
             Développons les expressions de <m>p_{x-m}</m> et <m>p_{x+m}</m> en négligeant les termes
-            qui contiennent <m>m^2</m>, nous aurons<fn xml:id="ch3-corrected-3">The original prints a plus sign after <m>p_{x+m}</m>, an apparent misprint. Compare the line before it.</fn>
+            qui contiennent <m>m^2</m>, nous aurons<fn xml:id="ch3-corrected-3">The original prints a plus sign after <m>p_{x+m}</m>, an apparent misprint for a sign of equality. Compare the line before it.</fn>
             <md>
                 <mrow>p_{x-m} = p_x - m\frac{dp_x}{dx},</mrow>
                 <mrow>p_{x+m} = p_x + m\frac{dp_x}{dx}.</mrow>
@@ -1273,7 +1273,7 @@
 
         <!-- page 34 (PDF 42) -->
         <p>
-            1<degree/> Pour tous les cours compris entre <m>-\infty</m> et <m>m</m><fn xml:id="ch3-corrected-4">The original prints <m>+\infty</m>, an apparent misprint. The integral that follows runs from <m>-\infty</m> to <m>m</m>.</fn>, la prime est
+            1<degree/> Pour tous les cours compris entre <m>-\infty</m> et <m>m</m><fn xml:id="ch3-corrected-4">The original prints <m>+\infty</m>, an apparent misprint for <m>-\infty</m>. The integral that follows runs from <m>-\infty</m> to <m>m</m>.</fn>, la prime est
             abandonnée, c'est-à-dire que l'acheteur subit une perte <m>h</m>. Son espérance
             mathématique pour un cours compris dans l'intervalle donné est donc
             <m>-ph</m> et pour tout l'intervalle
@@ -1428,7 +1428,7 @@
         </p>
 
         <p>
-            De la formule<fn xml:id="ch3-corrected-5">The original prints the integral without its lower limit, an apparent typo.</fn>
+            De la formule<fn xml:id="ch3-corrected-5">The original prints the integral without its lower limit, an apparent typo: <m>0</m> is missing.</fn>
             <md>
                 <mrow>a = \int_0^{\infty} px\, dx = k\sqrt{t},</mrow>
             </md>
@@ -1472,7 +1472,7 @@
             <md>
                 <mrow>\frac{1}{2\pi a} \int_0^u e^{-\frac{x^2}{4\pi a^2}}\, dx</mrow>
             </md>
-            ou<fn xml:id="ch3-corrected-6">The original prints <m>2678</m>, an apparent misprint. The coefficient is <m>7 \cdot 3! \cdot 4^3</m>.</fn>
+            ou<fn xml:id="ch3-corrected-6">The original prints <m>2678</m>, an apparent misprint for <m>2688</m>. The coefficient is <m>7 \cdot 3! \cdot 4^3</m>.</fn>
             <md>
                 <mrow>\frac{1}{2\pi a}\left(u - \frac{u^3}{12\pi a^2} + \frac{u^5}{160\pi^2 a^4} - \frac{u^7}{2688\pi^3 a^6} + \dots\right).</mrow>
             </md>
@@ -1488,7 +1488,7 @@
         </p>
 
         <p>
-            L'intégrale <m>\int_a^{\infty} p\, dx</m><fn xml:id="ch3-corrected-7">The original prints the integral without its upper limit, an apparent typo. The next display has it.</fn> représente la probabilité de réussite du preneur
+            L'intégrale <m>\int_a^{\infty} p\, dx</m><fn xml:id="ch3-corrected-7">The original prints the integral without its upper limit, an apparent typo: <m>\infty</m> is missing. The next display has it.</fn> représente la probabilité de réussite du preneur
             de prime simple. Or
             <md>
                 <mrow>\int_a^{\infty} p\, dx = \frac{1}{2} - \int_0^{a} p\, dx = 0{,}345.</mrow>
@@ -1720,7 +1720,7 @@
             <md>
                 <mrow>r = (n - 1)\int_r^{\infty} p(x - r)\, dx</mrow>
             </md>
-            ou, en remplaçant <m>p</m> par sa valeur,<fn xml:id="ch3-corrected-8">The original prints <m>x</m> in the exponent, an apparent misprint. It is the value of <m>p</m> found earlier.</fn>
+            ou, en remplaçant <m>p</m> par sa valeur,<fn xml:id="ch3-corrected-8">The original prints <m>x</m> in the exponent, an apparent misprint for <m>x^2</m>. It is the value of <m>p</m> found earlier.</fn>
             <md>
                 <mrow>p = \frac{1}{2\pi a}\, e^{-\frac{x^2}{4\pi a^2}},</mrow>
             </md>

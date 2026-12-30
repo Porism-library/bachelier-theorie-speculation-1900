@@ -209,7 +209,7 @@
         <em>Sur <m>m</m> lettres il y a <m>\frac{m+n}{2}</m> lettres H et <m>\frac{m-n}{2}</m> lettres B; quelle est la
         probabilité pour que, en écrivant ces lettres au hasard et en les lisant
         dans un sens déterminé, le nombre des H soit, durant toute la lecture,
-        toujours supérieur à celui des B?</em><fn xml:id="ch7-corrected-1">The original prints <m>n</m>, an apparent misprint. The two numbers of letters given add up to <m>m</m>.</fn>
+        toujours supérieur à celui des B?</em><fn xml:id="ch7-corrected-1">The original prints <m>n</m>, an apparent misprint for <m>m</m>. The two numbers of letters given add up to <m>m</m>.</fn>
     </p>
 
     <p>
@@ -715,7 +715,7 @@
 
         <p>
             Nous allons résoudre ce dernier problème d'une façon complète; il
-            ne suffit pas de connaître la probabilité pour<fn xml:id="ch7-corrected-3">The original prints <q>peur</q>, an apparent typo.</fn> que le cours soit atteint
+            ne suffit pas de connaître la probabilité pour<fn xml:id="ch7-corrected-3">The original prints <q>peur</q>, an apparent typo for <q>pour</q>.</fn> que le cours soit atteint
             avant l'époque <m>t</m>; il faut aussi connaître la loi de probabilité à l'époque <m>t</m>
             dans le cas où le cours n'est pas atteint.
         </p>
@@ -965,7 +965,7 @@
         </p>
 
         <p>
-            Il est intéressant d'étudier le cas où <m>u = c</m> pour connaître<fn xml:id="ch7-corrected-4">The original prints <q>connaitre</q>, an apparent typo.</fn> la probabilité
+            Il est intéressant d'étudier le cas où <m>u = c</m> pour connaître<fn xml:id="ch7-corrected-4">The original prints <q>connaitre</q>, an apparent typo for <q>connaître</q>.</fn> la probabilité
             de bénéfice d'un achat ferme lorsque le cours de revente n'a
             pu être atteint.
         </p>
