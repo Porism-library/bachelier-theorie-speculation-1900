@@ -4,7 +4,9 @@ decisions:
     where: "La loi de probabilité, paragraph \"En vertu du principe ...\", last inline formula, and the displays after it"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as t₂. The displays just below show the last subscript with a wide foot, unlike the thin 1 of the t₁ beside it, and the product of the two probabilities needs t₂. The reader's note is taken out."
     note: "At 300 dpi the last subscript of p_{z-x,t?} in the running text looks like a thin 1, the same shape as the t₁ earlier in the sentence. In the two displays below, the same place is a thicker blob that may be a 2. The sense needs t₂, so the text keeps t₂. A person with a better copy must decide whether the text line prints t₁, a misprint to keep with a comment."
     reading: 1
     reader_note: 'In the scan, the second time subscript of $p_{z-x,t_2}\,dz$ in this sentence looks like $t_1$, while in the displays below it is blurred and may read $t_2$. We read $t_2$, which the argument needs: the move from $x$ to $z$ takes the time $t_2$.'
